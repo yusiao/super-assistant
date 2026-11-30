@@ -760,7 +760,9 @@ async function discoverCode(code, indexedProduct = null, preferredProduct = null
     : hasApiRates
       ? Math.max(10000, coverageWan * 10000)
     : Number(driveRate.result?.rateUnitCoverage) || 1000000;
-  const hasDriveRate = Boolean(mergedRateTable.length || structuredRateTable);
+  // Per-coverage rows without an identified unit cannot be priced safely.
+  const hasDriveRate = Boolean(mergedRateTable.length || structuredRateTable)
+    && (ratePricingModel !== "coverageUnit" || inferredDriveUnitCoverage > 0);
   const ageRatedProduct = Boolean(mergedRateTable.length) || isAgeRatedProduct(`${parsed.fullName} ${text} ${optionSummary}`);
   const annualPremium = premiumAtAgeWithUnits(
     mergedRateTable,
@@ -876,7 +878,8 @@ const staleStatusProducts = orderedIndexedProducts
   .sort((a, b) => Number(existingByCode.get(normalizeCode(b.code))?.popularity || 0)
     - Number(existingByCode.get(normalizeCode(a.code))?.popularity || 0));
 const pendingDetailProducts = orderedIndexedProducts
-  .filter((item) => existingByCode.get(normalizeCode(item.code))?.rateStatus !== "ready")
+  .filter((item) => existingByCode.get(normalizeCode(item.code))?.rateStatus !== "ready"
+    || attemptByCode[normalizeCode(item.code)]?.rateStatus === "missing")
   .sort((a, b) => attemptTime(a) - attemptTime(b)
     || String(b.effectiveDate || "").localeCompare(String(a.effectiveDate || ""))
     || normalizeCode(a.code).localeCompare(normalizeCode(b.code), "en"));
@@ -906,7 +909,19 @@ for (const code of codes) {
 const detailedByCode = new Map(existingProducts.map((item) => [normalizeCode(item.code), item]));
 results
   .filter((result) => result.found && result.product)
-  .forEach((result) => detailedByCode.set(normalizeCode(result.product.code), result.product));
+    .forEach((result) => {
+      const key = normalizeCode(result.product.code);
+      const previous = detailedByCode.get(key);
+      const incoming = { ...result.product };
+      const sameVersion = previous?.insurer === incoming.insurer
+        && previous?.sourceUrl === incoming.sourceUrl;
+      if (sameVersion && previous.rateStatus === "ready" && incoming.rateStatus !== "ready") {
+        for (const field of ["annualPremium", "premiumBands", "rateStatus", "ratePricingModel", "termRatePricingModel", "rateUnitCoverage", "rateSource", "rateTable", "rateTablesByGender", "planRateTablesByGender", "termRateTablesByGender", "structuredRateTable"]) {
+          incoming[field] = previous[field];
+        }
+      }
+      detailedByCode.set(key, incoming);
+    });
 const products = [...detailedByCode.values()].sort((a, b) => a.code.localeCompare(b.code, "en"));
 const saleStatusChanges = results
   .filter((result) => result.found && result.product)
@@ -939,7 +954,7 @@ const readyDetailCodes = new Set(products
   .map((product) => normalizeCode(product.code)));
 const pendingDetailCodes = indexedProducts
   .map((product) => normalizeCode(product.code))
-  .filter((code) => code && !readyDetailCodes.has(code));
+  .filter((code) => code && (!readyDetailCodes.has(code) || nextAttempts[code]?.rateStatus === "missing"));
 
 writeJson(feedPath, {
   schemaVersion: 1,
