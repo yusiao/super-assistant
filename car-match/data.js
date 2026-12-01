@@ -438,34 +438,6 @@
   },
   {
     "brand": "Audi",
-    "name": "Audi Q4 Sportback e-tron",
-    "variant": "U-CAR new-car catalog",
-    "price": 226,
-    "priceLabel": "226-251 TWD 10k",
-    "body": "suv",
-    "power": "electric",
-    "seats": 5,
-    "priorities": [
-      "tech",
-      "economy",
-      "comfort"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "Q4 Sportback e-tron: synced from Taiwan new-car catalog.",
-    "note": "豪華中型小型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6915.jpg",
-    "url": "https://newcar.u-car.com.tw/audi/q4%20sportback%20e-tron/6915/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/audi/q4%20sportback%20e-tron/6915/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Audi",
     "name": "Audi A5",
     "variant": "U-CAR new-car catalog",
     "price": 227,
@@ -746,34 +718,6 @@
   },
   {
     "brand": "Audi",
-    "name": "Audi Q7",
-    "variant": "U-CAR new-car catalog",
-    "price": 329,
-    "priceLabel": "329-566 TWD 10k",
-    "body": "suv",
-    "power": "gas",
-    "seats": 5,
-    "priorities": [
-      "space",
-      "comfort",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "Q7: synced from Taiwan new-car catalog.",
-    "note": "豪華大型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_7055.jpg",
-    "url": "https://newcar.u-car.com.tw/audi/q7/7055/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/audi/q7/7055/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Audi",
     "name": "Audi RS 3 Sportback",
     "variant": "U-CAR new-car catalog",
     "price": 350.3,
@@ -942,6 +886,62 @@
   },
   {
     "brand": "Audi",
+    "name": "Audi RS 5",
+    "variant": "U-CAR new-car catalog",
+    "price": 591,
+    "priceLabel": "591 TWD 10k",
+    "body": "suv",
+    "power": "hybrid",
+    "seats": 5,
+    "priorities": [
+      "economy",
+      "comfort",
+      "tech"
+    ],
+    "colors": [
+      "white",
+      "black",
+      "gray",
+      "blue",
+      "red"
+    ],
+    "tagline": "RS 5: synced from Taiwan new-car catalog.",
+    "note": "豪華級距中大型轎車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7316.jpg",
+    "url": "https://newcar.u-car.com.tw/audi/rs%205/7316/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/audi/rs%205/7316/overall",
+    "source": "ucar"
+  },
+  {
+    "brand": "Audi",
+    "name": "Audi RS 5 Avant",
+    "variant": "U-CAR new-car catalog",
+    "price": 591,
+    "priceLabel": "591 TWD 10k",
+    "body": "hatch",
+    "power": "hybrid",
+    "seats": 5,
+    "priorities": [
+      "economy",
+      "comfort",
+      "tech"
+    ],
+    "colors": [
+      "white",
+      "black",
+      "gray",
+      "blue",
+      "red"
+    ],
+    "tagline": "RS 5 Avant: synced from Taiwan new-car catalog.",
+    "note": "豪華級距旅行車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7317.jpg",
+    "url": "https://newcar.u-car.com.tw/audi/rs%205%20avant/7317/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/audi/rs%205%20avant/7317/overall",
+    "source": "ucar"
+  },
+  {
+    "brand": "Audi",
     "name": "Audi RS Q8",
     "variant": "U-CAR new-car catalog",
     "price": 820,
@@ -1019,9 +1019,9 @@
     ],
     "tagline": "Flying Spur: synced from Taiwan new-car catalog.",
     "note": "豪華級距大型轎車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_7066.jpg",
-    "url": "https://newcar.u-car.com.tw/bentley/flying%20spur/7066/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/bentley/flying%20spur/7066/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7319.jpg",
+    "url": "https://newcar.u-car.com.tw/bentley/flying%20spur/7319/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/bentley/flying%20spur/7319/overall",
     "source": "ucar"
   },
   {
@@ -1502,34 +1502,6 @@
   },
   {
     "brand": "BMW",
-    "name": "BMW i4",
-    "variant": "U-CAR new-car catalog",
-    "price": 279,
-    "priceLabel": "279-333 TWD 10k",
-    "body": "suv",
-    "power": "electric",
-    "seats": 5,
-    "priorities": [
-      "tech",
-      "economy",
-      "comfort"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "i4: synced from Taiwan new-car catalog.",
-    "note": "豪華級距中型轎車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_7059.jpg",
-    "url": "https://newcar.u-car.com.tw/bmw/i4/7059/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/bmw/i4/7059/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "BMW",
     "name": "BMW 5 Series",
     "variant": "U-CAR new-car catalog",
     "price": 299,
@@ -1588,8 +1560,8 @@
     "brand": "BMW",
     "name": "BMW i5",
     "variant": "U-CAR new-car catalog",
-    "price": 329,
-    "priceLabel": "329-485 TWD 10k",
+    "price": 330,
+    "priceLabel": "330 TWD 10k",
     "body": "suv",
     "power": "electric",
     "seats": 5,
@@ -1607,9 +1579,9 @@
     ],
     "tagline": "i5: synced from Taiwan new-car catalog.",
     "note": "豪華級距中大型轎車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6967.jpg",
-    "url": "https://newcar.u-car.com.tw/bmw/i5/6967/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/bmw/i5/6967/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7328.jpg",
+    "url": "https://newcar.u-car.com.tw/bmw/i5/7328/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/bmw/i5/7328/overall",
     "source": "ucar"
   },
   {
@@ -1644,8 +1616,8 @@
     "brand": "BMW",
     "name": "BMW i5 Touring",
     "variant": "U-CAR new-car catalog",
-    "price": 339,
-    "priceLabel": "339-495 TWD 10k",
+    "price": 340,
+    "priceLabel": "340 TWD 10k",
     "body": "hatch",
     "power": "electric",
     "seats": 5,
@@ -1663,9 +1635,9 @@
     ],
     "tagline": "i5 Touring: synced from Taiwan new-car catalog.",
     "note": "豪華級距旅行車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6968.jpg",
-    "url": "https://newcar.u-car.com.tw/bmw/i5%20touring/6968/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/bmw/i5%20touring/6968/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7327.jpg",
+    "url": "https://newcar.u-car.com.tw/bmw/i5%20touring/7327/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/bmw/i5%20touring/7327/overall",
     "source": "ucar"
   },
   {
@@ -2344,8 +2316,8 @@
     "brand": "CMC",
     "name": "CMC E300",
     "variant": "U-CAR new-car catalog",
-    "price": 91.2,
-    "priceLabel": "91.2-99.7 TWD 10k",
+    "price": 91.8,
+    "priceLabel": "91.8-100.3 TWD 10k",
     "body": "suv",
     "power": "gas",
     "seats": 5,
@@ -2363,9 +2335,9 @@
     ],
     "tagline": "E300: synced from Taiwan new-car catalog.",
     "note": "電動車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6358.jpg",
-    "url": "https://newcar.u-car.com.tw/cmc/e300/6358/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/cmc/e300/6358/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7322.jpg",
+    "url": "https://newcar.u-car.com.tw/cmc/e300/7322/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/cmc/e300/7322/overall",
     "source": "ucar"
   },
   {
@@ -2506,62 +2478,6 @@
     "imageUrl": "https://image.u-car.com.tw/newcar_7227.jpg",
     "url": "https://newcar.u-car.com.tw/ferrari/amalfi%20spider/7227/overall",
     "sourceUrl": "https://newcar.u-car.com.tw/ferrari/amalfi%20spider/7227/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Ferrari",
-    "name": "Ferrari 296 GTB",
-    "variant": "U-CAR new-car catalog",
-    "price": 1688,
-    "priceLabel": "1688 TWD 10k",
-    "body": "sports",
-    "power": "hybrid",
-    "seats": 4,
-    "priorities": [
-      "driving",
-      "design",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "296 GTB: synced from Taiwan new-car catalog.",
-    "note": "豪華級距超級跑車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6218.jpg",
-    "url": "https://newcar.u-car.com.tw/ferrari/296%20gtb/6218/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/ferrari/296%20gtb/6218/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Ferrari",
-    "name": "Ferrari 296 GTS",
-    "variant": "U-CAR new-car catalog",
-    "price": 1822,
-    "priceLabel": "1822 TWD 10k",
-    "body": "sports",
-    "power": "hybrid",
-    "seats": 2,
-    "priorities": [
-      "driving",
-      "design",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "296 GTS: synced from Taiwan new-car catalog.",
-    "note": "豪華級距敞篷車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6299.jpg",
-    "url": "https://newcar.u-car.com.tw/ferrari/296%20gts/6299/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/ferrari/296%20gts/6299/overall",
     "source": "ucar"
   },
   {
@@ -2736,8 +2652,8 @@
     "brand": "Ford",
     "name": "Ford Territory",
     "variant": "U-CAR new-car catalog",
-    "price": 94.9,
-    "priceLabel": "94.9-109.9 TWD 10k",
+    "price": 95.9,
+    "priceLabel": "95.9-110.9 TWD 10k",
     "body": "suv",
     "power": "hybrid",
     "seats": 5,
@@ -2755,9 +2671,9 @@
     ],
     "tagline": "Territory: synced from Taiwan new-car catalog.",
     "note": "一般級距大中型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_7063.jpg",
-    "url": "https://newcar.u-car.com.tw/ford/territory/7063/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/ford/territory/7063/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7323.jpg",
+    "url": "https://newcar.u-car.com.tw/ford/territory/7323/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/ford/territory/7323/overall",
     "source": "ucar"
   },
   {
@@ -2818,34 +2734,6 @@
   },
   {
     "brand": "Ford",
-    "name": "Ford Ranger",
-    "variant": "U-CAR new-car catalog",
-    "price": 164.8,
-    "priceLabel": "164.8-208.8 TWD 10k",
-    "body": "suv",
-    "power": "gas",
-    "seats": 5,
-    "priorities": [
-      "space",
-      "comfort",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "Ranger: synced from Taiwan new-car catalog.",
-    "note": "Pickup; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6925.jpg",
-    "url": "https://newcar.u-car.com.tw/ford/ranger/6925/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/ford/ranger/6925/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Ford",
     "name": "Ford Mustang",
     "variant": "U-CAR new-car catalog",
     "price": 170.9,
@@ -2870,6 +2758,34 @@
     "imageUrl": "https://image.u-car.com.tw/newcar_7232.jpg",
     "url": "https://newcar.u-car.com.tw/ford/mustang/7232/overall",
     "sourceUrl": "https://newcar.u-car.com.tw/ford/mustang/7232/overall",
+    "source": "ucar"
+  },
+  {
+    "brand": "Ford",
+    "name": "Ford Ranger",
+    "variant": "U-CAR new-car catalog",
+    "price": 179.8,
+    "priceLabel": "179.8-208.8 TWD 10k",
+    "body": "suv",
+    "power": "gas",
+    "seats": 5,
+    "priorities": [
+      "space",
+      "comfort",
+      "tech"
+    ],
+    "colors": [
+      "white",
+      "black",
+      "gray",
+      "blue",
+      "red"
+    ],
+    "tagline": "Ranger: synced from Taiwan new-car catalog.",
+    "note": "Pickup; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7329.jpg",
+    "url": "https://newcar.u-car.com.tw/ford/ranger/7329/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/ford/ranger/7329/overall",
     "source": "ucar"
   },
   {
@@ -3044,8 +2960,8 @@
     "brand": "Honda",
     "name": "Honda Civic",
     "variant": "U-CAR new-car catalog",
-    "price": 127.9,
-    "priceLabel": "127.9 TWD 10k",
+    "price": 128.9,
+    "priceLabel": "128.9 TWD 10k",
     "body": "sedan",
     "power": "gas",
     "seats": 5,
@@ -3063,9 +2979,9 @@
     ],
     "tagline": "Civic: synced from Taiwan new-car catalog.",
     "note": "一般級距中型掀背; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6910.jpg",
-    "url": "https://newcar.u-car.com.tw/honda/civic/6910/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/honda/civic/6910/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7321.jpg",
+    "url": "https://newcar.u-car.com.tw/honda/civic/7321/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/honda/civic/7321/overall",
     "source": "ucar"
   },
   {
@@ -3128,8 +3044,8 @@
     "brand": "Hyundai",
     "name": "Hyundai Porter II",
     "variant": "U-CAR new-car catalog",
-    "price": 74.8,
-    "priceLabel": "74.8-95.8 TWD 10k",
+    "price": 77.8,
+    "priceLabel": "77.8-98.8 TWD 10k",
     "body": "mpv",
     "power": "gas",
     "seats": 2,
@@ -3147,17 +3063,17 @@
     ],
     "tagline": "Porter II: synced from Taiwan new-car catalog.",
     "note": "商用車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6831.jpg",
-    "url": "https://newcar.u-car.com.tw/hyundai/porter%20ii/6831/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/hyundai/porter%20ii/6831/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7318.jpg",
+    "url": "https://newcar.u-car.com.tw/hyundai/porter%20ii/7318/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/hyundai/porter%20ii/7318/overall",
     "source": "ucar"
   },
   {
     "brand": "Hyundai",
     "name": "Hyundai Mufasa",
     "variant": "U-CAR new-car catalog",
-    "price": 85.9,
-    "priceLabel": "85.9-94.9 TWD 10k",
+    "price": 89.9,
+    "priceLabel": "89.9-94.9 TWD 10k",
     "body": "suv",
     "power": "gas",
     "seats": 5,
@@ -3175,9 +3091,9 @@
     ],
     "tagline": "Mufasa: synced from Taiwan new-car catalog.",
     "note": "一般級距大中型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_7091.jpg",
-    "url": "https://newcar.u-car.com.tw/hyundai/mufasa/7091/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/hyundai/mufasa/7091/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7330.jpg",
+    "url": "https://newcar.u-car.com.tw/hyundai/mufasa/7330/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/hyundai/mufasa/7330/overall",
     "source": "ucar"
   },
   {
@@ -3203,9 +3119,9 @@
     ],
     "tagline": "Inster: synced from Taiwan new-car catalog.",
     "note": "電動車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_7048.jpg",
-    "url": "https://newcar.u-car.com.tw/hyundai/inster/7048/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/hyundai/inster/7048/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7331.jpg",
+    "url": "https://newcar.u-car.com.tw/hyundai/inster/7331/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/hyundai/inster/7331/overall",
     "source": "ucar"
   },
   {
@@ -3598,118 +3514,6 @@
     "imageUrl": "https://image.u-car.com.tw/newcar_7127.jpg",
     "url": "https://newcar.u-car.com.tw/infiniti/qx60/7127/overall",
     "sourceUrl": "https://newcar.u-car.com.tw/infiniti/qx60/7127/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Jaguar",
-    "name": "Jaguar E-Pace",
-    "variant": "U-CAR new-car catalog",
-    "price": 218,
-    "priceLabel": "218 TWD 10k",
-    "body": "suv",
-    "power": "hybrid",
-    "seats": 5,
-    "priorities": [
-      "economy",
-      "comfort",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "E-Pace: synced from Taiwan new-car catalog.",
-    "note": "豪華中型小型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6550.jpg",
-    "url": "https://newcar.u-car.com.tw/jaguar/e-pace/6550/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/jaguar/e-pace/6550/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Jaguar",
-    "name": "Jaguar F-Pace",
-    "variant": "U-CAR new-car catalog",
-    "price": 286,
-    "priceLabel": "286-501 TWD 10k",
-    "body": "suv",
-    "power": "gas",
-    "seats": 5,
-    "priorities": [
-      "space",
-      "comfort",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "F-Pace: synced from Taiwan new-car catalog.",
-    "note": "豪華中型小型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6251.jpg",
-    "url": "https://newcar.u-car.com.tw/jaguar/f-pace/6251/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/jaguar/f-pace/6251/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Jaguar",
-    "name": "Jaguar I-Pace",
-    "variant": "U-CAR new-car catalog",
-    "price": 298,
-    "priceLabel": "298-332 TWD 10k",
-    "body": "suv",
-    "power": "gas",
-    "seats": 5,
-    "priorities": [
-      "space",
-      "comfort",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "I-Pace: synced from Taiwan new-car catalog.",
-    "note": "電動車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6500.jpg",
-    "url": "https://newcar.u-car.com.tw/jaguar/i-pace/6500/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/jaguar/i-pace/6500/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Jaguar",
-    "name": "Jaguar F-Type",
-    "variant": "U-CAR new-car catalog",
-    "price": 381,
-    "priceLabel": "381-575 TWD 10k",
-    "body": "suv",
-    "power": "gas",
-    "seats": 5,
-    "priorities": [
-      "space",
-      "comfort",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "F-Type: synced from Taiwan new-car catalog.",
-    "note": "豪華級距轎跑車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6514.jpg",
-    "url": "https://newcar.u-car.com.tw/jaguar/f-type/6514/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/jaguar/f-type/6514/overall",
     "source": "ucar"
   },
   {
@@ -4295,9 +4099,9 @@
     ],
     "tagline": "LBX: synced from Taiwan new-car catalog.",
     "note": "豪華中型小型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6982.jpg",
-    "url": "https://newcar.u-car.com.tw/lexus/lbx/6982/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/lexus/lbx/6982/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7320.jpg",
+    "url": "https://newcar.u-car.com.tw/lexus/lbx/7320/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/lexus/lbx/7320/overall",
     "source": "ucar"
   },
   {
@@ -5030,34 +4834,6 @@
   },
   {
     "brand": "Mazda",
-    "name": "Mazda CX-3",
-    "variant": "U-CAR new-car catalog",
-    "price": 84.9,
-    "priceLabel": "84.9 TWD 10k",
-    "body": "suv",
-    "power": "gas",
-    "seats": 5,
-    "priorities": [
-      "space",
-      "comfort",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "CX-3: synced from Taiwan new-car catalog.",
-    "note": "一般級距小型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_7021.jpg",
-    "url": "https://newcar.u-car.com.tw/mazda/cx-3/7021/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/mazda/cx-3/7021/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Mazda",
     "name": "Mazda CX-30",
     "variant": "U-CAR new-car catalog",
     "price": 88.8,
@@ -5590,34 +5366,6 @@
   },
   {
     "brand": "Mercedes-Benz",
-    "name": "Mercedes-Benz GLB electric",
-    "variant": "U-CAR new-car catalog",
-    "price": 198,
-    "priceLabel": "198-241 TWD 10k",
-    "body": "suv",
-    "power": "electric",
-    "seats": 7,
-    "priorities": [
-      "tech",
-      "economy",
-      "comfort"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "GLB electric: synced from Taiwan new-car catalog.",
-    "note": "電動車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_7255.jpg",
-    "url": "https://newcar.u-car.com.tw/mercedes-benz/glb%20electric/7255/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/mercedes-benz/glb%20electric/7255/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Mercedes-Benz",
     "name": "Mercedes-Benz CLA Shooting Brake",
     "variant": "U-CAR new-car catalog",
     "price": 199,
@@ -5642,6 +5390,34 @@
     "imageUrl": "https://image.u-car.com.tw/newcar_7203.jpg",
     "url": "https://newcar.u-car.com.tw/mercedes-benz/cla%20shooting%20brake/7203/overall",
     "sourceUrl": "https://newcar.u-car.com.tw/mercedes-benz/cla%20shooting%20brake/7203/overall",
+    "source": "ucar"
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "name": "Mercedes-Benz GLB electric",
+    "variant": "U-CAR new-car catalog",
+    "price": 199,
+    "priceLabel": "199-241 TWD 10k",
+    "body": "suv",
+    "power": "electric",
+    "seats": 7,
+    "priorities": [
+      "tech",
+      "economy",
+      "comfort"
+    ],
+    "colors": [
+      "white",
+      "black",
+      "gray",
+      "blue",
+      "red"
+    ],
+    "tagline": "GLB electric: synced from Taiwan new-car catalog.",
+    "note": "電動車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7325.jpg",
+    "url": "https://newcar.u-car.com.tw/mercedes-benz/glb%20electric/7325/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/mercedes-benz/glb%20electric/7325/overall",
     "source": "ucar"
   },
   {
@@ -5694,38 +5470,10 @@
       "red"
     ],
     "tagline": "GLB: synced from Taiwan new-car catalog.",
-    "note": "Taiwan new-car listing; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
+    "note": "豪華中型小型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
     "imageUrl": "https://image.u-car.com.tw/newcar_7258.jpg",
     "url": "https://newcar.u-car.com.tw/mercedes-benz/glb/7258/overall",
     "sourceUrl": "https://newcar.u-car.com.tw/mercedes-benz/glb/7258/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Mercedes-Benz",
-    "name": "Mercedes-Benz EQA",
-    "variant": "U-CAR new-car catalog",
-    "price": 217,
-    "priceLabel": "217 TWD 10k",
-    "body": "suv",
-    "power": "electric",
-    "seats": 5,
-    "priorities": [
-      "tech",
-      "economy",
-      "comfort"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "EQA: synced from Taiwan new-car catalog.",
-    "note": "電動車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6944.jpg",
-    "url": "https://newcar.u-car.com.tw/mercedes-benz/eqa/6944/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/mercedes-benz/eqa/6944/overall",
     "source": "ucar"
   },
   {
@@ -5810,6 +5558,34 @@
     "imageUrl": "https://image.u-car.com.tw/newcar_7190.jpg",
     "url": "https://newcar.u-car.com.tw/mercedes-benz/mercedes-amg%20a-class/7190/overall",
     "sourceUrl": "https://newcar.u-car.com.tw/mercedes-benz/mercedes-amg%20a-class/7190/overall",
+    "source": "ucar"
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "name": "Mercedes-Benz GLC electric",
+    "variant": "U-CAR new-car catalog",
+    "price": 254,
+    "priceLabel": "254-333 TWD 10k",
+    "body": "suv",
+    "power": "electric",
+    "seats": 5,
+    "priorities": [
+      "tech",
+      "economy",
+      "comfort"
+    ],
+    "colors": [
+      "white",
+      "black",
+      "gray",
+      "blue",
+      "red"
+    ],
+    "tagline": "GLC electric: synced from Taiwan new-car catalog.",
+    "note": "豪華中型小型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7324.jpg",
+    "url": "https://newcar.u-car.com.tw/mercedes-benz/glc%20electric/7324/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/mercedes-benz/glc%20electric/7324/overall",
     "source": "ucar"
   },
   {
@@ -5926,34 +5702,6 @@
   },
   {
     "brand": "Mercedes-Benz",
-    "name": "Mercedes-Benz GLC electric",
-    "variant": "U-CAR new-car catalog",
-    "price": 289,
-    "priceLabel": "289-333 TWD 10k",
-    "body": "suv",
-    "power": "electric",
-    "seats": 5,
-    "priorities": [
-      "tech",
-      "economy",
-      "comfort"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "GLC electric: synced from Taiwan new-car catalog.",
-    "note": "豪華中型小型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_7300.jpg",
-    "url": "https://newcar.u-car.com.tw/mercedes-benz/glc%20electric/7300/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/mercedes-benz/glc%20electric/7300/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Mercedes-Benz",
     "name": "Mercedes-Benz GLC Coupé",
     "variant": "U-CAR new-car catalog",
     "price": 297,
@@ -6034,34 +5782,6 @@
     "imageUrl": "https://image.u-car.com.tw/newcar_7172.jpg",
     "url": "https://newcar.u-car.com.tw/mercedes-benz/e-class/7172/overall",
     "sourceUrl": "https://newcar.u-car.com.tw/mercedes-benz/e-class/7172/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Mercedes-Benz",
-    "name": "Mercedes-Benz Mercedes-AMG GLB",
-    "variant": "U-CAR new-car catalog",
-    "price": 308,
-    "priceLabel": "308 TWD 10k",
-    "body": "suv",
-    "power": "hybrid",
-    "seats": 7,
-    "priorities": [
-      "economy",
-      "comfort",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "Mercedes-AMG GLB: synced from Taiwan new-car catalog.",
-    "note": "豪華中型小型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6991.jpg",
-    "url": "https://newcar.u-car.com.tw/mercedes-benz/mercedes-amg%20glb/6991/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/mercedes-benz/mercedes-amg%20glb/6991/overall",
     "source": "ucar"
   },
   {
@@ -7437,34 +7157,6 @@
     "source": "ucar"
   },
   {
-    "brand": "Opel",
-    "name": "Opel Mokka Electric",
-    "variant": "U-CAR new-car catalog",
-    "price": 139.9,
-    "priceLabel": "139.9 TWD 10k",
-    "body": "suv",
-    "power": "electric",
-    "seats": 5,
-    "priorities": [
-      "tech",
-      "economy",
-      "comfort"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "Mokka Electric: synced from Taiwan new-car catalog.",
-    "note": "電動車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6294.jpg",
-    "url": "https://newcar.u-car.com.tw/opel/mokka%20electric/6294/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/opel/mokka%20electric/6294/overall",
-    "source": "ucar"
-  },
-  {
     "brand": "Peugeot",
     "name": "Peugeot 208",
     "variant": "U-CAR new-car catalog",
@@ -8474,34 +8166,6 @@
   },
   {
     "brand": "Subaru",
-    "name": "Subaru Outback",
-    "variant": "U-CAR new-car catalog",
-    "price": 162.8,
-    "priceLabel": "162.8 TWD 10k",
-    "body": "suv",
-    "power": "gas",
-    "seats": 5,
-    "priorities": [
-      "space",
-      "comfort",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "Outback: synced from Taiwan new-car catalog.",
-    "note": "一般級距大中型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6204.jpg",
-    "url": "https://newcar.u-car.com.tw/subaru/outback/6204/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/subaru/outback/6204/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Subaru",
     "name": "Subaru WRX",
     "variant": "U-CAR new-car catalog",
     "price": 166.8,
@@ -9083,9 +8747,9 @@
     ],
     "tagline": "RAV4: synced from Taiwan new-car catalog.",
     "note": "一般級距大中型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_7143.jpg",
-    "url": "https://newcar.u-car.com.tw/toyota/rav4/7143/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/toyota/rav4/7143/overall",
+    "imageUrl": "https://image.u-car.com.tw/newcar_7326.jpg",
+    "url": "https://newcar.u-car.com.tw/toyota/rav4/7326/overall",
+    "sourceUrl": "https://newcar.u-car.com.tw/toyota/rav4/7326/overall",
     "source": "ucar"
   },
   {
@@ -9398,34 +9062,6 @@
   },
   {
     "brand": "Toyota",
-    "name": "Toyota GR Supra",
-    "variant": "U-CAR new-car catalog",
-    "price": 266,
-    "priceLabel": "266-280 TWD 10k",
-    "body": "sports",
-    "power": "gas",
-    "seats": 4,
-    "priorities": [
-      "driving",
-      "design",
-      "tech"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "GR Supra: synced from Taiwan new-car catalog.",
-    "note": "跑車/跑房車; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6932.jpg",
-    "url": "https://newcar.u-car.com.tw/toyota/gr%20supra/6932/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/toyota/gr%20supra/6932/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Toyota",
     "name": "Toyota Land Cruiser",
     "variant": "U-CAR new-car catalog",
     "price": 288,
@@ -9702,62 +9338,6 @@
     "imageUrl": "https://image.u-car.com.tw/newcar_7086.jpg",
     "url": "https://newcar.u-car.com.tw/volkswagen/passat%20variant/7086/overall",
     "sourceUrl": "https://newcar.u-car.com.tw/volkswagen/passat%20variant/7086/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Volkswagen",
-    "name": "Volkswagen ID.4",
-    "variant": "U-CAR new-car catalog",
-    "price": 169.8,
-    "priceLabel": "169.8-199.8 TWD 10k",
-    "body": "suv",
-    "power": "electric",
-    "seats": 5,
-    "priorities": [
-      "tech",
-      "economy",
-      "comfort"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "ID.4: synced from Taiwan new-car catalog.",
-    "note": "一般級距大中型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6725.jpg",
-    "url": "https://newcar.u-car.com.tw/volkswagen/id.4/6725/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/volkswagen/id.4/6725/overall",
-    "source": "ucar"
-  },
-  {
-    "brand": "Volkswagen",
-    "name": "Volkswagen ID.5",
-    "variant": "U-CAR new-car catalog",
-    "price": 186.8,
-    "priceLabel": "186.8-209.8 TWD 10k",
-    "body": "suv",
-    "power": "electric",
-    "seats": 5,
-    "priorities": [
-      "tech",
-      "economy",
-      "comfort"
-    ],
-    "colors": [
-      "white",
-      "black",
-      "gray",
-      "blue",
-      "red"
-    ],
-    "tagline": "ID.5: synced from Taiwan new-car catalog.",
-    "note": "一般級距大中型SUV運動休旅; monthly synced from U-CAR. Price uses the lowest catalog value shown on the source page.",
-    "imageUrl": "https://image.u-car.com.tw/newcar_6726.jpg",
-    "url": "https://newcar.u-car.com.tw/volkswagen/id.5/6726/overall",
-    "sourceUrl": "https://newcar.u-car.com.tw/volkswagen/id.5/6726/overall",
     "source": "ucar"
   },
   {
@@ -10975,12 +10555,12 @@
   window.JARVIS_DATA_META = {
   "sourceName": "U-CAR new-car catalog",
   "sourceUrl": "https://newcar.u-car.com.tw/newcar",
-  "updatedAt": "2026-11-01T06:31:17.303Z",
+  "updatedAt": "2026-12-01T16:21:29.000Z",
   "updateCadence": "monthly",
-  "fetchedBrands": 47,
-  "fetchedCars": 367,
-  "publishedCars": 367,
-  "minimumFetchedCars": 332,
+  "fetchedBrands": 46,
+  "fetchedCars": 352,
+  "publishedCars": 352,
+  "minimumFetchedCars": 331,
   "minimumCatalogRetainRatio": 0.9,
   "pruneMissing": true,
   "failedBrands": []
