@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T23:12:00.807Z",
+  "generatedAt": "2026-12-06T23:55:11.191Z",
   "sourceCount": 23,
   "productsDiscovered": 9,
   "feedProducts": 7,
@@ -80,13 +80,8 @@
       "tiiCode": "211",
       "name": "三商美邦人壽",
       "homepage": "https://www.mli.com.tw/",
-      "pagesChecked": 17,
-      "errors": [
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/accidental",
-          "message": "This operation was aborted"
-        }
-      ]
+      "pagesChecked": 4,
+      "errors": []
     },
     {
       "tiiCode": "216",
@@ -189,8 +184,13 @@
       "tiiCode": "267",
       "name": "法國巴黎人壽",
       "homepage": "https://life.cardif.com.tw/",
-      "pagesChecked": 18,
-      "errors": []
+      "pagesChecked": 17,
+      "errors": [
+        {
+          "url": "https://life.cardif.com.tw/a211",
+          "message": "This operation was aborted"
+        }
+      ]
     },
     {
       "tiiCode": "270",
@@ -993,7 +993,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-11-22T23:07:16.934Z",
+          "discoveredAt": "2026-12-06T23:50:59.951Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1014,7 +1014,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-11-22T23:07:16.934Z",
+          "discoveredAt": "2026-12-06T23:50:59.951Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1035,7 +1035,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-11-22T23:07:16.934Z",
+          "discoveredAt": "2026-12-06T23:50:59.951Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1056,7 +1056,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-11-22T23:07:16.934Z",
+          "discoveredAt": "2026-12-06T23:50:59.951Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1077,7 +1077,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-11-22T23:07:16.934Z",
+          "discoveredAt": "2026-12-06T23:50:59.951Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1098,7 +1098,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-11-22T23:07:16.934Z",
+          "discoveredAt": "2026-12-06T23:50:59.951Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1119,7 +1119,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/oiu/OIB",
           "source": "public-discovery",
           "sourceUrl": "https://www.fubon.com/life/product/personal/oiu/OIB",
-          "discoveredAt": "2026-11-22T23:07:28.456Z",
+          "discoveredAt": "2026-12-06T23:51:08.767Z",
           "confidence": 0.6,
           "rejected": false,
           "rejectionReason": "",
@@ -1140,7 +1140,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "discoveredAt": "2026-11-22T23:07:29.590Z",
+          "discoveredAt": "2026-12-06T23:51:09.759Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1161,7 +1161,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "discoveredAt": "2026-11-22T23:07:29.590Z",
+          "discoveredAt": "2026-12-06T23:51:09.759Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1182,7 +1182,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "discoveredAt": "2026-11-22T23:07:29.590Z",
+          "discoveredAt": "2026-12-06T23:51:09.759Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1203,7 +1203,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "discoveredAt": "2026-11-22T23:07:29.590Z",
+          "discoveredAt": "2026-12-06T23:51:09.759Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1224,7 +1224,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
           "source": "public-discovery",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "discoveredAt": "2026-11-22T23:07:29.591Z",
+          "discoveredAt": "2026-12-06T23:51:09.759Z",
           "confidence": 0.6,
           "rejected": false,
           "rejectionReason": "",
@@ -1245,7 +1245,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
-          "discoveredAt": "2026-11-22T23:07:30.406Z",
+          "discoveredAt": "2026-12-06T23:51:10.275Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1266,7 +1266,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
-          "discoveredAt": "2026-11-22T23:07:30.406Z",
+          "discoveredAt": "2026-12-06T23:51:10.275Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1287,7 +1287,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
-          "discoveredAt": "2026-11-22T23:07:30.406Z",
+          "discoveredAt": "2026-12-06T23:51:10.275Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1308,7 +1308,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
-          "discoveredAt": "2026-11-22T23:07:30.406Z",
+          "discoveredAt": "2026-12-06T23:51:10.275Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1329,7 +1329,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
           "source": "public-discovery",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
-          "discoveredAt": "2026-11-22T23:07:30.407Z",
+          "discoveredAt": "2026-12-06T23:51:10.275Z",
           "confidence": 0.6,
           "rejected": false,
           "rejectionReason": "",
@@ -1350,7 +1350,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
-          "discoveredAt": "2026-11-22T23:07:30.996Z",
+          "discoveredAt": "2026-12-06T23:51:10.757Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1371,7 +1371,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
-          "discoveredAt": "2026-11-22T23:07:30.996Z",
+          "discoveredAt": "2026-12-06T23:51:10.757Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1392,7 +1392,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
-          "discoveredAt": "2026-11-22T23:07:30.996Z",
+          "discoveredAt": "2026-12-06T23:51:10.757Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1413,7 +1413,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
-          "discoveredAt": "2026-11-22T23:07:30.996Z",
+          "discoveredAt": "2026-12-06T23:51:10.757Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1434,7 +1434,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
           "source": "public-discovery",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
-          "discoveredAt": "2026-11-22T23:07:30.996Z",
+          "discoveredAt": "2026-12-06T23:51:10.757Z",
           "confidence": 0.6,
           "rejected": false,
           "rejectionReason": "",
@@ -1446,7 +1446,7 @@
       "insurer": "三商美邦人壽",
       "tiiCode": "211",
       "homepage": "https://www.mli.com.tw/",
-      "pagesChecked": 17,
+      "pagesChecked": 4,
       "productsFound": 0,
       "pages": [
         {
@@ -1468,79 +1468,9 @@
           "url": "https://www.mli.com.tw/sitemap_index.xml",
           "status": 404,
           "contentType": "text/html"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/home#",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/popularity",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/protection-regular",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/protection-lifetime",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/reimbursement-lifetime",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/reimbursement-pension",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/spot-annuity",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/deferred-annuity",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/health-hospitalization",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/health-cancer",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/health-broken",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/health-exemption",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/travel",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
         }
       ],
-      "errors": [
-        {
-          "url": "https://www.mli.com.tw/sites/mliportal/insurance/accidental",
-          "message": "This operation was aborted"
-        }
-      ],
+      "errors": [],
       "products": []
     },
     {
@@ -1920,7 +1850,7 @@
           "rateSource": "https://my.tcb-life.com.tw/api/assets/cf510c49-fc76-4eef-986f-9aa9a39a91ca/%E5%95%86%E5%93%81%E6%A2%9D%E6%AC%BE_%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E4%BA%BA%E5%A3%BD%E7%9C%9F%E7%BE%8E%E5%82%B3%E5%AE%B6%E7%BE%8E%E5%85%83%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%EF%BC%8D%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B_UISL8.pdf",
           "source": "public-discovery",
           "sourceUrl": "https://my.tcb-life.com.tw/api/assets/cf510c49-fc76-4eef-986f-9aa9a39a91ca/%E5%95%86%E5%93%81%E6%A2%9D%E6%AC%BE_%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E4%BA%BA%E5%A3%BD%E7%9C%9F%E7%BE%8E%E5%82%B3%E5%AE%B6%E7%BE%8E%E5%85%83%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%EF%BC%8D%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B_UISL8.pdf",
-          "discoveredAt": "2026-11-22T23:09:52.961Z",
+          "discoveredAt": "2026-12-06T23:52:47.669Z",
           "confidence": 0.55,
           "rejected": false,
           "rejectionReason": "",
@@ -2293,7 +2223,7 @@
       "insurer": "法國巴黎人壽",
       "tiiCode": "267",
       "homepage": "https://life.cardif.com.tw/",
-      "pagesChecked": 18,
+      "pagesChecked": 17,
       "productsFound": 0,
       "pages": [
         {
@@ -2314,11 +2244,6 @@
         {
           "url": "https://life.cardif.com.tw/sitemap_index.xml",
           "status": 404,
-          "contentType": "text/html;charset=UTF-8"
-        },
-        {
-          "url": "https://life.cardif.com.tw/a211",
-          "status": 200,
           "contentType": "text/html;charset=UTF-8"
         },
         {
@@ -2387,7 +2312,12 @@
           "contentType": "text/html;charset=UTF-8"
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://life.cardif.com.tw/a211",
+          "message": "This operation was aborted"
+        }
+      ],
       "products": []
     },
     {

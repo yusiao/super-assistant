@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-22T23:17:31.162Z",
+  "updatedAt": "2026-12-06T23:57:43.339Z",
   "products": {
     "國泰人壽|0FC": {
       "code": "0FC",
@@ -162,6 +162,16 @@
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/1P-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E5%81%A5%E5%BA%B7%E4%BA%BA%E7%94%9F%E7%B6%9C%E5%90%88%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E7%B5%A6%E4%BB%98%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
+    "臺銀人壽|1Q": {
+      "code": "1Q",
+      "name": "金安心住院醫療健康保險附約",
+      "insurer": "臺銀人壽",
+      "saleStatus": "active",
+      "rateStatus": "ready",
+      "popularity": 5078,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/1Q-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E9%87%91%E5%AE%89%E5%BF%83%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
+    },
     "南山人壽|1RAS": {
       "code": "1RAS",
       "name": "癌症特定機械手臂微創切除手術醫療附加條款",
@@ -222,6 +232,16 @@
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/1W-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%82%B7%E5%AE%B3%E6%AD%BB%E4%BA%A1%E5%8F%8A%E5%A4%B1%E8%83%BD%E7%B5%A6%E4%BB%98%E9%99%84%E7%B4%84110-2024-10-01"
     },
+    "臺銀人壽|1X": {
+      "code": "1X",
+      "name": "新安康傷害保險附約110",
+      "insurer": "臺銀人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/1X-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%AE%89%E5%BA%B7%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84110-2023-02-09"
+    },
     "臺銀人壽|1Z": {
       "code": "1Z",
       "name": "新金安心住院醫療健康保險附約",
@@ -272,6 +292,16 @@
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/20600-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E4%BF%9D%E5%80%8D%E5%B9%B3%E5%AE%89%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2024-10-01"
     },
+    "新光人壽|20901": {
+      "code": "20901",
+      "name": "新傷害醫療保險金附加條款",
+      "insurer": "新光人壽",
+      "saleStatus": "active",
+      "rateStatus": "ready",
+      "popularity": 5,
+      "effectiveDate": "2023-09-01",
+      "sourceUrl": "https://finfo.tw/products/20901-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%87%91%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2023-09-01"
+    },
     "新光人壽|20A": {
       "code": "20A",
       "name": "人身意外保險傷害住院日額",
@@ -311,6 +341,16 @@
       "popularity": 1,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/20D-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E6%B4%BB%E5%8A%9BGO%E5%B9%B3%E5%AE%89%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2024-10-01"
+    },
+    "新光人壽|20E01": {
+      "code": "20E01",
+      "name": "新陸上交通傷害保險附加條款",
+      "insurer": "新光人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-09-01",
+      "sourceUrl": "https://finfo.tw/products/20E01-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%99%B8%E4%B8%8A%E4%BA%A4%E9%80%9A%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2023-09-01"
     },
     "新光人壽|20F01": {
       "code": "20F01",
@@ -368,7 +408,7 @@
       "insurer": "南山人壽",
       "saleStatus": "active",
       "rateStatus": "missing",
-      "popularity": 40,
+      "popularity": 15,
       "effectiveDate": "2024-12-21",
       "sourceUrl": "https://finfo.tw/products/20NNPL-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%BA%B7%E9%A0%86%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2024-12-21"
     },
@@ -411,6 +451,16 @@
       "popularity": 0,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/3W-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E8%80%81%E5%B9%B4%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E6%8F%90%E5%89%8D%E7%B5%A6%E4%BB%98%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2024-10-01"
+    },
+    "台灣人壽|4H5NTPH0305": {
+      "code": "4H5NTPH0305",
+      "name": "新健康龍101終身醫療健康保險",
+      "insurer": "台灣人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 5078,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/4H5NTPH0305-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%81%A5%E5%BA%B7%E9%BE%8D101%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-02-09"
     },
     "新光人壽|5DD": {
       "code": "5DD",
@@ -482,6 +532,26 @@
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/75-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E7%B0%A1%E5%96%AE%E6%84%9B%E5%BE%AE%E5%9E%8B%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2024-10-01"
     },
+    "台灣人壽|7JDNTTW0503": {
+      "code": "7JDNTTW0503",
+      "name": "新金關愛豁免保險費保險附約B型",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 958,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/7JDNTTW0503-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%87%91%E9%97%9C%E6%84%9B%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84B%E5%9E%8B-2023-02-09"
+    },
+    "台灣人壽|7L3NTPH1205": {
+      "code": "7L3NTPH1205",
+      "name": "珍LONG好康手術醫療終身健康保險附約",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 5078,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/7L3NTPH1205-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E7%8F%8DLONG%E5%A5%BD%E5%BA%B7%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
+    },
     "新光人壽|8AA": {
       "code": "8AA",
       "name": "MY-NEW-WAY定期壽險",
@@ -491,6 +561,56 @@
       "popularity": 0,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/8AA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BDMY-NEW-WAY%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2025-01-01"
+    },
+    "台灣人壽|8D1NTTW0103": {
+      "code": "8D1NTTW0103",
+      "name": "鑫真愛護豁免保險費保險附約A型0101",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 958,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/8D1NTTW0103-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E9%91%AB%E7%9C%9F%E6%84%9B%E8%AD%B7%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84A%E5%9E%8B0101-2023-02-09"
+    },
+    "台灣人壽|8E0NTTW0203": {
+      "code": "8E0NTTW0203",
+      "name": "鑫真愛護豁免保險費保險附約B型",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 958,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/8E0NTTW0203-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E9%91%AB%E7%9C%9F%E6%84%9B%E8%AD%B7%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84B%E5%9E%8B-2023-02-09"
+    },
+    "台灣人壽|8F1NTTW0703": {
+      "code": "8F1NTTW0703",
+      "name": "新金關懷豁免保險費保險附約A型0101",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 958,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/8F1NTTW0703-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%87%91%E9%97%9C%E6%87%B7%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84A%E5%9E%8B0101-2023-02-09"
+    },
+    "台灣人壽|8G0NTTW0803": {
+      "code": "8G0NTTW0803",
+      "name": "新金關懷豁免保險費保險附約B型",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 958,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/8G0NTTW0803-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%87%91%E9%97%9C%E6%87%B7%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84B%E5%9E%8B-2023-02-09"
+    },
+    "台灣人壽|8H1NTTW0303": {
+      "code": "8H1NTTW0303",
+      "name": "新金關愛豁免保險費保險附約A型0101",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 958,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/8H1NTTW0303-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%87%91%E9%97%9C%E6%84%9B%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84A%E5%9E%8B0101-2023-02-09"
     },
     "新光人壽|8KA": {
       "code": "8KA",
@@ -551,6 +671,16 @@
       "popularity": 64,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/95A-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E9%91%AB%E5%AE%89%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84-2024-10-01"
+    },
+    "新光人壽|9YA": {
+      "code": "9YA",
+      "name": "MTL多型態定期壽險標準定義",
+      "insurer": "新光人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 2340,
+      "effectiveDate": "2025-01-01",
+      "sourceUrl": "https://finfo.tw/products/9YA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BDMTL%E5%A4%9A%E5%9E%8B%E6%85%8B%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E6%A8%99%E6%BA%96%E5%AE%9A%E7%BE%A9-2025-01-01"
     },
     "元大人壽|A1": {
       "code": "A1",
@@ -772,6 +902,26 @@
       "effectiveDate": "2026-05-20",
       "sourceUrl": "https://finfo.tw/products/ACLCN001-%E4%BF%9D%E8%AA%A0%E4%BA%BA%E5%A3%BD%E8%B1%90%E5%88%A9%E9%9B%99%E6%94%B6%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2026-05-20"
     },
+    "保誠人壽|ACLPEN18": {
+      "code": "ACLPEN18",
+      "name": "樂盈雙收終身保險定期給付型",
+      "insurer": "保誠人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-04-21",
+      "sourceUrl": "https://finfo.tw/products/ACLPEN18-%E4%BF%9D%E8%AA%A0%E4%BA%BA%E5%A3%BD%E6%A8%82%E7%9B%88%E9%9B%99%E6%94%B6%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2023-04-21"
+    },
+    "保誠人壽|ACLPEN22": {
+      "code": "ACLPEN22",
+      "name": "金會旺終身保險定期給付型",
+      "insurer": "保誠人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-07-17",
+      "sourceUrl": "https://finfo.tw/products/ACLPEN22-%E4%BF%9D%E8%AA%A0%E4%BA%BA%E5%A3%BD%E9%87%91%E6%9C%83%E6%97%BA%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2023-07-17"
+    },
     "保誠人壽|ACLPEN25": {
       "code": "ACLPEN25",
       "name": "富享雙收終身保險定期給付型",
@@ -971,6 +1121,16 @@
       "popularity": 1,
       "effectiveDate": "2026-05-13",
       "sourceUrl": "https://finfo.tw/products/ADDRC-%E5%AE%89%E9%81%94%E4%BA%BA%E5%A3%BD%E4%BF%9D%E5%B9%B3%E5%AE%89%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%A4%9A%E5%80%8D%E5%9E%8B%E6%84%8F%E5%A4%96%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84115-2026-05-13"
+    },
+    "富邦人壽|ADE": {
+      "code": "ADE",
+      "name": "平安寶意外傷害暨兒童傷害失能保險附約",
+      "insurer": "富邦人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 2856,
+      "effectiveDate": "2023-08-08",
+      "sourceUrl": "https://finfo.tw/products/ADE-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%B9%B3%E5%AE%89%E5%AF%B6%E6%84%8F%E5%A4%96%E5%82%B7%E5%AE%B3%E6%9A%A8%E5%85%92%E7%AB%A5%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-08-08"
     },
     "富邦人壽|ADG": {
       "code": "ADG",
@@ -1242,6 +1402,26 @@
       "effectiveDate": "2026-01-22",
       "sourceUrl": "https://finfo.tw/products/AJC1-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E4%BA%AB%E5%B9%B3%E5%AE%89%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2026-01-22"
     },
+    "富邦人壽|AJD": {
+      "code": "AJD",
+      "name": "金友利終身保險",
+      "insurer": "富邦人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-05-15",
+      "sourceUrl": "https://finfo.tw/products/AJD-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%91%E5%8F%8B%E5%88%A9%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2023-05-15"
+    },
+    "富邦人壽|AJE": {
+      "code": "AJE",
+      "name": "金享平安終身保險",
+      "insurer": "富邦人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-03-31",
+      "sourceUrl": "https://finfo.tw/products/AJE-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%91%E4%BA%AB%E5%B9%B3%E5%AE%89%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2023-03-31"
+    },
     "富邦人壽|AJF": {
       "code": "AJF",
       "name": "全鑫如意保險",
@@ -1411,6 +1591,26 @@
       "popularity": 0,
       "effectiveDate": "2024-09-23",
       "sourceUrl": "https://finfo.tw/products/AOR-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%B7%BB%E5%AE%88%E8%AD%B7%E5%A4%B1%E8%83%BD%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-09-23"
+    },
+    "台灣人壽|AP0NTPA1005": {
+      "code": "AP0NTPA1005",
+      "name": "龍平安傷害保險附約",
+      "insurer": "台灣人壽",
+      "saleStatus": "active",
+      "rateStatus": "ready",
+      "popularity": 2856,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/AP0NTPA1005-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E9%BE%8D%E5%B9%B3%E5%AE%89%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
+    },
+    "全球人壽|APA": {
+      "code": "APA",
+      "name": "益享人生傷害保險",
+      "insurer": "全球人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/APA-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E7%9B%8A%E4%BA%AB%E4%BA%BA%E7%94%9F%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2023-02-09"
     },
     "凱基人壽|APAED": {
       "code": "APAED",
@@ -1732,6 +1932,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/APWHPL-%E5%87%B1%E5%9F%BA%E4%BA%BA%E5%A3%BD%E9%91%AB%E5%AE%89%E5%88%A9%E5%BE%97%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%EF%BC%8D%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2025-01-01"
     },
+    "保誠人壽|ARDPLN4": {
+      "code": "ARDPLN4",
+      "name": "傳鑫意終身壽險定額給付型",
+      "insurer": "保誠人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-03-13",
+      "sourceUrl": "https://finfo.tw/products/ARDPLN4-%E4%BF%9D%E8%AA%A0%E4%BA%BA%E5%A3%BD%E5%82%B3%E9%91%AB%E6%84%8F%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E5%AE%9A%E9%A1%8D%E7%B5%A6%E4%BB%98%E5%9E%8B-2023-03-13"
+    },
     "保誠人壽|ARDPLN6": {
       "code": "ARDPLN6",
       "name": "富貴世代終身壽險定期給付型",
@@ -1862,6 +2072,16 @@
       "effectiveDate": "2026-02-09",
       "sourceUrl": "https://finfo.tw/products/ARLPLN25-%E4%BF%9D%E8%AA%A0%E4%BA%BA%E5%A3%BD%E9%87%91%E5%AF%B6%E8%B2%9D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E5%AE%9A%E9%A1%8D%E7%B5%A6%E4%BB%98%E5%9E%8B-2026-02-09"
     },
+    "保誠人壽|ARLPLN6": {
+      "code": "ARLPLN6",
+      "name": "福康滿利終身壽險定期給付型",
+      "insurer": "保誠人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-04-21",
+      "sourceUrl": "https://finfo.tw/products/ARLPLN6-%E4%BF%9D%E8%AA%A0%E4%BA%BA%E5%A3%BD%E7%A6%8F%E5%BA%B7%E6%BB%BF%E5%88%A9%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2023-04-21"
+    },
     "保誠人壽|ARLPLN7": {
       "code": "ARLPLN7",
       "name": "樂享傳家終身壽險定期給付型",
@@ -1942,6 +2162,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/ASGRLB1-%E4%BF%9D%E8%AA%A0%E4%BA%BA%E5%A3%BD%E6%A8%82%E9%BD%A1%E9%95%B7%E9%9D%92%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
     },
+    "台灣人壽|AU0": {
+      "code": "AU0",
+      "name": "傷害醫療保險金日額附約",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/AU0-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%87%91%E6%97%A5%E9%A1%8D%E9%99%84%E7%B4%84-2023-02-09"
+    },
     "保誠人壽|AUCCR": {
       "code": "AUCCR",
       "name": "一年定期防癌帳戶型健康保險附約",
@@ -2001,6 +2231,26 @@
       "popularity": 1,
       "effectiveDate": "2024-08-23",
       "sourceUrl": "https://finfo.tw/products/AWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%BF%83%E5%AE%89%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+    },
+    "南山人壽|AWTPL2": {
+      "code": "AWTPL2",
+      "name": "添添享福2利率變動型終身壽險定期給付型",
+      "insurer": "南山人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-09-24",
+      "sourceUrl": "https://finfo.tw/products/AWTPL2-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%B7%BB%E6%B7%BB%E4%BA%AB%E7%A6%8F2%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2023-09-24"
+    },
+    "遠雄人壽|AX1": {
+      "code": "AX1",
+      "name": "富貴喜來登利率變動型終身還本保險",
+      "insurer": "遠雄人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-02-17",
+      "sourceUrl": "https://finfo.tw/products/AX1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E5%AF%8C%E8%B2%B4%E5%96%9C%E4%BE%86%E7%99%BB%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E9%82%84%E6%9C%AC%E4%BF%9D%E9%9A%AA-2023-02-17"
     },
     "台灣人壽|AY1": {
       "code": "AY1",
@@ -2151,6 +2401,16 @@
       "popularity": 30,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/BIA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E9%95%B7%E7%85%A7%E5%BF%83%E5%AE%89%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-10-01"
+    },
+    "台灣人壽|BJ0NYAH0104": {
+      "code": "BJ0NYAH0104",
+      "name": "新傷害醫療保險金日額附約",
+      "insurer": "台灣人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/BJ0NYAH0104-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%87%91%E6%97%A5%E9%A1%8D%E9%99%84%E7%B4%84-2023-02-09"
     },
     "新光人壽|BJA": {
       "code": "BJA",
@@ -2692,13 +2952,23 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/CINN-%E5%8F%B0%E6%96%B0%E4%BA%BA%E5%A3%BD%E6%B0%B8%E4%BF%9D%E5%AE%89%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
     },
+    "台灣人壽|CIR4NYCI0402": {
+      "code": "CIR4NYCI0402",
+      "name": "金卡安心一年定期重大傷病健康保險附約",
+      "insurer": "台灣人壽",
+      "saleStatus": "active",
+      "rateStatus": "ready",
+      "popularity": 7632,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/CIR4NYCI0402-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E9%87%91%E5%8D%A1%E5%AE%89%E5%BF%83%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
+    },
     "遠雄人壽|CJ2": {
       "code": "CJ2",
       "name": "愛家守護五年定期癌症健康保險附約",
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 2937,
+      "popularity": 3005,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/CJ2-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%84%9B%E5%AE%B6%E5%AE%88%E8%AD%B7%E4%BA%94%E5%B9%B4%E5%AE%9A%E6%9C%9F%E7%99%8C%E7%97%87%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -3042,6 +3312,16 @@
       "effectiveDate": "2025-04-24",
       "sourceUrl": "https://finfo.tw/products/CV4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%AF%A6%E5%85%A8%E5%BF%83%E6%84%8FPLUS%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24"
     },
+    "新光人壽|CVA01": {
+      "code": "CVA01",
+      "name": "MYLOVE微型傷害醫療保險金附加條款",
+      "insurer": "新光人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-04-26",
+      "sourceUrl": "https://finfo.tw/products/CVA01-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BDMYLOVE%E5%BE%AE%E5%9E%8B%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%87%91%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2023-04-26"
+    },
     "遠雄人壽|CW1": {
       "code": "CW1",
       "name": "實足滿醫醫療定期保險",
@@ -3138,7 +3418,7 @@
       "insurer": "新光人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 41,
+      "popularity": 58,
       "effectiveDate": "2025-06-11",
       "sourceUrl": "https://finfo.tw/products/D3A-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E6%96%B0%E4%BE%9D%E9%9D%A0A%E5%9E%8B%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-06-11"
     },
@@ -3208,7 +3488,7 @@
       "insurer": "全球人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 6925,
+      "popularity": 7244,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/DCE-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E9%86%AB%E5%8D%A1%E8%AE%9A85%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
     },
@@ -3242,6 +3522,16 @@
       "effectiveDate": "2024-01-27",
       "sourceUrl": "https://finfo.tw/products/DCTEB3-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%82%B5%E6%AC%8A%E5%82%B5%E5%8B%99%E7%AF%84%E5%9C%8D%E5%85%A7%E5%8F%97%E7%9B%8A%E4%BA%BA%E6%8C%87%E5%AE%9A%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BEB3-2024-01-27"
     },
+    "宏泰人壽|DCV": {
+      "code": "DCV",
+      "name": "享安心失能健康保險附約",
+      "insurer": "宏泰人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 317,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/DCV-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%A4%B1%E8%83%BD%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
+    },
     "元大人壽|DD": {
       "code": "DD",
       "name": "重大疾病暨特定傷病健康保險附約II",
@@ -3251,6 +3541,16 @@
       "popularity": 1,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/DD-%E5%85%83%E5%A4%A7%E4%BA%BA%E5%A3%BD%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E6%9A%A8%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84II-2024-10-01"
+    },
+    "安聯人壽|DD5N": {
+      "code": "DD5N",
+      "name": "新五年定期重大疾病暨特定傷病健康保險108",
+      "insurer": "安聯人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 7632,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/DD5N-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E6%96%B0%E4%BA%94%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E6%9A%A8%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA108-2023-02-09"
     },
     "新光人壽|DDA": {
       "code": "DDA",
@@ -3262,6 +3562,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/DDA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E9%95%B7%E7%85%A7%E4%B9%85%E4%B9%85A%E5%9E%8B%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01"
     },
+    "安聯人壽|DDAR": {
+      "code": "DDAR",
+      "name": "安心寶重大疾病暨特定傷病健康保險附約109",
+      "insurer": "安聯人壽",
+      "saleStatus": "active",
+      "rateStatus": "ready",
+      "popularity": 7632,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/DDAR-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E5%AF%B6%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E6%9A%A8%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84109-2023-02-09"
+    },
     "安聯人壽|DDAR3": {
       "code": "DDAR3",
       "name": "安心寶重大疾病暨特定傷病健康保險附約109",
@@ -3271,6 +3581,16 @@
       "popularity": 0,
       "effectiveDate": "2024-09-25",
       "sourceUrl": "https://finfo.tw/products/DDAR3-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E5%AF%B6%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E6%9A%A8%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84109-2024-09-25"
+    },
+    "全球人壽|DDB": {
+      "code": "DDB",
+      "name": "重大疾病終身健康保險乙型",
+      "insurer": "全球人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 20,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/DDB-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E4%B9%99%E5%9E%8B-2023-02-09"
     },
     "安聯人壽|DDNR2": {
       "code": "DDNR2",
@@ -3452,6 +3772,16 @@
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/DR1-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%B2%BE%E6%BA%96%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2024-10-01"
     },
+    "安聯人壽|DR2A": {
+      "code": "DR2A",
+      "name": "新失能給付健康保險附約",
+      "insurer": "安聯人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 317,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/DR2A-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%A4%B1%E8%83%BD%E7%B5%A6%E4%BB%98%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
+    },
     "安達人壽|DRF": {
       "code": "DRF",
       "name": "從齒健康全面型定期保險",
@@ -3471,6 +3801,16 @@
       "popularity": 1,
       "effectiveDate": "2025-07-01",
       "sourceUrl": "https://finfo.tw/products/DS5-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%BA%B7%E6%B3%B0%E7%84%A1%E6%86%82PLUS%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-07-01"
+    },
+    "全球人壽|DSR": {
+      "code": "DSR",
+      "name": "重大疾病及特定傷病健康保險附約",
+      "insurer": "全球人壽",
+      "saleStatus": "active",
+      "rateStatus": "ready",
+      "popularity": 32,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/DSR-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%8F%8A%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
     },
     "國泰人壽|DT": {
       "code": "DT",
@@ -3602,6 +3942,16 @@
       "effectiveDate": "2024-09-23",
       "sourceUrl": "https://finfo.tw/products/EDA-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BDE%E7%9C%9F%E5%BF%83%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2024-09-23"
     },
+    "富邦人壽|EDB": {
+      "code": "EDB",
+      "name": "E關懷重大疾病定期健康保險甲型",
+      "insurer": "富邦人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 7632,
+      "effectiveDate": "2023-09-11",
+      "sourceUrl": "https://finfo.tw/products/EDB-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BDE%E9%97%9C%E6%87%B7%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2023-09-11"
+    },
     "富邦人壽|EDB1": {
       "code": "EDB1",
       "name": "E關懷重大疾病定期健康保險甲型",
@@ -3612,6 +3962,16 @@
       "effectiveDate": "2024-09-23",
       "sourceUrl": "https://finfo.tw/products/EDB1-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BDE%E9%97%9C%E6%87%B7%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2024-09-23"
     },
+    "宏泰人壽|EDD": {
+      "code": "EDD",
+      "name": "E重大疾病定期健康保險甲型",
+      "insurer": "宏泰人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/EDD-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BDE%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2023-02-09"
+    },
     "元大人壽|EF": {
       "code": "EF",
       "name": "E定罩定期壽險",
@@ -3621,6 +3981,16 @@
       "popularity": 0,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/EF-%E5%85%83%E5%A4%A7%E4%BA%BA%E5%A3%BDE%E5%AE%9A%E7%BD%A9%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2025-01-01"
+    },
+    "富邦人壽|EF15": {
+      "code": "EF15",
+      "name": "安心寶意外傷害保險附約續保年齡批註條款",
+      "insurer": "富邦人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 958,
+      "effectiveDate": "2023-08-08",
+      "sourceUrl": "https://finfo.tw/products/EF15-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E5%AF%B6%E6%84%8F%E5%A4%96%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E7%BA%8C%E4%BF%9D%E5%B9%B4%E9%BD%A1%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2023-08-08"
     },
     "富邦人壽|EF24": {
       "code": "EF24",
@@ -3892,6 +4262,36 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/EPXIPL-%E5%87%B1%E5%9F%BA%E4%BA%BA%E5%A3%BD%E5%82%B3%E5%AF%8C%E4%B8%80%E7%94%9F%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2025-01-01"
     },
+    "富邦人壽|ESA1": {
+      "code": "ESA1",
+      "name": "新E桶金利率變動型年金保險甲型",
+      "insurer": "富邦人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-05-31",
+      "sourceUrl": "https://finfo.tw/products/ESA1-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0E%E6%A1%B6%E9%87%91%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E5%B9%B4%E9%87%91%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2023-05-31"
+    },
+    "富邦人壽|ESB1": {
+      "code": "ESB1",
+      "name": "新豪開鑫利率變動型年金保險甲型",
+      "insurer": "富邦人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-05-31",
+      "sourceUrl": "https://finfo.tw/products/ESB1-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E8%B1%AA%E9%96%8B%E9%91%AB%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E5%B9%B4%E9%87%91%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2023-05-31"
+    },
+    "三商美邦人壽|ESLH": {
+      "code": "ESLH",
+      "name": "溢享樂活長期照顧終身健康保險A型",
+      "insurer": "三商美邦人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2026-09-18",
+      "sourceUrl": "https://finfo.tw/products/ESLH-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E4%BA%AB%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2026-09-18"
+    },
     "元大人壽|ET": {
       "code": "ET",
       "name": "GOOD人生一年期定期壽險",
@@ -4011,6 +4411,16 @@
       "popularity": 3,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/FCB-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%81%A5%E5%BA%B7%E4%B8%80%E5%B9%B4%E6%9C%9F%E7%99%8C%E7%97%87%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
+    },
+    "宏泰人壽|FCC": {
+      "code": "FCC",
+      "name": "真健康防癌終身健康保險",
+      "insurer": "宏泰人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 3,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/FCC-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%81%A5%E5%BA%B7%E9%98%B2%E7%99%8C%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-02-09"
     },
     "宏泰人壽|FCD": {
       "code": "FCD",
@@ -4732,6 +5142,26 @@
       "effectiveDate": "2026-06-18",
       "sourceUrl": "https://finfo.tw/products/HC1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E9%86%AB%E5%8D%A1%E9%80%9A%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-06-18"
     },
+    "南山人壽|HCAB2": {
+      "code": "HCAB2",
+      "name": "滿溢久久2癌症醫療健康保險",
+      "insurer": "南山人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 15,
+      "effectiveDate": "2023-02-11",
+      "sourceUrl": "https://finfo.tw/products/HCAB2-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%BB%BF%E6%BA%A2%E4%B9%85%E4%B9%852%E7%99%8C%E7%97%87%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-02-11"
+    },
+    "南山人壽|HCAR2": {
+      "code": "HCAR2",
+      "name": "滿溢久久2癌症醫療健康保險附約",
+      "insurer": "南山人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 14,
+      "effectiveDate": "2023-02-11",
+      "sourceUrl": "https://finfo.tw/products/HCAR2-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%BB%BF%E6%BA%A2%E4%B9%85%E4%B9%852%E7%99%8C%E7%97%87%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-11"
+    },
     "宏泰人壽|HCB": {
       "code": "HCB",
       "name": "健康一世終身醫療健康保險",
@@ -4741,6 +5171,16 @@
       "popularity": 0,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/HCB-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%81%A5%E5%BA%B7%E4%B8%80%E4%B8%96%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-10-01"
+    },
+    "臺銀人壽|HD": {
+      "code": "HD",
+      "name": "安順久久重大疾病終身健康保險乙型112",
+      "insurer": "臺銀人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 7632,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/HD-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E5%AE%89%E9%A0%86%E4%B9%85%E4%B9%85%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E4%B9%99%E5%9E%8B112-2023-02-09"
     },
     "國泰人壽|HD5": {
       "code": "HD5",
@@ -4791,6 +5231,16 @@
       "popularity": 5,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/HE6-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E9%9B%84%E6%BA%AB%E9%A6%A8%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA103-2024-10-01"
+    },
+    "台新人壽|HF": {
+      "code": "HF",
+      "name": "住院醫療健康保險附約定額給付型",
+      "insurer": "台新人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 5078,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/HF-%E5%8F%B0%E6%96%B0%E4%BA%BA%E5%A3%BD%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%AE%9A%E9%A1%8D%E7%B5%A6%E4%BB%98%E5%9E%8B-2023-02-09"
     },
     "遠雄人壽|HF1": {
       "code": "HF1",
@@ -5042,6 +5492,16 @@
       "effectiveDate": "2024-08-19",
       "sourceUrl": "https://finfo.tw/products/HKR5-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%97%A5%E5%AE%89%E5%BF%83%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%AE%9A%E9%A1%8D%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-19"
     },
+    "臺銀人壽|HL": {
+      "code": "HL",
+      "name": "安順人生重大疾病終身保險112",
+      "insurer": "臺銀人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 7632,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/HL-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E5%AE%89%E9%A0%86%E4%BA%BA%E7%94%9F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA112-2023-02-09"
+    },
     "遠雄人壽|HL6": {
       "code": "HL6",
       "name": "健康久久手術醫療終身保險附約",
@@ -5071,6 +5531,16 @@
       "popularity": 0,
       "effectiveDate": "2026-01-22",
       "sourceUrl": "https://finfo.tw/products/HLR2-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%91%E4%BA%AB%E7%A6%8F%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%AE%9A%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-01-22"
+    },
+    "臺銀人壽|HM": {
+      "code": "HM",
+      "name": "享樂活終身醫療健康保險112",
+      "insurer": "臺銀人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 5078,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/HM-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E4%BA%AB%E6%A8%82%E6%B4%BB%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA112-2023-02-09"
     },
     "安聯人壽|HMR1": {
       "code": "HMR1",
@@ -5122,6 +5592,16 @@
       "effectiveDate": "2021-04-29",
       "sourceUrl": "https://finfo.tw/products/HNRC-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%96%B0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%8485-2021-04-29"
     },
+    "台灣人壽|HNRCNTYH0103": {
+      "code": "HNRCNTYH0103",
+      "name": "新住院醫療保險附約85",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 5078,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/HNRCNTYH0103-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%96%B0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%8485-2023-02-09"
+    },
     "台灣人壽|HNRD": {
       "code": "HNRD",
       "name": "祝安心自負額住院醫療健康保險附約",
@@ -5131,6 +5611,16 @@
       "popularity": 0,
       "effectiveDate": "2021-04-29",
       "sourceUrl": "https://finfo.tw/products/HNRD-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E7%A5%9D%E5%AE%89%E5%BF%83%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2021-04-29"
+    },
+    "台灣人壽|HNRDNTYH1502": {
+      "code": "HNRDNTYH1502",
+      "name": "祝安心自負額住院醫療健康保險附約",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 5078,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/HNRDNTYH1502-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E7%A5%9D%E5%AE%89%E5%BF%83%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
     },
     "保誠人壽|HNTL": {
       "code": "HNTL",
@@ -5302,6 +5792,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/HS5-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%84%9B%E7%84%A1%E6%87%BC%E9%98%B2%E7%99%8C%E4%BF%9D%E6%9C%AC%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01"
     },
+    "宏泰人壽|HSA": {
+      "code": "HSA",
+      "name": "薰衣草醫療健康保險附約",
+      "insurer": "宏泰人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 5078,
+      "effectiveDate": "2023-03-21",
+      "sourceUrl": "https://finfo.tw/products/HSA-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%96%B0%E8%A1%A3%E8%8D%89%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-03-21"
+    },
     "宏泰人壽|HSB": {
       "code": "HSB",
       "name": "三倍防護住院醫療定期保險",
@@ -5381,6 +5881,16 @@
       "popularity": 0,
       "effectiveDate": "2023-11-17",
       "sourceUrl": "https://finfo.tw/products/HSN-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%BF%83%E5%AF%A6%E6%84%8F%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-11-17"
+    },
+    "富邦人壽|HST": {
+      "code": "HST",
+      "name": "實全一年期住院醫療健康保險附約",
+      "insurer": "富邦人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 5078,
+      "effectiveDate": "2023-09-11",
+      "sourceUrl": "https://finfo.tw/products/HST-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AF%A6%E5%85%A8%E4%B8%80%E5%B9%B4%E6%9C%9F%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-09-11"
     },
     "富邦人壽|HSV": {
       "code": "HSV",
@@ -5812,6 +6322,16 @@
       "effectiveDate": "2026-04-29",
       "sourceUrl": "https://finfo.tw/products/ICI-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E8%B1%90%E9%91%BD%E5%B9%B4%E5%B9%B4%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2026-04-29"
     },
+    "宏泰人壽|ICPA": {
+      "code": "ICPA",
+      "name": "天然災害傷害保險附約",
+      "insurer": "宏泰人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/ICPA-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%A4%A9%E7%84%B6%E7%81%BD%E5%AE%B3%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
+    },
     "合作金庫人壽|IDD02": {
       "code": "IDD02",
       "name": "一年定期重大疾病健康保險甲型",
@@ -5952,6 +6472,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/ILA-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BD%E9%87%91%E5%90%89%E8%AE%9A%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2025-01-01"
     },
+    "第一金人壽|ILC": {
+      "code": "ILC",
+      "name": "金夠利利率變動型終身壽險",
+      "insurer": "第一金人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 3,
+      "effectiveDate": "2023-03-01",
+      "sourceUrl": "https://finfo.tw/products/ILC-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BD%E9%87%91%E5%A4%A0%E5%88%A9%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2023-03-01"
+    },
     "台灣人壽|IPA": {
       "code": "IPA",
       "name": "意外傷害保險",
@@ -5972,6 +6502,16 @@
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/IPD-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BD%E5%BE%AE%E5%9E%8B%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2024-10-01"
     },
+    "第一金人壽|IPG": {
+      "code": "IPG",
+      "name": "E把罩重大疾病定期健康保險甲型1年期",
+      "insurer": "第一金人壽",
+      "saleStatus": "active",
+      "rateStatus": "ready",
+      "popularity": 2,
+      "effectiveDate": "2023-03-31",
+      "sourceUrl": "https://finfo.tw/products/IPG-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BDE%E6%8A%8A%E7%BD%A9%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B1%E5%B9%B4%E6%9C%9F-2023-03-31"
+    },
     "三商美邦人壽|ISAL": {
       "code": "ISAL",
       "name": "享安心小額終身壽險",
@@ -5981,6 +6521,16 @@
       "popularity": 0,
       "effectiveDate": "2026-01-01",
       "sourceUrl": "https://finfo.tw/products/ISAL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%B0%8F%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2026-01-01"
+    },
+    "第一金人壽|ISK": {
+      "code": "ISK",
+      "name": "E刷得利利率變動型年金保險甲型",
+      "insurer": "第一金人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-03-31",
+      "sourceUrl": "https://finfo.tw/products/ISK-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BDE%E5%88%B7%E5%BE%97%E5%88%A9%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E5%B9%B4%E9%87%91%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2023-03-31"
     },
     "安達人壽|ISPA": {
       "code": "ISPA",
@@ -6202,6 +6752,16 @@
       "effectiveDate": "2025-01-02",
       "sourceUrl": "https://finfo.tw/products/JH-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E7%9D%9B%E5%A5%BD%E4%BF%9D%E4%BF%9D%E9%9A%AA-2025-01-02"
     },
+    "國泰人壽|JHB": {
+      "code": "JHB",
+      "name": "宅心安一年定期住院日額暨在宅急症照護醫療健康保險",
+      "insurer": "國泰人壽",
+      "saleStatus": "active",
+      "rateStatus": "ready",
+      "popularity": 0,
+      "effectiveDate": "2026-10-27",
+      "sourceUrl": "https://finfo.tw/products/JHB-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%AE%85%E5%BF%83%E5%AE%89%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E6%9A%A8%E5%9C%A8%E5%AE%85%E6%80%A5%E7%97%87%E7%85%A7%E8%AD%B7%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-10-27"
+    },
     "三商美邦人壽|JHIRT": {
       "code": "JHIRT",
       "name": "珍愛一年期健康保險附約",
@@ -6282,6 +6842,16 @@
       "effectiveDate": "2025-08-15",
       "sourceUrl": "https://finfo.tw/products/JN-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E8%BB%8D%E4%BA%AB%E5%88%A9%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-08-15"
     },
+    "新光人壽|JNA": {
+      "code": "JNA",
+      "name": "非常健康終身健康保險附加條款",
+      "insurer": "新光人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 5078,
+      "effectiveDate": "2023-04-07",
+      "sourceUrl": "https://finfo.tw/products/JNA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E9%9D%9E%E5%B8%B8%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2023-04-07"
+    },
     "元大人壽|JO": {
       "code": "JO",
       "name": "親愛貝比終身醫療健康保險",
@@ -6301,6 +6871,16 @@
       "popularity": 4,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/JQA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E9%85%8D%E7%89%B9%E5%AE%9A%E8%99%95%E7%BD%AE%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
+    },
+    "新光人壽|JRA": {
+      "code": "JRA",
+      "name": "食在安心終身健康保險附加條款",
+      "insurer": "新光人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 5078,
+      "effectiveDate": "2023-04-07",
+      "sourceUrl": "https://finfo.tw/products/JRA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E9%A3%9F%E5%9C%A8%E5%AE%89%E5%BF%83%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2023-04-07"
     },
     "三商美邦人壽|JSDR": {
       "code": "JSDR",
@@ -6432,6 +7012,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/JY-%E5%85%83%E5%A4%A7%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%84%84%E9%81%94%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2025-01-01"
     },
+    "新光人壽|JYA": {
+      "code": "JYA",
+      "name": "GO健康終身健康保險",
+      "insurer": "新光人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 5078,
+      "effectiveDate": "2023-04-07",
+      "sourceUrl": "https://finfo.tw/products/JYA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BDGO%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-04-07"
+    },
     "元大人壽|JZ": {
       "code": "JZ",
       "name": "元滿富利率變動型終身壽險",
@@ -6541,6 +7131,16 @@
       "popularity": 2,
       "effectiveDate": "2024-12-31",
       "sourceUrl": "https://finfo.tw/products/KC1-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%BE%AE%E9%A6%A8%E5%BD%A9%E5%B0%8F%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2024-12-31"
+    },
+    "全球人壽|KDR": {
+      "code": "KDR",
+      "name": "幼幼安康健康保險附約",
+      "insurer": "全球人壽",
+      "saleStatus": "active",
+      "rateStatus": "ready",
+      "popularity": 0,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/KDR-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E5%B9%BC%E5%B9%BC%E5%AE%89%E5%BA%B7%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
     },
     "遠雄人壽|KHH": {
       "code": "KHH",
@@ -6752,6 +7352,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/LC520-%E5%8F%8B%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%A8%82%E6%89%B6%E7%85%A7%E8%AD%B7%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01"
     },
+    "國泰人壽|LCALCB": {
+      "code": "LCALCB",
+      "name": "樂齡守護長期照顧定期健康保險外溢型實物給付型保險商品",
+      "insurer": "國泰人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-09-14",
+      "sourceUrl": "https://finfo.tw/products/LCALCB-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%A8%82%E9%BD%A1%E5%AE%88%E8%AD%B7%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B%E5%AF%A6%E7%89%A9%E7%B5%A6%E4%BB%98%E5%9E%8B%E4%BF%9D%E9%9A%AA%E5%95%86%E5%93%81-2023-09-14"
+    },
     "全球人壽|LCD": {
       "code": "LCD",
       "name": "好照85定期健康保險",
@@ -6771,6 +7381,16 @@
       "popularity": 8,
       "effectiveDate": "2026-01-01",
       "sourceUrl": "https://finfo.tw/products/LCE-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E9%91%AB%E4%BA%AB%E7%85%A7%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%B5%A6%E4%BB%98%E6%9C%9F%E9%96%9310%E5%B9%B4-2026-01-01"
+    },
+    "國泰人壽|LDA": {
+      "code": "LDA",
+      "name": "睛智守護特定疾病定期保險外溢型",
+      "insurer": "國泰人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2026-10-27",
+      "sourceUrl": "https://finfo.tw/products/LDA-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9D%9B%E6%99%BA%E5%AE%88%E8%AD%B7%E7%89%B9%E5%AE%9A%E7%96%BE%E7%97%85%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27"
     },
     "元大人壽|LE": {
       "code": "LE",
@@ -6922,6 +7542,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/LF-%E5%85%83%E5%A4%A7%E4%BA%BA%E5%A3%BD%E5%85%83%E6%B0%A3%E8%AD%B7%E7%85%A7%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
     },
+    "台灣人壽|LI09": {
+      "code": "LI09",
+      "name": "生命尊嚴批註條款",
+      "insurer": "台灣人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-06-30",
+      "sourceUrl": "https://finfo.tw/products/LI09-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E7%94%9F%E5%91%BD%E5%B0%8A%E5%9A%B4%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2023-06-30"
+    },
     "全球人壽|LIR": {
       "code": "LIR",
       "name": "醫佑健康一年期醫療健康保險附約",
@@ -6941,6 +7571,36 @@
       "popularity": 0,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/LL-%E5%85%83%E5%A4%A7%E4%BA%BA%E5%A3%BD%E9%91%AB%E9%81%94%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E5%A2%9E%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2025-01-01"
+    },
+    "全球人壽|LLA": {
+      "code": "LLA",
+      "name": "樂齡有愛定期特定傷病健康保險",
+      "insurer": "全球人壽",
+      "saleStatus": "active",
+      "rateStatus": "ready",
+      "popularity": 31,
+      "effectiveDate": "2023-08-21",
+      "sourceUrl": "https://finfo.tw/products/LLA-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E6%A8%82%E9%BD%A1%E6%9C%89%E6%84%9B%E5%AE%9A%E6%9C%9F%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-08-21"
+    },
+    "全球人壽|LLB": {
+      "code": "LLB",
+      "name": "樂齡有保定期特定傷病健康保險",
+      "insurer": "全球人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 11,
+      "effectiveDate": "2023-08-21",
+      "sourceUrl": "https://finfo.tw/products/LLB-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E6%A8%82%E9%BD%A1%E6%9C%89%E4%BF%9D%E5%AE%9A%E6%9C%9F%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-08-21"
+    },
+    "全球人壽|LLC": {
+      "code": "LLC",
+      "name": "樂齡有心定期特定傷病健康保險",
+      "insurer": "全球人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 10,
+      "effectiveDate": "2023-08-21",
+      "sourceUrl": "https://finfo.tw/products/LLC-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E6%A8%82%E9%BD%A1%E6%9C%89%E5%BF%83%E5%AE%9A%E6%9C%9F%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-08-21"
     },
     "全球人壽|LLD": {
       "code": "LLD",
@@ -7111,6 +7771,26 @@
       "popularity": 0,
       "effectiveDate": "2025-02-17",
       "sourceUrl": "https://finfo.tw/products/LTE-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%8F%8B%E6%BA%A2%E5%81%A5%E5%BA%B7%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2025-02-17"
+    },
+    "富邦人壽|LTI1": {
+      "code": "LTI1",
+      "name": "新順馨長期照顧定期健康保險",
+      "insurer": "富邦人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 317,
+      "effectiveDate": "2023-05-15",
+      "sourceUrl": "https://finfo.tw/products/LTI1-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%A0%86%E9%A6%A8%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-05-15"
+    },
+    "富邦人壽|LTJ1": {
+      "code": "LTJ1",
+      "name": "新詠馨長期照顧終身壽險",
+      "insurer": "富邦人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 317,
+      "effectiveDate": "2023-05-15",
+      "sourceUrl": "https://finfo.tw/products/LTJ1-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E8%A9%A0%E9%A6%A8%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2023-05-15"
     },
     "富邦人壽|LTK": {
       "code": "LTK",
@@ -7518,7 +8198,7 @@
       "insurer": "凱基人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 87,
+      "popularity": 80,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/MAJIXA-%E5%87%B1%E5%9F%BA%E4%BA%BA%E5%A3%BD%E5%A5%BD%E6%B4%BB%E5%8A%9B%E4%B8%80%E5%B9%B4%E6%9C%9F%E9%98%B2%E7%99%8C%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -7798,7 +8478,7 @@
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 1867,
+      "popularity": 1929,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/MRE-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%AF%A6%E5%9C%A8%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -7908,7 +8588,7 @@
       "insurer": "新光人壽",
       "saleStatus": "active",
       "rateStatus": "missing",
-      "popularity": 505,
+      "popularity": 445,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/N2-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E5%A4%A7%E5%AE%89%E5%AE%89%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -8072,6 +8752,16 @@
       "effectiveDate": "2024-09-25",
       "sourceUrl": "https://finfo.tw/products/NAMRA-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E6%96%B0%E6%84%8F%E5%A4%96%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E9%99%90%E9%A1%8D%E5%AF%A6%E6%94%AF%E5%AF%A6%E4%BB%98%E5%9E%8B113-2024-09-25"
     },
+    "台灣人壽|NAMRNAMR1402": {
+      "code": "NAMRNAMR1402",
+      "name": "龍好意實支實付型傷害醫療保險附約",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/NAMRNAMR1402-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E9%BE%8D%E5%A5%BD%E6%84%8F%E5%AF%A6%E6%94%AF%E5%AF%A6%E4%BB%98%E5%9E%8B%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
+    },
     "南山人壽|NATE": {
       "code": "NATE",
       "name": "多利多鑫利率變動型還本終身保險定期給付型",
@@ -8232,6 +8922,16 @@
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/NDP-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%8F%8A%E5%9A%B4%E9%87%8D%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
+    "安聯人壽|NDR1": {
+      "code": "NDR1",
+      "name": "享安心失能照護健康保險附約",
+      "insurer": "安聯人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 317,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/NDR1-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%A4%B1%E8%83%BD%E7%85%A7%E8%AD%B7%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
+    },
     "新光人壽|NDRB": {
       "code": "NDRB",
       "name": "重大疾病終身健康保險附約乙型",
@@ -8312,6 +9012,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/NH10-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E5%AF%B6%E6%BB%BF%E6%BB%BF%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
     },
+    "台灣人壽|NHB": {
+      "code": "NHB",
+      "name": "實支實付醫療健康保險",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 5078,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/NHB-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%AF%A6%E6%94%AF%E5%AF%A6%E4%BB%98%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-02-09"
+    },
     "新光人壽|NHICIR": {
       "code": "NHICIR",
       "name": "長保安心重大傷病一年期健康保險附約",
@@ -8371,6 +9081,16 @@
       "popularity": 6,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/NHPH0208-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%96%B0%E4%BF%9D%E5%AE%89%E5%BF%83%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
+    },
+    "安聯人壽|NHR": {
+      "code": "NHR",
+      "name": "寶滿多重大傷病健康保險附約",
+      "insurer": "安聯人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 7632,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/NHR-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E5%AF%B6%E6%BB%BF%E5%A4%9A%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
     },
     "安聯人壽|NHRA": {
       "code": "NHRA",
@@ -8532,6 +9252,26 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/NPA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E6%B4%BB%E5%8A%9B%E5%AE%89%E5%BF%83%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AANEW-2025-01-01"
     },
+    "宏泰人壽|NPC": {
+      "code": "NPC",
+      "name": "意吉棒終身傷害保險",
+      "insurer": "宏泰人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/NPC-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%84%8F%E5%90%89%E6%A3%92%E7%B5%82%E8%BA%AB%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2023-02-09"
+    },
+    "宏泰人壽|NPD": {
+      "code": "NPD",
+      "name": "意吉棒終身傷害保險附約",
+      "insurer": "宏泰人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-02-09",
+      "sourceUrl": "https://finfo.tw/products/NPD-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%84%8F%E5%90%89%E6%A3%92%E7%B5%82%E8%BA%AB%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09"
+    },
     "宏泰人壽|NPE": {
       "code": "NPE",
       "name": "超吉棒終身保險",
@@ -8631,6 +9371,16 @@
       "popularity": 3,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/NSTR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E7%A5%A5%E9%A0%86%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84-2025-01-01"
+    },
+    "安聯人壽|NTC": {
+      "code": "NTC",
+      "name": "樂齡長青癌症定期健康保險",
+      "insurer": "安聯人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-09-28",
+      "sourceUrl": "https://finfo.tw/products/NTC-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E6%A8%82%E9%BD%A1%E9%95%B7%E9%9D%92%E7%99%8C%E7%97%87%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-09-28"
     },
     "台灣人壽|NTCC0506": {
       "code": "NTCC0506",
@@ -8742,6 +9492,16 @@
       "effectiveDate": "2026-07-01",
       "sourceUrl": "https://finfo.tw/products/NTCI0803-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E9%96%A3%E5%8D%A1%E5%AE%89%E5%BF%83100%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-07-01"
     },
+    "台灣人壽|NTCI0901": {
+      "code": "NTCI0901",
+      "name": "大大安心100重大疾病甲型暨特定傷病終身健康保險",
+      "insurer": "台灣人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 7632,
+      "effectiveDate": "2023-09-20",
+      "sourceUrl": "https://finfo.tw/products/NTCI0901-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%A4%A7%E5%A4%A7%E5%AE%89%E5%BF%83100%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%94%B2%E5%9E%8B%E6%9A%A8%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-09-20"
+    },
     "台灣人壽|NTCI0902": {
       "code": "NTCI0902",
       "name": "大大安心100重大疾病甲型暨特定傷病終身健康保險",
@@ -8771,6 +9531,16 @@
       "popularity": 0,
       "effectiveDate": "2026-01-01",
       "sourceUrl": "https://finfo.tw/products/NTCI1101-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%BA%A2%E8%B5%B7%E5%81%A5%E6%99%BA%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-01-01"
+    },
+    "台灣人壽|NTCI1301": {
+      "code": "NTCI1301",
+      "name": "月月心安99重大傷病終身健康保險",
+      "insurer": "台灣人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2026-07-31",
+      "sourceUrl": "https://finfo.tw/products/NTCI1301-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%9C%88%E6%9C%88%E5%BF%83%E5%AE%8999%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-07-31"
     },
     "台灣人壽|NTIC0403": {
       "code": "NTIC0403",
@@ -8838,7 +9608,7 @@
       "insurer": "台灣人壽",
       "saleStatus": "active",
       "rateStatus": "missing",
-      "popularity": 47,
+      "popularity": 44,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/NTIW1202-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%82%B3%E6%89%BF%E5%AF%8C%E8%B6%B3%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2025-01-01"
     },
@@ -9518,7 +10288,7 @@
       "insurer": "台灣人壽",
       "saleStatus": "active",
       "rateStatus": "missing",
-      "popularity": 156,
+      "popularity": 5,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/NTYA0902-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%85%A8%E6%96%B9%E4%BD%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -9551,6 +10321,16 @@
       "popularity": 0,
       "effectiveDate": "2026-07-01",
       "sourceUrl": "https://finfo.tw/products/NTYH1604-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%A5%BD%E6%BB%BF%E6%BA%A2%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-07-01"
+    },
+    "台灣人壽|NTYH1701": {
+      "code": "NTYH1701",
+      "name": "實實在在住院醫療健康保險附約",
+      "insurer": "台灣人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 5078,
+      "effectiveDate": "2023-08-18",
+      "sourceUrl": "https://finfo.tw/products/NTYH1701-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%AF%A6%E5%AF%A6%E5%9C%A8%E5%9C%A8%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-08-18"
     },
     "台灣人壽|NTYH1801": {
       "code": "NTYH1801",
@@ -9828,7 +10608,7 @@
       "insurer": "台灣人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 41,
+      "popularity": 42,
       "effectiveDate": "2026-07-01",
       "sourceUrl": "https://finfo.tw/products/NYCC1002-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E6%84%9B%E6%BB%BF%E6%BA%A2%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E7%99%8C%E7%97%87%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-07-01"
     },
@@ -10081,6 +10861,16 @@
       "popularity": 0,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/PAA-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AF%8C%E8%B2%B4%E9%95%B7%E7%B4%85%E5%88%86%E7%B4%85%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2025-01-01"
+    },
+    "富邦人壽|PAB": {
+      "code": "PAB",
+      "name": "紅運年年分紅終身保險",
+      "insurer": "富邦人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-02-24",
+      "sourceUrl": "https://finfo.tw/products/PAB-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%B4%85%E9%81%8B%E5%B9%B4%E5%B9%B4%E5%88%86%E7%B4%85%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2023-02-24"
     },
     "富邦人壽|PAC": {
       "code": "PAC",
@@ -10468,7 +11258,7 @@
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 42,
+      "popularity": 69,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/QA6-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84110-2025-01-01"
     },
@@ -10702,6 +11492,16 @@
       "effectiveDate": "2026-06-10",
       "sourceUrl": "https://finfo.tw/products/R5D-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%82%B7%E5%AE%B3%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-06-10"
     },
+    "新光人壽|R8": {
+      "code": "R8",
+      "name": "實分滿溢醫療定期健康保險",
+      "insurer": "新光人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 2,
+      "effectiveDate": "2026-11-25",
+      "sourceUrl": "https://finfo.tw/products/R8-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E5%AF%A6%E5%88%86%E6%BB%BF%E6%BA%A2%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-11-25"
+    },
     "第一金人壽|RAD": {
       "code": "RAD",
       "name": "真鑫意定期保險",
@@ -10788,7 +11588,7 @@
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "missing",
-      "popularity": 1310,
+      "popularity": 1447,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/RHG-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E9%9B%84%E5%AE%89%E5%BA%B7%E9%86%AB%E7%99%82%E6%97%A5%E9%A1%8D%E7%B5%A6%E4%BB%98%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -10818,7 +11618,7 @@
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "missing",
-      "popularity": 65,
+      "popularity": 62,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/RHQ-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -10862,13 +11662,23 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/RLPLN7-%E4%BF%9D%E8%AA%A0%E4%BA%BA%E5%A3%BD%E6%A8%82%E4%BA%AB%E5%82%B3%E5%AE%B6%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2025-01-01"
     },
+    "遠雄人壽|RM3": {
+      "code": "RM3",
+      "name": "永康富醫療健康保險附約",
+      "insurer": "遠雄人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 5078,
+      "effectiveDate": "2023-06-01",
+      "sourceUrl": "https://finfo.tw/products/RM3-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%B0%B8%E5%BA%B7%E5%AF%8C%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-06-01"
+    },
     "遠雄人壽|RN1": {
       "code": "RN1",
       "name": "保安康重大傷病一年定期健康保險附約",
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 217,
+      "popularity": 165,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/RN1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E4%BF%9D%E5%AE%89%E5%BA%B7%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -10938,7 +11748,7 @@
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 1813,
+      "popularity": 1638,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/RQ1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%84%9B%E5%90%89%E6%99%82%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E7%99%8C%E7%97%87%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -10948,7 +11758,7 @@
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 57,
+      "popularity": 35,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/RSN-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%B0%B8%E5%AE%89%E5%BA%B7%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -10988,7 +11798,7 @@
       "insurer": "新光人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 118,
+      "popularity": 86,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/S2-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E6%97%A5%E9%A1%8D%E7%94%B2%E5%9E%8B%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -11041,6 +11851,16 @@
       "popularity": 42,
       "effectiveDate": "2024-09-14",
       "sourceUrl": "https://finfo.tw/products/SBBR-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%84%8F%E5%A4%96%E9%AA%A8%E6%8A%98%E5%8F%8A%E7%89%B9%E5%AE%9A%E6%89%8B%E8%A1%93%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-09-14"
+    },
+    "南山人壽|SC": {
+      "code": "SC",
+      "name": "長青滿溢癌症定期健康保險",
+      "insurer": "南山人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 1,
+      "effectiveDate": "2023-05-13",
+      "sourceUrl": "https://finfo.tw/products/SC-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E9%95%B7%E9%9D%92%E6%BB%BF%E6%BA%A2%E7%99%8C%E7%97%87%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-05-13"
     },
     "國泰人壽|SC1": {
       "code": "SC1",
@@ -11202,6 +12022,16 @@
       "effectiveDate": "2025-06-02",
       "sourceUrl": "https://finfo.tw/products/SDL-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%8D%A1%E5%AE%89%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2025-06-02"
     },
+    "南山人壽|SDLR2": {
+      "code": "SDLR2",
+      "name": "樂享健康2健康保險附約",
+      "insurer": "南山人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-03-11",
+      "sourceUrl": "https://finfo.tw/products/SDLR2-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%A8%82%E4%BA%AB%E5%81%A5%E5%BA%B72%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-03-11"
+    },
     "富邦人壽|SDM": {
       "code": "SDM",
       "name": "卡好康重大傷病終身健康保險",
@@ -11231,6 +12061,16 @@
       "popularity": 0,
       "effectiveDate": "2026-10-23",
       "sourceUrl": "https://finfo.tw/products/SDP-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%8D%A1%E5%91%B5%E8%AD%B7%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E4%BF%9D%E9%9A%AA-2026-10-23"
+    },
+    "台新人壽|SDR": {
+      "code": "SDR",
+      "name": "失能照護久久健康保險附約保障至65歲",
+      "insurer": "台新人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 317,
+      "effectiveDate": "2023-02-10",
+      "sourceUrl": "https://finfo.tw/products/SDR-%E5%8F%B0%E6%96%B0%E4%BA%BA%E5%A3%BD%E5%A4%B1%E8%83%BD%E7%85%A7%E8%AD%B7%E4%B9%85%E4%B9%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E4%BF%9D%E9%9A%9C%E8%87%B365%E6%AD%B2-2023-02-10"
     },
     "新光人壽|SEA": {
       "code": "SEA",
@@ -11622,6 +12462,16 @@
       "effectiveDate": "2025-08-15",
       "sourceUrl": "https://finfo.tw/products/T03U1-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%B9%B4%E5%AF%8CE%E5%B9%B4%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E5%B9%B4%E9%87%91%E4%BF%9D%E9%9A%AA-2025-08-15"
     },
+    "台灣人壽|T04A1": {
+      "code": "T04A1",
+      "name": "金利HIGH利率變動型年金保險",
+      "insurer": "台灣人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-03-17",
+      "sourceUrl": "https://finfo.tw/products/T04A1-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E9%87%91%E5%88%A9HIGH%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E5%B9%B4%E9%87%91%E4%BF%9D%E9%9A%AA-2023-03-17"
+    },
     "台灣人壽|T04L3": {
       "code": "T04L3",
       "name": "新E點愛小額終身壽險115",
@@ -11661,6 +12511,26 @@
       "popularity": 0,
       "effectiveDate": "2021-12-01",
       "sourceUrl": "https://finfo.tw/products/T08F0-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%82%B3%E6%89%BF%E5%AF%8C%E6%BB%BF%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2021-12-01"
+    },
+    "台灣人壽|T10B0NTIW1501NTIW1801": {
+      "code": "T10B0NTIW1501NTIW1801",
+      "name": "金得利利率變動型增額終身壽險",
+      "insurer": "台灣人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-05-31",
+      "sourceUrl": "https://finfo.tw/products/T10B0NTIW1501NTIW1801-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E9%87%91%E5%BE%97%E5%88%A9%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E5%A2%9E%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2023-05-31"
+    },
+    "台灣人壽|T10D0NTIW1601": {
+      "code": "T10D0NTIW1601",
+      "name": "金福利利率變動型終身壽險",
+      "insurer": "台灣人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-05-09",
+      "sourceUrl": "https://finfo.tw/products/T10D0NTIW1601-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E9%87%91%E7%A6%8F%E5%88%A9%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2023-05-09"
     },
     "新光人壽|T11": {
       "code": "T11",
@@ -11912,6 +12782,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/TLR-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84-2025-01-01"
     },
+    "第一金人壽|TLWA": {
+      "code": "TLWA",
+      "name": "好安家定期壽險甲型",
+      "insurer": "第一金人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-03-24",
+      "sourceUrl": "https://finfo.tw/products/TLWA-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%AE%89%E5%AE%B6%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E7%94%B2%E5%9E%8B-2023-03-24"
+    },
     "第一金人壽|TLWA1": {
       "code": "TLWA1",
       "name": "好安家定期壽險甲型",
@@ -11921,6 +12801,16 @@
       "popularity": 0,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/TLWA1-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%AE%89%E5%AE%B6%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E7%94%B2%E5%9E%8B-2025-01-01"
+    },
+    "第一金人壽|TLWB": {
+      "code": "TLWB",
+      "name": "好安家定期壽險乙型",
+      "insurer": "第一金人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-03-24",
+      "sourceUrl": "https://finfo.tw/products/TLWB-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%AE%89%E5%AE%B6%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E4%B9%99%E5%9E%8B-2023-03-24"
     },
     "第一金人壽|TLWB1": {
       "code": "TLWB1",
@@ -12222,6 +13112,16 @@
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/WBBR-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BDFUN%E5%BF%83%E7%94%9F%E6%B4%BB%E9%AA%A8%E6%8A%98%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
+    "遠雄人壽|WD1": {
+      "code": "WD1",
+      "name": "富貴喜洋洋利率變動型終身還本保險",
+      "insurer": "遠雄人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2340,
+      "effectiveDate": "2023-09-01",
+      "sourceUrl": "https://finfo.tw/products/WD1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E5%AF%8C%E8%B2%B4%E5%96%9C%E6%B4%8B%E6%B4%8B%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E9%82%84%E6%9C%AC%E4%BF%9D%E9%9A%AA-2023-09-01"
+    },
     "安達人壽|WDA": {
       "code": "WDA",
       "name": "憶路相伴終身健康保險",
@@ -12252,6 +13152,16 @@
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/WE1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E7%BE%8E%E6%BB%BF%E9%87%91%E4%BA%AB%E5%84%AA%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E5%A2%9E%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2025-01-01"
     },
+    "新光人壽|WEA": {
+      "code": "WEA",
+      "name": "GO普惠定期保險",
+      "insurer": "新光人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "ready",
+      "popularity": 2340,
+      "effectiveDate": "2023-06-14",
+      "sourceUrl": "https://finfo.tw/products/WEA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BDGO%E6%99%AE%E6%83%A0%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA-2023-06-14"
+    },
     "南山人壽|WEHS": {
       "code": "WEHS",
       "name": "實健溢百住院醫療終身保險",
@@ -12281,6 +13191,16 @@
       "popularity": 0,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/WFA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BDGO%E6%99%AE%E6%83%A0NEW%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA-2025-01-01"
+    },
+    "新光人壽|WFAHP": {
+      "code": "WFAHP",
+      "name": "GO普惠NEW健康促進回饋附加條款",
+      "insurer": "新光人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-09-01",
+      "sourceUrl": "https://finfo.tw/products/WFAHP-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BDGO%E6%99%AE%E6%83%A0NEW%E5%81%A5%E5%BA%B7%E4%BF%83%E9%80%B2%E5%9B%9E%E9%A5%8B%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2023-09-01"
     },
     "遠雄人壽|WG1": {
       "code": "WG1",
@@ -12381,6 +13301,16 @@
       "popularity": 0,
       "effectiveDate": "2025-01-01",
       "sourceUrl": "https://finfo.tw/products/WHL-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E9%87%8D%E5%A4%A7%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E4%BF%9D%E9%9A%AA-2025-01-01"
+    },
+    "第一金人壽|WHN": {
+      "code": "WHN",
+      "name": "E把罩重大疾病定期健康保險甲型20年期",
+      "insurer": "第一金人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-03-31",
+      "sourceUrl": "https://finfo.tw/products/WHN-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BDE%E6%8A%8A%E7%BD%A9%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B20%E5%B9%B4%E6%9C%9F-2023-03-31"
     },
     "遠雄人壽|WI1": {
       "code": "WI1",
@@ -12602,6 +13532,16 @@
       "effectiveDate": "2024-09-23",
       "sourceUrl": "https://finfo.tw/products/WPF1-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E8%A6%AA%E5%AD%90%E5%9E%8B%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84-2024-09-23"
     },
+    "富邦人壽|WPG": {
+      "code": "WPG",
+      "name": "雙享豁免保險費附約",
+      "insurer": "富邦人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 958,
+      "effectiveDate": "2023-07-01",
+      "sourceUrl": "https://finfo.tw/products/WPG-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%9B%99%E4%BA%AB%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84-2023-07-01"
+    },
     "富邦人壽|WPH": {
       "code": "WPH",
       "name": "吉福豁免保險費附約",
@@ -12772,6 +13712,16 @@
       "effectiveDate": "2025-04-17",
       "sourceUrl": "https://finfo.tw/products/WV4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%B6%85%E5%AF%A6%E5%9C%A8%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-17"
     },
+    "國泰人壽|X90": {
+      "code": "X90",
+      "name": "真關懷保險費豁免附約",
+      "insurer": "國泰人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 958,
+      "effectiveDate": "2023-08-31",
+      "sourceUrl": "https://finfo.tw/products/X90-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9C%9F%E9%97%9C%E6%87%B7%E4%BF%9D%E9%9A%AA%E8%B2%BB%E8%B1%81%E5%85%8D%E9%99%84%E7%B4%84-2023-08-31"
+    },
     "國泰人壽|X91": {
       "code": "X91",
       "name": "真關懷保險費豁免附約",
@@ -12828,7 +13778,7 @@
       "insurer": "全球人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 461,
+      "popularity": 545,
       "effectiveDate": "2024-09-30",
       "sourceUrl": "https://finfo.tw/products/XAN-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E8%87%BB%E5%B9%B3%E5%AE%89%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-09-30"
     },
@@ -12918,7 +13868,7 @@
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 2140,
+      "popularity": 2124,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/XCD-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E7%99%8C%E7%97%87%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -13068,7 +14018,7 @@
       "insurer": "全球人壽",
       "saleStatus": "discontinued",
       "rateStatus": "ready",
-      "popularity": 0,
+      "popularity": 5078,
       "effectiveDate": "2024-07-12",
       "sourceUrl": "https://finfo.tw/products/XHB-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E5%AF%A6%E5%9C%A8%E9%86%AB%E9%9D%A0%E9%86%AB%E7%99%82%E8%B2%BB%E7%94%A8%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-07-12"
     },
@@ -13118,7 +14068,7 @@
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "missing",
-      "popularity": 781,
+      "popularity": 670,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/XHQ-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E5%AF%B6%E8%B2%9D%E9%87%91%E4%BA%BA%E7%94%9F%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -13148,7 +14098,7 @@
       "insurer": "遠雄人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 91,
+      "popularity": 64,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/XJ1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%96%B0%E6%84%8F%E5%A4%A7%E5%8A%9B%E7%B5%82%E8%BA%AB%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2024-10-01"
     },
@@ -13158,7 +14108,7 @@
       "insurer": "國泰人壽",
       "saleStatus": "active",
       "rateStatus": "ready",
-      "popularity": 87,
+      "popularity": 105,
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/XJ2-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%87%91%E9%AA%A8%E5%8A%9B%E5%82%B7%E5%AE%B3%E6%9A%A8%E5%85%92%E7%AB%A5%E6%84%8F%E5%A4%96%E9%AA%A8%E6%8A%98%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
     },
@@ -13182,6 +14132,26 @@
       "effectiveDate": "2024-10-01",
       "sourceUrl": "https://finfo.tw/products/XL1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%84%8F%E8%B7%AF%E7%99%BC%E7%B5%82%E8%BA%AB%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2024-10-01"
     },
+    "全球人壽|XLB": {
+      "code": "XLB",
+      "name": "醫定照長期照顧終身健康保險附約",
+      "insurer": "全球人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-08-21",
+      "sourceUrl": "https://finfo.tw/products/XLB-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E9%86%AB%E5%AE%9A%E7%85%A7%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-08-21"
+    },
+    "全球人壽|XLC": {
+      "code": "XLC",
+      "name": "醫直照長期照顧終身健康保險附約給付期間10年",
+      "insurer": "全球人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 0,
+      "effectiveDate": "2023-08-21",
+      "sourceUrl": "https://finfo.tw/products/XLC-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E9%86%AB%E7%9B%B4%E7%85%A7%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E7%B5%A6%E4%BB%98%E6%9C%9F%E9%96%9310%E5%B9%B4-2023-08-21"
+    },
     "富邦人壽|XLX4": {
       "code": "XLX4",
       "name": "真享福平準終身壽險",
@@ -13201,6 +14171,16 @@
       "popularity": 823,
       "effectiveDate": "2026-06-29",
       "sourceUrl": "https://finfo.tw/products/XM1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%84%8F%E4%BD%B0%E5%88%86%E7%B5%82%E8%BA%AB%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2026-06-29"
+    },
+    "全球人壽|XMB": {
+      "code": "XMB",
+      "name": "傷害醫療保險附約",
+      "insurer": "全球人壽",
+      "saleStatus": "discontinued",
+      "rateStatus": "missing",
+      "popularity": 2856,
+      "effectiveDate": "2023-05-22",
+      "sourceUrl": "https://finfo.tw/products/XMB-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-05-22"
     },
     "全球人壽|XMBN": {
       "code": "XMBN",
@@ -13752,6 +14732,16 @@
       "effectiveDate": "2025-05-25",
       "sourceUrl": "https://finfo.tw/products/ZB6-%E5%87%B1%E5%9F%BA%E4%BA%BA%E5%A3%BD%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%88%86%E6%9C%9F%E4%BF%9D%E9%9A%AA%E9%87%91%E7%94%B3%E9%A0%98%E6%96%87%E4%BB%B6%E8%AA%BF%E6%95%B4%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2025-05-25"
     },
+    "國泰人壽|ZCM": {
+      "code": "ZCM",
+      "name": "鍾心滿福重大傷病定期保險外溢型實物給付型",
+      "insurer": "國泰人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 7632,
+      "effectiveDate": "2023-08-31",
+      "sourceUrl": "https://finfo.tw/products/ZCM-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E9%8D%BE%E5%BF%83%E6%BB%BF%E7%A6%8F%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B%E5%AF%A6%E7%89%A9%E7%B5%A6%E4%BB%98%E5%9E%8B-2023-08-31"
+    },
     "國泰人壽|ZCN": {
       "code": "ZCN",
       "name": "新鍾心滿福重大傷病定期保險外溢型",
@@ -13781,6 +14771,16 @@
       "popularity": 0,
       "effectiveDate": "2024-08-23",
       "sourceUrl": "https://finfo.tw/products/ZDDBR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E4%B9%99%E5%9E%8B107-2024-08-23"
+    },
+    "南山人壽|ZDDR2": {
+      "code": "ZDDR2",
+      "name": "至尊康祥重大疾病健康保險附約乙型",
+      "insurer": "南山人壽",
+      "saleStatus": "active",
+      "rateStatus": "missing",
+      "popularity": 1,
+      "effectiveDate": "2023-03-11",
+      "sourceUrl": "https://finfo.tw/products/ZDDR2-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E8%87%B3%E5%B0%8A%E5%BA%B7%E7%A5%A5%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E4%B9%99%E5%9E%8B-2023-03-11"
     },
     "元大人壽|ZH": {
       "code": "ZH",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T23:12:05.894Z",
+  "generatedAt": "2026-12-06T23:55:16.498Z",
   "sitemapUrl": "https://finfo.tw/sitemap.xml.gz",
   "sitemapPages": [
     {
@@ -15,14 +15,14 @@
     },
     {
       "url": "https://finfo.tw/sitemap2.xml.gz",
-      "locations": 1624,
+      "locations": 1663,
       "type": "urlset"
     }
   ],
-  "totalUrls": 51622,
-  "lifeProductVersions": 9191,
-  "uniqueCodes": 3818,
-  "duplicateCodeCount": 443,
+  "totalUrls": 51661,
+  "lifeProductVersions": 9228,
+  "uniqueCodes": 3830,
+  "duplicateCodeCount": 447,
   "duplicateCodes": [
     {
       "code": "06",
@@ -884,7 +884,7 @@
         "元大人壽",
         "新光人壽"
       ],
-      "versions": 3
+      "versions": 4
     },
     {
       "code": "ECTR",
@@ -966,6 +966,14 @@
         "凱基人壽"
       ],
       "versions": 6
+    },
+    {
+      "code": "ER",
+      "insurers": [
+        "臺銀人壽",
+        "國華人壽"
+      ],
+      "versions": 2
     },
     {
       "code": "ES",
@@ -1318,9 +1326,10 @@
         "保德信國際人壽",
         "台新人壽",
         "新光人壽",
-        "宏泰人壽"
+        "宏泰人壽",
+        "郵政簡易人壽"
       ],
-      "versions": 15
+      "versions": 16
     },
     {
       "code": "HF1",
@@ -1812,6 +1821,14 @@
       "versions": 2
     },
     {
+      "code": "LDA",
+      "insurers": [
+        "全球人壽",
+        "國泰人壽"
+      ],
+      "versions": 5
+    },
+    {
       "code": "LE",
       "insurers": [
         "中國信託人壽",
@@ -1857,7 +1874,7 @@
         "中國人壽",
         "凱基人壽"
       ],
-      "versions": 3
+      "versions": 5
     },
     {
       "code": "LEGOTA",
@@ -2276,9 +2293,9 @@
         "台灣人壽",
         "國泰人壽",
         "法國巴黎人壽",
-        "康健人壽",
         "中國人壽",
         "法商法國巴黎人壽",
+        "康健人壽",
         "保誠人壽",
         "元大人壽",
         "安聯人壽",
@@ -2287,7 +2304,7 @@
         "中央人壽",
         "新光人壽"
       ],
-      "versions": 88
+      "versions": 87
     },
     {
       "code": "NA",
@@ -2890,6 +2907,14 @@
       "versions": 3
     },
     {
+      "code": "R8",
+      "insurers": [
+        "中國人壽",
+        "新光人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "RAC",
       "insurers": [
         "第一金人壽",
@@ -3324,6 +3349,14 @@
       "versions": 3
     },
     {
+      "code": "VCI",
+      "insurers": [
+        "康健人壽",
+        "第一金人壽"
+      ],
+      "versions": 4
+    },
+    {
       "code": "VDA",
       "insurers": [
         "康健人壽",
@@ -3708,7 +3741,7 @@
         "第一金人壽",
         "安聯人壽"
       ],
-      "versions": 5
+      "versions": 6
     },
     {
       "code": "YP",
@@ -3746,168 +3779,118 @@
     }
   ],
   "changes": {
-    "addedCount": 18,
-    "updatedCount": 7,
+    "addedCount": 12,
+    "updatedCount": 5,
     "removedFromSitemapCount": 0,
     "addedProducts": [
       {
-        "code": "261",
-        "insurer": "台灣人壽",
-        "name": "新終身防癌健康保險",
-        "effectiveDate": "1961-01-01"
-      },
-      {
-        "code": "ADHWL",
-        "insurer": "友邦人壽",
-        "name": "憶生守護終身保險",
-        "effectiveDate": "2026-09-23"
-      },
-      {
-        "code": "AHIA",
-        "insurer": "三商美邦人壽",
-        "name": "安心醫靠住院醫療定期健康保險A型",
-        "effectiveDate": "2025-05-14"
-      },
-      {
-        "code": "ALDHA",
-        "insurer": "中國人壽",
-        "name": "元氣御守終身保險",
-        "effectiveDate": "2013-03-01"
-      },
-      {
-        "code": "AWPNTR5",
-        "insurer": "保誠人壽",
-        "name": "一年期失能豁免保險費保險附約甲型",
-        "effectiveDate": "2024-09-30"
-      },
-      {
-        "code": "AWPNTR6",
-        "insurer": "保誠人壽",
-        "name": "一年期失能豁免保險費健康保險附約乙型",
-        "effectiveDate": "2024-09-30"
-      },
-      {
-        "code": "AWTPL2",
-        "insurer": "南山人壽",
-        "name": "添添享福2利率變動型終身壽險定期給付型",
-        "effectiveDate": "2023-09-24"
-      },
-      {
-        "code": "CLEA",
-        "insurer": "安泰人壽",
-        "name": "兒童教育終身壽險",
-        "effectiveDate": "1999-09-14"
-      },
-      {
-        "code": "ILTC",
-        "insurer": "三商美邦人壽",
-        "name": "愛樂活長期照顧終身健康保險",
-        "effectiveDate": "2022-12-27"
-      },
-      {
-        "code": "JHIRT",
-        "insurer": "三商美邦人壽",
-        "name": "珍愛一年期健康保險附約",
-        "effectiveDate": "2024-08-23"
-      },
-      {
-        "code": "MAC",
-        "insurer": "三商美邦人壽",
-        "name": "超安康防癌定期健康保險",
-        "effectiveDate": "2024-08-23"
-      },
-      {
-        "code": "MJHI",
-        "insurer": "三商美邦人壽",
-        "name": "滿健康終身醫療健康保險",
-        "effectiveDate": "2025-01-03"
-      },
-      {
-        "code": "NLHIR",
-        "insurer": "三商美邦人壽",
-        "name": "新樂健康終身醫療健康保險附約",
-        "effectiveDate": "2024-08-23"
-      },
-      {
-        "code": "SDHIR",
-        "insurer": "三商美邦人壽",
-        "name": "享放心傷害醫療住院日額保險附約",
-        "effectiveDate": "2024-08-23"
-      },
-      {
-        "code": "SSA",
-        "insurer": "三商美邦人壽",
-        "name": "心享安防癌定期健康保險",
-        "effectiveDate": "2024-08-23"
-      },
-      {
-        "code": "TLPA",
-        "insurer": "合作金庫人壽",
-        "name": "加倍守護123定期保險",
+        "code": "9YA",
+        "insurer": "新光人壽",
+        "name": "MTL多型態定期壽險標準定義",
         "effectiveDate": "2025-01-01"
       },
       {
-        "code": "TSL",
-        "insurer": "台灣人壽",
-        "name": "超金采利率變動型增額終身壽險",
-        "effectiveDate": "2016-01-01"
+        "code": "AHV",
+        "insurer": "富邦人壽",
+        "name": "金康福保本終身保險",
+        "effectiveDate": "2012-07-01"
       },
       {
-        "code": "YHNR",
-        "insurer": "安聯人壽",
-        "name": "日日安健康保險附約",
-        "effectiveDate": "2026-09-15"
+        "code": "APAES",
+        "insurer": "中國人壽",
+        "name": "特定意外傷害保險附加條款",
+        "effectiveDate": "2015-08-04"
+      },
+      {
+        "code": "AWED",
+        "insurer": "三商美邦人壽",
+        "name": "安穩人生還本保險",
+        "effectiveDate": "2014-05-01"
+      },
+      {
+        "code": "BD",
+        "insurer": "臺銀人壽",
+        "name": "安心貸減額定期壽險",
+        "effectiveDate": "2010-09-15"
+      },
+      {
+        "code": "DDC",
+        "insurer": "幸福人壽",
+        "name": "幸福一百特定傷病終身健康保險附約",
+        "effectiveDate": "2011-05-20"
+      },
+      {
+        "code": "ESLH",
+        "insurer": "三商美邦人壽",
+        "name": "溢享樂活長期照顧終身健康保險A型",
+        "effectiveDate": "2026-09-18"
+      },
+      {
+        "code": "GI",
+        "insurer": "國泰人壽",
+        "name": "樂平安傷害保險",
+        "effectiveDate": "2023-02-08"
+      },
+      {
+        "code": "HPSI",
+        "insurer": "南山人壽",
+        "name": "溢同安心手術醫療終身保險",
+        "effectiveDate": "2022-03-19"
+      },
+      {
+        "code": "JHB",
+        "insurer": "國泰人壽",
+        "name": "宅心安一年定期住院日額暨在宅急症照護醫療健康保險",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "MGB",
+        "insurer": "富邦人壽",
+        "name": "薪富人生傷害暨健康一年定期壽險",
+        "effectiveDate": "2013-03-01"
+      },
+      {
+        "code": "NTCI1301",
+        "insurer": "台灣人壽",
+        "name": "月月心安99重大傷病終身健康保險",
+        "effectiveDate": "2026-07-31"
       }
     ],
     "updatedProducts": [
       {
-        "code": "GWPR",
-        "previousEffectiveDate": "2020-07-21",
-        "effectiveDate": "2024-08-23",
-        "insurer": "三商美邦人壽",
-        "name": "金愛護豁免保險費附約新"
+        "code": "LDA",
+        "previousEffectiveDate": "2018-09-10",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "睛智守護特定疾病定期保險外溢型"
       },
       {
-        "code": "KWPR",
-        "previousEffectiveDate": "2020-07-21",
-        "effectiveDate": "2024-08-23",
-        "insurer": "三商美邦人壽",
-        "name": "真慈愛豁免保險費附約新"
-      },
-      {
-        "code": "MGD2",
-        "previousEffectiveDate": "2018-09-14",
-        "effectiveDate": "2020-09-01",
-        "insurer": "富邦人壽",
-        "name": "金安心健康一年定期保險"
+        "code": "NCH",
+        "previousEffectiveDate": "2012-07-01",
+        "effectiveDate": "2013-03-01",
+        "insurer": "中國人壽",
+        "name": "新康泰綜合住院醫療保險附約"
       },
       {
         "code": "NCPF0101",
-        "previousEffectiveDate": "2026-07-06",
-        "effectiveDate": "2026-10-20",
+        "previousEffectiveDate": "2026-10-20",
+        "effectiveDate": "2026-07-06",
         "insurer": "台灣人壽",
         "name": "保費融資批註條款"
       },
       {
-        "code": "PCC2",
-        "previousEffectiveDate": "2019-01-01",
-        "effectiveDate": "2020-01-01",
-        "insurer": "富邦人壽",
-        "name": "防癌終身健康保險附約"
+        "code": "R8",
+        "previousEffectiveDate": "2004-01-01",
+        "effectiveDate": "2026-11-25",
+        "insurer": "新光人壽",
+        "name": "實分滿溢醫療定期健康保險"
       },
       {
-        "code": "PWL",
-        "previousEffectiveDate": "2023-02-09",
-        "effectiveDate": "2025-01-01",
-        "insurer": "三商美邦人壽",
-        "name": "祥平安終身保險"
-      },
-      {
-        "code": "YHIW",
-        "previousEffectiveDate": "2021-07-21",
-        "effectiveDate": "2025-01-01",
-        "insurer": "三商美邦人壽",
-        "name": "漾健康終身醫療健康保險"
+        "code": "YHR",
+        "previousEffectiveDate": "2024-10-01",
+        "effectiveDate": "2026-10-30",
+        "insurer": "第一金人壽",
+        "name": "一年期住院醫療日額保險附約"
       }
     ],
     "removedProducts": []
