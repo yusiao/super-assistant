@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T23:55:11.191Z",
+  "generatedAt": "2026-12-14T07:25:53.422Z",
   "sourceCount": 23,
   "productsDiscovered": 9,
   "feedProducts": 7,
@@ -9,15 +9,32 @@
       "tiiCode": "201",
       "name": "臺銀人壽",
       "homepage": "https://www.twfhclife.com.tw/",
-      "pagesChecked": 18,
+      "pagesChecked": 4,
       "errors": []
     },
     {
       "tiiCode": "202",
       "name": "台灣人壽",
       "homepage": "https://www.taiwanlife.com/",
-      "pagesChecked": 18,
-      "errors": []
+      "pagesChecked": 0,
+      "errors": [
+        {
+          "url": "https://www.taiwanlife.com/",
+          "message": "This operation was aborted"
+        },
+        {
+          "url": "https://www.taiwanlife.com/robots.txt",
+          "message": "This operation was aborted"
+        },
+        {
+          "url": "https://www.taiwanlife.com/sitemap.xml",
+          "message": "This operation was aborted"
+        },
+        {
+          "url": "https://www.taiwanlife.com/sitemap_index.xml",
+          "message": "This operation was aborted"
+        }
+      ]
     },
     {
       "tiiCode": "203",
@@ -129,6 +146,13 @@
       "errors": []
     },
     {
+      "tiiCode": "222",
+      "name": "合作金庫人壽",
+      "homepage": "https://www.tcb-life.com.tw/",
+      "pagesChecked": 4,
+      "errors": []
+    },
+    {
       "tiiCode": "256",
       "name": "安達國際人壽",
       "homepage": "https://life.chubb.com/tw-zh/",
@@ -187,7 +211,7 @@
       "pagesChecked": 17,
       "errors": [
         {
-          "url": "https://life.cardif.com.tw/a211",
+          "url": "https://life.cardif.com.tw/documents/418719/2833419/DM_VP_Pro.pdf",
           "message": "This operation was aborted"
         }
       ]
@@ -253,13 +277,13 @@
       "insurer": "臺銀人壽",
       "tiiCode": "201",
       "homepage": "https://www.twfhclife.com.tw/",
-      "pagesChecked": 18,
+      "pagesChecked": 4,
       "productsFound": 0,
       "pages": [
         {
           "url": "https://www.twfhclife.com.tw/",
           "status": 200,
-          "contentType": "text/html; charset=UTF-8"
+          "contentType": "text/html"
         },
         {
           "url": "https://www.twfhclife.com.tw/robots.txt",
@@ -275,76 +299,6 @@
           "url": "https://www.twfhclife.com.tw/sitemap_index.xml",
           "status": 404,
           "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e6%9c%80%e6%96%b0%e6%b6%88%e6%81%af/%e5%95%86%e5%93%81%e8%a8%8a%e6%81%af/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e4%bf%9d%e9%9a%aa%e8%b2%bb%e7%b9%b3%e7%b4%8d%e4%bd%9c%e6%a5%ad%e7%94%b3%e8%ab%8b%e6%9b%b8/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/#",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e4%bf%9d%e9%9a%aa%e5%96%ae%e5%80%9f%e6%ac%be/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e7%b7%9a%e4%b8%8a%e4%bf%9d%e9%9a%aa%e5%96%ae%e5%80%9f%e6%ac%be/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e4%bf%9d%e9%9a%aa%e7%b5%a6%e4%bb%98%e6%8c%87%e5%ae%9a%e5%8c%af%e6%ac%be%e5%90%8c%e6%84%8f%e6%9b%b8/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/wp-content/uploads/%E5%A4%96%E5%B9%A3%E4%BF%9D%E5%96%AE%E7%B9%B3%E8%B2%BB%E5%8C%AF%E6%AC%BE%E6%8C%87%E5%AE%9A%E9%8A%80%E8%A1%8C.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e5%95%86%e5%93%81%e5%b0%88%e5%8d%80/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e5%95%86%e5%93%81%e5%b0%88%e5%8d%80/%e5%a3%bd%e9%9a%aa/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e5%95%86%e5%93%81%e5%b0%88%e5%8d%80/%e5%b9%b4%e9%87%91%e9%9a%aa/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e5%95%86%e5%93%81%e5%b0%88%e5%8d%80/%e6%8a%95%e8%b3%87%e5%9e%8b/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e5%95%86%e5%93%81%e5%b0%88%e5%8d%80/%e5%81%a5%e5%ba%b7%e9%9a%aa-%e9%95%b7%e7%85%a7%e9%9a%aa/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e5%95%86%e5%93%81%e5%b0%88%e5%8d%80/%e5%82%b7%e5%ae%b3%e9%9a%aa/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
-        },
-        {
-          "url": "https://www.twfhclife.com.tw/%e5%95%86%e5%93%81%e5%b0%88%e5%8d%80/%e5%80%8b%e4%ba%ba%e9%99%84%e7%b4%84/",
-          "status": 200,
-          "contentType": "text/html; charset=UTF-8"
         }
       ],
       "errors": [],
@@ -354,101 +308,27 @@
       "insurer": "台灣人壽",
       "tiiCode": "202",
       "homepage": "https://www.taiwanlife.com/",
-      "pagesChecked": 18,
+      "pagesChecked": 0,
       "productsFound": 0,
-      "pages": [
+      "pages": [],
+      "errors": [
         {
           "url": "https://www.taiwanlife.com/",
-          "status": 200,
-          "contentType": "text/html"
+          "message": "This operation was aborted"
         },
         {
           "url": "https://www.taiwanlife.com/robots.txt",
-          "status": 200,
-          "contentType": "text/plain"
+          "message": "This operation was aborted"
         },
         {
           "url": "https://www.taiwanlife.com/sitemap.xml",
-          "status": 200,
-          "contentType": "application/xml"
+          "message": "This operation was aborted"
         },
         {
           "url": "https://www.taiwanlife.com/sitemap_index.xml",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/#",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/product-personal-life-TermLife",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/product-personal-medical-medical",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/product-personal-AccidentInsurance-accident",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/product-personal-annuity-InterestSensitiveAnnuity-NTD",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/product-personal-investing-life-NTD",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/product-personal-additional-rider",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/Civil-Servant-Annuity-Insurance",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/html/Activity/parinsurance/index.html",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/product-feature-travel-insurance",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/product-feature-group-life",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/product-feature-simple-insurance-product",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/product-feature-Long-termCare-product",
-          "status": 200,
-          "contentType": "text/html"
-        },
-        {
-          "url": "https://www.taiwanlife.com/twolder",
-          "status": 200,
-          "contentType": "text/html"
+          "message": "This operation was aborted"
         }
       ],
-      "errors": [],
       "products": []
     },
     {
@@ -887,7 +767,7 @@
       "tiiCode": "209",
       "homepage": "https://www.fubon.com/life/",
       "pagesChecked": 13,
-      "productsFound": 22,
+      "productsFound": 23,
       "pages": [
         {
           "url": "https://www.fubon.com/life/product/personal/oiu/",
@@ -993,7 +873,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-12-06T23:50:59.951Z",
+          "discoveredAt": "2026-12-14T07:21:49.463Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1014,7 +894,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-12-06T23:50:59.951Z",
+          "discoveredAt": "2026-12-14T07:21:49.463Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1035,32 +915,11 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-12-06T23:50:59.951Z",
+          "discoveredAt": "2026-12-14T07:21:49.463Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
           "note": "主約；利變機制！透過宣告利率，年金金額有機會增加，活越久領越多 即繳即領！專屬終身收入帳戶，開始給付年金即無法解約，活多久領多久不怕錢不夠，有效守護核心資產 年金保證期間！依被保險人之保險年齡，... 承保年齡 5歲~90歲 繳費年期 躉繳 保障年期 終身 保障特色 年金 +-2 專人服務 查看商品內容"
-        },
-        {
-          "code": "ESC1",
-          "aliases": [],
-          "name": "新真開心利率變動型年金保險(甲型)",
-          "insurer": "富邦人壽",
-          "category": "savings",
-          "coverageWan": 0,
-          "endAge": 100,
-          "premiumMode": "ageBand",
-          "premiumChange": "公開商品頁列示為定期或年齡相關商品；正式保費仍需費率表。",
-          "rateStatus": "missing",
-          "rateUnitCoverage": 1000000,
-          "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "source": "public-product-list",
-          "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-12-06T23:50:59.951Z",
-          "confidence": 0.95,
-          "rejected": false,
-          "rejectionReason": "",
-          "note": "主約；輕鬆入門！保費最低3,000元起即可投保利變型年金險，小資族也能輕鬆入手。 彈性投入！可分期或彈性投入，依需求逐步累積資金。 承保年齡 18足歲~64歲 繳費年期 分期繳、彈性繳 保障年期 終身 保障特色 年金 +-2 網路投保 查看商品內容"
         },
         {
           "code": "ESA1",
@@ -1077,7 +936,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-12-06T23:50:59.951Z",
+          "discoveredAt": "2026-12-14T07:21:49.463Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1098,11 +957,53 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
-          "discoveredAt": "2026-12-06T23:50:59.951Z",
+          "discoveredAt": "2026-12-14T07:21:49.463Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
-          "note": "主約；繳費便利！利變年金險可使用信用卡或LINE Pay一次繳費。 輕鬆規劃！保費最低1萬元起投保新豪開鑫利變年金險，累積未來所需資金。 承保年齡 18足歲~64歲 繳費年期 躉繳 保障年期 終身 保障特色 年金 +-2 網路投保 查看商品內容 顯示更多 注意事項 實際各項保險商品之給付內容及條件限制，悉依各保險商品保單條款內容為準。 不知道哪些保險最合適嗎？"
+          "note": "主約；繳費便利！利變年金險可使用信用卡或LINE Pay一次繳費。 輕鬆規劃！保費最低1萬元起投保新豪開鑫利變年金險，累積未來所需資金。 承保年齡 18足歲~64歲 繳費年期 躉繳 保障年期 終身 保障特色 年金 +-2 網路投保 查看商品內容"
+        },
+        {
+          "code": "ESC1",
+          "aliases": [],
+          "name": "新真開心利率變動型年金保險(甲型)",
+          "insurer": "富邦人壽",
+          "category": "savings",
+          "coverageWan": 0,
+          "endAge": 100,
+          "premiumMode": "ageBand",
+          "premiumChange": "公開商品頁列示為定期或年齡相關商品；正式保費仍需費率表。",
+          "rateStatus": "missing",
+          "rateUnitCoverage": 1000000,
+          "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance",
+          "source": "public-product-list",
+          "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance",
+          "discoveredAt": "2026-12-14T07:21:49.463Z",
+          "confidence": 0.95,
+          "rejected": false,
+          "rejectionReason": "",
+          "note": "主約；輕鬆入門！保費最低3,000元起即可投保利變型年金險，小資族也能輕鬆入手。 彈性投入！可分期或彈性投入，依需求逐步累積資金。 承保年齡 18足歲~64歲 繳費年期 分期繳、彈性繳 保障年期 終身 保障特色 年金 +-2 網路投保 查看商品內容 顯示更多 注意事項 實際各項保險商品之給付內容及條件限制，悉依各保險商品保單條款內容為準。 不知道哪些保險最合適嗎？"
+        },
+        {
+          "code": "VU16",
+          "aliases": [],
+          "name": "養老型保單 終身分紅 外幣資產 生存金 滿期金 意外傷害 一年期微型 通勤保障 意外防護 網路投保 年金保險 利率變動型 網路投保 美元 0-80歲可投保 投資型保險",
+          "insurer": "富邦人壽",
+          "category": "accident",
+          "coverageWan": 0,
+          "endAge": 100,
+          "premiumMode": "ageBand",
+          "premiumChange": "公開來源提到定期、費率或年齡級距；保費應依年齡或續保年齡調整，仍需正式費率表解析後才能精算。",
+          "rateStatus": "missing",
+          "rateUnitCoverage": 1000000,
+          "rateSource": "https://www.fubon.com/life/",
+          "source": "public-discovery",
+          "sourceUrl": "https://www.fubon.com/life/",
+          "discoveredAt": "2026-12-14T07:21:52.952Z",
+          "confidence": 0.6,
+          "rejected": false,
+          "rejectionReason": "",
+          "note": "由公開網站自動發現；尚未完成正式費率表結構化解析，使用前需人工或後續解析器確認。"
         },
         {
           "code": "OIB",
@@ -1119,7 +1020,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/oiu/OIB",
           "source": "public-discovery",
           "sourceUrl": "https://www.fubon.com/life/product/personal/oiu/OIB",
-          "discoveredAt": "2026-12-06T23:51:08.767Z",
+          "discoveredAt": "2026-12-14T07:22:01.727Z",
           "confidence": 0.6,
           "rejected": false,
           "rejectionReason": "",
@@ -1140,11 +1041,32 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "discoveredAt": "2026-12-06T23:51:09.759Z",
+          "discoveredAt": "2026-12-14T07:22:06.079Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
           "note": "主約；A-2 A+ 網路投保 商品特色 固定給付！固定利率型即期年金險，年金給付穩定可預期。 月月領金！次月開始每月領取年金，每月最低給付2,000元。 長期安心！保證給付25年，退休規劃更安心。 保障特色 年金 給付項目 年金 投保規則 承保年齡 18足歲~64歲 保障年期 30年期 繳費年期 躉繳"
+        },
+        {
+          "code": "ESC1",
+          "aliases": [],
+          "name": "新真開心利率變動型年金保險(甲型)",
+          "insurer": "富邦人壽",
+          "category": "savings",
+          "coverageWan": 0,
+          "endAge": 100,
+          "premiumMode": "level",
+          "premiumChange": "需以正式條款與費率表為準。",
+          "rateStatus": "missing",
+          "rateUnitCoverage": 1000000,
+          "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
+          "source": "public-product-list",
+          "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
+          "discoveredAt": "2026-12-14T07:22:06.079Z",
+          "confidence": 0.95,
+          "rejected": false,
+          "rejectionReason": "",
+          "note": "主約；輕鬆入門！保費最低3,000元起即可投保利變型年金險，小資族也能輕鬆入手。 彈性投入！可分期或彈性投入，依需求逐步累積資金。 保障特色 年金 +-2 網路投保 查看商品內容"
         },
         {
           "code": "ESB1",
@@ -1161,32 +1083,11 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "discoveredAt": "2026-12-06T23:51:09.759Z",
+          "discoveredAt": "2026-12-14T07:22:06.079Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
           "note": "主約；繳費便利！利變年金險可使用信用卡或LINE Pay一次繳費。 輕鬆規劃！保費最低1萬元起投保新豪開鑫利變年金險，累積未來所需資金。 保障特色 年金 +-2 網路投保 查看商品內容"
-        },
-        {
-          "code": "ESA1",
-          "aliases": [],
-          "name": "新e桶金利率變動型年金保險(甲型)",
-          "insurer": "富邦人壽",
-          "category": "savings",
-          "coverageWan": 0,
-          "endAge": 100,
-          "premiumMode": "level",
-          "premiumChange": "需以正式條款與費率表為準。",
-          "rateStatus": "missing",
-          "rateUnitCoverage": 1000000,
-          "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "source": "public-product-list",
-          "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "discoveredAt": "2026-12-06T23:51:09.759Z",
-          "confidence": 0.95,
-          "rejected": false,
-          "rejectionReason": "",
-          "note": "主約；一次投入！利變型年金險保費最低1萬元起，逐步累積中長期資金。 資金彈性！轉帳或匯款最高可投入100萬元，資金運用更靈活。 保障特色 年金 +-2 網路投保 查看商品內容"
         },
         {
           "code": "ESD",
@@ -1203,7 +1104,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "discoveredAt": "2026-12-06T23:51:09.759Z",
+          "discoveredAt": "2026-12-14T07:22:06.079Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1224,7 +1125,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
           "source": "public-discovery",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/EBA",
-          "discoveredAt": "2026-12-06T23:51:09.759Z",
+          "discoveredAt": "2026-12-14T07:22:06.079Z",
           "confidence": 0.6,
           "rejected": false,
           "rejectionReason": "",
@@ -1245,16 +1146,16 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
-          "discoveredAt": "2026-12-06T23:51:10.275Z",
+          "discoveredAt": "2026-12-14T07:22:07.942Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
           "note": "主約；A-2 A+ 網路投保 商品特色 安心享退！利率變動型即期年金險，滿足資產配置與年金給付需求。 每年給付！保費最低12萬元起投入，次年開始領取年金。 防詐守財！守護辛苦累積的資產，兼顧退休規劃。 保障特色 年金 給付項目 年金 投保規則 承保年齡 18足歲~64歲 保障年期 30年期 繳費年期 躉繳"
         },
         {
-          "code": "ESC1",
+          "code": "ESA1",
           "aliases": [],
-          "name": "新真開心利率變動型年金保險(甲型)",
+          "name": "新e桶金利率變動型年金保險(甲型)",
           "insurer": "富邦人壽",
           "category": "savings",
           "coverageWan": 0,
@@ -1266,11 +1167,11 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
-          "discoveredAt": "2026-12-06T23:51:10.275Z",
+          "discoveredAt": "2026-12-14T07:22:07.942Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
-          "note": "主約；輕鬆入門！保費最低3,000元起即可投保利變型年金險，小資族也能輕鬆入手。 彈性投入！可分期或彈性投入，依需求逐步累積資金。 保障特色 年金 +-2 網路投保 查看商品內容"
+          "note": "主約；一次投入！利變型年金險保費最低1萬元起，逐步累積中長期資金。 資金彈性！轉帳或匯款最高可投入100萬元，資金運用更靈活。 保障特色 年金 +-2 網路投保 查看商品內容"
         },
         {
           "code": "SAU",
@@ -1287,7 +1188,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
-          "discoveredAt": "2026-12-06T23:51:10.275Z",
+          "discoveredAt": "2026-12-14T07:22:07.942Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1308,7 +1209,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
-          "discoveredAt": "2026-12-06T23:51:10.275Z",
+          "discoveredAt": "2026-12-14T07:22:07.942Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1329,7 +1230,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
           "source": "public-discovery",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/ESD",
-          "discoveredAt": "2026-12-06T23:51:10.275Z",
+          "discoveredAt": "2026-12-14T07:22:07.942Z",
           "confidence": 0.6,
           "rejected": false,
           "rejectionReason": "",
@@ -1350,16 +1251,16 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
-          "discoveredAt": "2026-12-06T23:51:10.757Z",
+          "discoveredAt": "2026-12-14T07:22:10.048Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
           "note": "主約；A-2 A+ 預約業務員諮詢 商品特色 利變機制！透過宣告利率，年金金額有機會增加，活越久領越多 即繳即領！專屬終身收入帳戶，開始給付年金即無法解約，活多久領多久不怕錢不夠，有效守護核心資產 年金保證期間！依被保險人之保險年齡，年金保證給付16/20/25/30/35/40/45年，若保證期間身故，未領年金可留愛家人 保障特色 年金 給付項目 年金 投保規則 承保年齡 5歲~90歲 保障年期 終身 繳費年期 躉繳"
         },
         {
-          "code": "ESA1",
+          "code": "ESB1",
           "aliases": [],
-          "name": "新e桶金利率變動型年金保險(甲型)",
+          "name": "新豪開鑫利率變動型年金保險(甲型)",
           "insurer": "富邦人壽",
           "category": "savings",
           "coverageWan": 0,
@@ -1371,11 +1272,11 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
-          "discoveredAt": "2026-12-06T23:51:10.757Z",
+          "discoveredAt": "2026-12-14T07:22:10.048Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
-          "note": "主約；一次投入！利變型年金險保費最低1萬元起，逐步累積中長期資金。 資金彈性！轉帳或匯款最高可投入100萬元，資金運用更靈活。 保障特色 年金 +-2 網路投保 查看商品內容"
+          "note": "主約；繳費便利！利變年金險可使用信用卡或LINE Pay一次繳費。 輕鬆規劃！保費最低1萬元起投保新豪開鑫利變年金險，累積未來所需資金。 保障特色 年金 +-2 網路投保 查看商品內容"
         },
         {
           "code": "SAU",
@@ -1392,7 +1293,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
-          "discoveredAt": "2026-12-06T23:51:10.757Z",
+          "discoveredAt": "2026-12-14T07:22:10.048Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1413,7 +1314,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
           "source": "public-product-list",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
-          "discoveredAt": "2026-12-06T23:51:10.757Z",
+          "discoveredAt": "2026-12-14T07:22:10.048Z",
           "confidence": 0.95,
           "rejected": false,
           "rejectionReason": "",
@@ -1434,7 +1335,7 @@
           "rateSource": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
           "source": "public-discovery",
           "sourceUrl": "https://www.fubon.com/life/product/personal/annuity-assurance/SBA",
-          "discoveredAt": "2026-12-06T23:51:10.757Z",
+          "discoveredAt": "2026-12-14T07:22:10.048Z",
           "confidence": 0.6,
           "rejected": false,
           "rejectionReason": "",
@@ -1737,126 +1638,32 @@
       "insurer": "合作金庫人壽",
       "tiiCode": "222",
       "homepage": "https://www.tcb-life.com.tw/",
-      "pagesChecked": 18,
-      "productsFound": 1,
+      "pagesChecked": 4,
+      "productsFound": 0,
       "pages": [
         {
           "url": "https://www.tcb-life.com.tw/",
-          "status": 200,
-          "contentType": "text/html;charset=UTF-8"
+          "status": 403,
+          "contentType": "text/html"
         },
         {
           "url": "https://www.tcb-life.com.tw/robots.txt",
-          "status": 200,
-          "contentType": "text/plain"
+          "status": 403,
+          "contentType": "text/html"
         },
         {
           "url": "https://www.tcb-life.com.tw/sitemap.xml",
-          "status": 200,
-          "contentType": "application/xml;charset=UTF-8"
+          "status": 403,
+          "contentType": "text/html"
         },
         {
           "url": "https://www.tcb-life.com.tw/sitemap_index.xml",
-          "status": 401,
-          "contentType": "text/html;charset=UTF-8"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/file/405/20231116.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/api/assets/28689799-c811-4b0b-83b1-982ea1505d9a/Q010呼吸系統疾病問卷113.01.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/api/assets/cf510c49-fc76-4eef-986f-9aa9a39a91ca/商品條款_合作金庫人壽真美傳家美元利率變動型終身壽險－定期給付型_UISL8.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/api/assets/880814f8-de5a-488b-aabd-812cf2568164/商說書_享鑽100_XL0032.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/file/238/20170315AIG12.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/file/24/JV_RCA.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/api/assets/fbbe6bd4-558f-40a8-a20c-353576f164d9/保險費自動轉帳暨信用卡代扣授權書.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/api/assets/786c2b93-2010-42f6-9e0d-20b0696c8ede/(合庫版)輕鬆守護_DM_115.01版.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/file/7/財務狀況告知書.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/file/270/TCB_AB_20171107.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/file/26000126/DM_TLPA.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/file/258/20201109.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/file/26000069/TCB7677202603136929.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
-          "url": "https://my.tcb-life.com.tw/file/316/2018-5678.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
+          "status": 403,
+          "contentType": "text/html"
         }
       ],
       "errors": [],
-      "products": [
-        {
-          "code": "DISC-222-3ZVRX2",
-          "aliases": [
-            "DISCOVERED-222"
-          ],
-          "name": "合作金庫人壽真美傳家美元利率變動型終身壽險",
-          "insurer": "合作金庫人壽",
-          "category": "life",
-          "coverageWan": 0,
-          "endAge": 100,
-          "premiumMode": "ageBand",
-          "premiumChange": "公開來源提到定期、費率或年齡級距；保費應依年齡或續保年齡調整，仍需正式費率表解析後才能精算。",
-          "rateStatus": "missing",
-          "rateUnitCoverage": 1000000,
-          "rateSource": "https://my.tcb-life.com.tw/api/assets/cf510c49-fc76-4eef-986f-9aa9a39a91ca/%E5%95%86%E5%93%81%E6%A2%9D%E6%AC%BE_%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E4%BA%BA%E5%A3%BD%E7%9C%9F%E7%BE%8E%E5%82%B3%E5%AE%B6%E7%BE%8E%E5%85%83%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%EF%BC%8D%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B_UISL8.pdf",
-          "source": "public-discovery",
-          "sourceUrl": "https://my.tcb-life.com.tw/api/assets/cf510c49-fc76-4eef-986f-9aa9a39a91ca/%E5%95%86%E5%93%81%E6%A2%9D%E6%AC%BE_%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E4%BA%BA%E5%A3%BD%E7%9C%9F%E7%BE%8E%E5%82%B3%E5%AE%B6%E7%BE%8E%E5%85%83%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%EF%BC%8D%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B_UISL8.pdf",
-          "discoveredAt": "2026-12-06T23:52:47.669Z",
-          "confidence": 0.55,
-          "rejected": false,
-          "rejectionReason": "",
-          "note": "由公開網站自動發現；尚未完成正式費率表結構化解析，使用前需人工或後續解析器確認。"
-        }
-      ]
+      "products": []
     },
     {
       "insurer": "安達國際人壽",
@@ -2247,6 +2054,11 @@
           "contentType": "text/html;charset=UTF-8"
         },
         {
+          "url": "https://life.cardif.com.tw/a211",
+          "status": 200,
+          "contentType": "text/html;charset=UTF-8"
+        },
+        {
           "url": "https://life.cardif.com.tw/a11",
           "status": 200,
           "contentType": "text/html;charset=UTF-8"
@@ -2282,11 +2094,6 @@
           "contentType": "text/html;charset=UTF-8"
         },
         {
-          "url": "https://life.cardif.com.tw/documents/418719/2833419/DM_VP_Pro.pdf",
-          "status": 200,
-          "contentType": "application/pdf"
-        },
-        {
           "url": "https://life.cardif.com.tw/a251",
           "status": 200,
           "contentType": "text/html;charset=UTF-8"
@@ -2314,7 +2121,7 @@
       ],
       "errors": [
         {
-          "url": "https://life.cardif.com.tw/a211",
+          "url": "https://life.cardif.com.tw/documents/418719/2833419/DM_VP_Pro.pdf",
           "message": "This operation was aborted"
         }
       ],

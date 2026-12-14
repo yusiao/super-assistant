@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T23:55:16.498Z",
+  "generatedAt": "2026-12-14T07:25:58.282Z",
   "sitemapUrl": "https://finfo.tw/sitemap.xml.gz",
   "sitemapPages": [
     {
@@ -15,14 +15,14 @@
     },
     {
       "url": "https://finfo.tw/sitemap2.xml.gz",
-      "locations": 1663,
+      "locations": 1841,
       "type": "urlset"
     }
   ],
-  "totalUrls": 51661,
-  "lifeProductVersions": 9228,
-  "uniqueCodes": 3830,
-  "duplicateCodeCount": 447,
+  "totalUrls": 51839,
+  "lifeProductVersions": 9401,
+  "uniqueCodes": 3862,
+  "duplicateCodeCount": 525,
   "duplicateCodes": [
     {
       "code": "06",
@@ -43,12 +43,20 @@
       "versions": 4
     },
     {
+      "code": "1N",
+      "insurers": [
+        "新光人壽",
+        "臺銀人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "1P",
       "insurers": [
         "臺銀人壽",
         "中國人壽"
       ],
-      "versions": 5
+      "versions": 6
     },
     {
       "code": "1Q",
@@ -56,7 +64,7 @@
         "臺銀人壽",
         "中國人壽"
       ],
-      "versions": 3
+      "versions": 4
     },
     {
       "code": "1T",
@@ -175,17 +183,19 @@
         "幸福人壽",
         "國華人壽",
         "保德信國際人壽",
-        "新光人壽"
+        "新光人壽",
+        "玉山人壽"
       ],
-      "versions": 33
+      "versions": 34
     },
     {
       "code": "ADDR",
       "insurers": [
         "三商美邦人壽",
-        "安達人壽"
+        "安達人壽",
+        "玉山人壽"
       ],
-      "versions": 14
+      "versions": 15
     },
     {
       "code": "ADH",
@@ -204,6 +214,14 @@
       "versions": 3
     },
     {
+      "code": "AFRR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "AHCL",
       "insurers": [
         "中國人壽",
@@ -219,6 +237,14 @@
         "安泰人壽"
       ],
       "versions": 17
+    },
+    {
+      "code": "AHIA",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
     },
     {
       "code": "AHRL",
@@ -252,6 +278,14 @@
         "安泰人壽"
       ],
       "versions": 2
+    },
+    {
+      "code": "ALTC",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 4
     },
     {
       "code": "AMRS",
@@ -399,6 +433,14 @@
       "versions": 2
     },
     {
+      "code": "AWPR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
+    },
+    {
       "code": "AY1",
       "insurers": [
         "台灣人壽",
@@ -512,6 +554,22 @@
       "versions": 16
     },
     {
+      "code": "CA",
+      "insurers": [
+        "國泰人壽",
+        "紐約人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "CAC",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 5
+    },
+    {
       "code": "CAR",
       "insurers": [
         "南山人壽",
@@ -535,6 +593,14 @@
         "國泰人壽"
       ],
       "versions": 4
+    },
+    {
+      "code": "CHHIR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 5
     },
     {
       "code": "CHRL",
@@ -647,6 +713,14 @@
       "versions": 4
     },
     {
+      "code": "CWPR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 10
+    },
+    {
       "code": "CY",
       "insurers": [
         "元大人壽",
@@ -661,6 +735,14 @@
         "國華人壽"
       ],
       "versions": 2
+    },
+    {
+      "code": "DBHSR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 4
     },
     {
       "code": "DCA",
@@ -734,7 +816,7 @@
         "南山人壽",
         "安泰人壽"
       ],
-      "versions": 10
+      "versions": 15
     },
     {
       "code": "DDLB",
@@ -775,6 +857,14 @@
         "國寶人壽"
       ],
       "versions": 18
+    },
+    {
+      "code": "DHSR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 6
     },
     {
       "code": "DI",
@@ -878,6 +968,14 @@
       "versions": 2
     },
     {
+      "code": "DZHSR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "EA",
       "insurers": [
         "臺銀人壽",
@@ -885,6 +983,30 @@
         "新光人壽"
       ],
       "versions": 4
+    },
+    {
+      "code": "EASD",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "EAWD",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "EAXD",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
     },
     {
       "code": "ECTR",
@@ -946,9 +1068,10 @@
       "code": "ELTC",
       "insurers": [
         "三商美邦人壽",
-        "南山人壽"
+        "南山人壽",
+        "玉山人壽"
       ],
-      "versions": 4
+      "versions": 5
     },
     {
       "code": "EPA",
@@ -990,6 +1113,14 @@
         "全球人壽"
       ],
       "versions": 2
+    },
+    {
+      "code": "ESLH",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 8
     },
     {
       "code": "ET",
@@ -1202,6 +1333,54 @@
       "versions": 4
     },
     {
+      "code": "GOACR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
+    },
+    {
+      "code": "GODR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
+    },
+    {
+      "code": "GOFCR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 4
+    },
+    {
+      "code": "GOLHR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
+    },
+    {
+      "code": "GOMACR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "GOSTR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 5
+    },
+    {
       "code": "GQ",
       "insurers": [
         "國泰人壽",
@@ -1210,12 +1389,21 @@
       "versions": 3
     },
     {
+      "code": "GWL",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 6
+    },
+    {
       "code": "GWPR",
       "insurers": [
         "三商美邦人壽",
-        "中國人壽"
+        "中國人壽",
+        "玉山人壽"
       ],
-      "versions": 9
+      "versions": 10
     },
     {
       "code": "H1",
@@ -1251,6 +1439,14 @@
         "富邦人壽"
       ],
       "versions": 2
+    },
+    {
+      "code": "HADDR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
     },
     {
       "code": "HB",
@@ -1385,7 +1581,7 @@
         "三商美邦人壽",
         "全球人壽"
       ],
-      "versions": 8
+      "versions": 18
     },
     {
       "code": "HIW",
@@ -1410,6 +1606,15 @@
         "新光人壽"
       ],
       "versions": 2
+    },
+    {
+      "code": "HJB",
+      "insurers": [
+        "富邦人壽",
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
     },
     {
       "code": "HK",
@@ -1468,6 +1673,22 @@
       "versions": 14
     },
     {
+      "code": "HPA",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 6
+    },
+    {
+      "code": "HPDR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
+    },
+    {
       "code": "HQ",
       "insurers": [
         "國泰人壽",
@@ -1508,7 +1729,15 @@
         "新光人壽",
         "喬治亞人壽"
       ],
-      "versions": 48
+      "versions": 51
+    },
+    {
+      "code": "HSCR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 7
     },
     {
       "code": "HSD",
@@ -1569,6 +1798,14 @@
       "versions": 4
     },
     {
+      "code": "HTB",
+      "insurers": [
+        "富邦人壽",
+        "國泰人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "HTLA",
       "insurers": [
         "台新人壽",
@@ -1603,6 +1840,14 @@
       "versions": 2
     },
     {
+      "code": "HYSI",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 6
+    },
+    {
       "code": "ICG",
       "insurers": [
         "全球人壽",
@@ -1620,6 +1865,14 @@
       "versions": 7
     },
     {
+      "code": "IEC",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 4
+    },
+    {
       "code": "IHI",
       "insurers": [
         "法商法國巴黎人壽",
@@ -1628,12 +1881,52 @@
       "versions": 3
     },
     {
+      "code": "IHIA",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "IHIB",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "IJ",
       "insurers": [
         "新光人壽",
         "國華人壽"
       ],
       "versions": 4
+    },
+    {
+      "code": "IJSA",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "IJSB",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "IKC",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 7
     },
     {
       "code": "IL",
@@ -1671,6 +1964,14 @@
       "versions": 3
     },
     {
+      "code": "ISAL",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "ISCN",
       "insurers": [
         "保誠人壽",
@@ -1687,6 +1988,14 @@
       "versions": 5
     },
     {
+      "code": "ISPR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "IV",
       "insurers": [
         "新光人壽",
@@ -1695,11 +2004,27 @@
       "versions": 8
     },
     {
+      "code": "IYC",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "JA",
       "insurers": [
         "元大人壽",
         "臺銀人壽",
         "國泰人壽"
+      ],
+      "versions": 6
+    },
+    {
+      "code": "JADDRT",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
       ],
       "versions": 6
     },
@@ -1754,6 +2079,22 @@
       "versions": 4
     },
     {
+      "code": "JHIRT",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "JLTC",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 6
+    },
+    {
       "code": "JN",
       "insurers": [
         "國泰人壽",
@@ -1788,6 +2129,14 @@
       "versions": 6
     },
     {
+      "code": "JSDR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 6
+    },
+    {
       "code": "JT",
       "insurers": [
         "全球人壽",
@@ -1811,6 +2160,14 @@
         "新光人壽"
       ],
       "versions": 2
+    },
+    {
+      "code": "KWPR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 10
     },
     {
       "code": "LAW4",
@@ -2009,6 +2366,14 @@
       "versions": 4
     },
     {
+      "code": "MAC",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "MADD",
       "insurers": [
         "宏泰人壽",
@@ -2187,6 +2552,14 @@
       "versions": 4
     },
     {
+      "code": "MJHI",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "ML",
       "insurers": [
         "中國人壽",
@@ -2311,9 +2684,10 @@
       "insurers": [
         "新光人壽",
         "國華人壽",
-        "興農人壽"
+        "興農人壽",
+        "第一金人壽"
       ],
-      "versions": 3
+      "versions": 4
     },
     {
       "code": "NADD",
@@ -2330,6 +2704,14 @@
         "安聯人壽"
       ],
       "versions": 4
+    },
+    {
+      "code": "NBHSR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
     },
     {
       "code": "NC",
@@ -2366,6 +2748,14 @@
       "versions": 5
     },
     {
+      "code": "NDDBR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 18
+    },
+    {
       "code": "NDLB",
       "insurers": [
         "台新人壽",
@@ -2387,6 +2777,22 @@
         "保德信國際人壽",
         "台新人壽",
         "新光人壽"
+      ],
+      "versions": 6
+    },
+    {
+      "code": "NFHIR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "NGODCR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
       ],
       "versions": 6
     },
@@ -2464,6 +2870,14 @@
       "versions": 4
     },
     {
+      "code": "NLHIR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "NMR",
       "insurers": [
         "友邦人壽",
@@ -2503,6 +2917,22 @@
         "全球人壽",
         "國華人壽",
         "喬治亞人壽"
+      ],
+      "versions": 5
+    },
+    {
+      "code": "NSEHI",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 8
+    },
+    {
+      "code": "NSTR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
       ],
       "versions": 5
     },
@@ -2568,6 +2998,14 @@
       "insurers": [
         "台新人壽",
         "新光人壽"
+      ],
+      "versions": 4
+    },
+    {
+      "code": "NXWL",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
       ],
       "versions": 4
     },
@@ -2773,6 +3211,14 @@
       "versions": 4
     },
     {
+      "code": "POFE",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
+    },
+    {
       "code": "PQ",
       "insurers": [
         "國泰人壽",
@@ -2790,6 +3236,14 @@
       "versions": 14
     },
     {
+      "code": "PRFE",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
+    },
+    {
       "code": "PSIA",
       "insurers": [
         "台新人壽",
@@ -2804,15 +3258,24 @@
         "三商美邦人壽",
         "富邦人壽",
         "台新人壽",
-        "宏泰人壽"
+        "宏泰人壽",
+        "玉山人壽"
       ],
-      "versions": 19
+      "versions": 20
     },
     {
       "code": "PWLA",
       "insurers": [
         "台新人壽",
         "新光人壽"
+      ],
+      "versions": 3
+    },
+    {
+      "code": "PWPR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
       ],
       "versions": 3
     },
@@ -3150,6 +3613,14 @@
       "versions": 4
     },
     {
+      "code": "SAMR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
+    },
+    {
       "code": "SDB",
       "insurers": [
         "富邦人壽",
@@ -3166,6 +3637,22 @@
       "versions": 8
     },
     {
+      "code": "SDDB",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
+    },
+    {
+      "code": "SDHIR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "SDR",
       "insurers": [
         "保德信國際人壽",
@@ -3175,6 +3662,14 @@
       "versions": 9
     },
     {
+      "code": "SER",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "SF",
       "insurers": [
         "三商美邦人壽",
@@ -3182,6 +3677,22 @@
         "新光人壽"
       ],
       "versions": 4
+    },
+    {
+      "code": "SFDR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 6
+    },
+    {
+      "code": "SFR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 5
     },
     {
       "code": "SH",
@@ -3218,6 +3729,14 @@
       "versions": 11
     },
     {
+      "code": "SJHI",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 8
+    },
+    {
       "code": "SL",
       "insurers": [
         "三商美邦人壽",
@@ -3229,9 +3748,10 @@
       "code": "SLTC",
       "insurers": [
         "南山人壽",
-        "三商美邦人壽"
+        "三商美邦人壽",
+        "玉山人壽"
       ],
-      "versions": 3
+      "versions": 4
     },
     {
       "code": "SMRA",
@@ -3246,9 +3766,10 @@
       "code": "SPA",
       "insurers": [
         "南山人壽",
-        "三商美邦人壽"
+        "三商美邦人壽",
+        "玉山人壽"
       ],
-      "versions": 5
+      "versions": 6
     },
     {
       "code": "SR",
@@ -3259,12 +3780,36 @@
       "versions": 3
     },
     {
+      "code": "SRDDB",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
+    },
+    {
+      "code": "SSA",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "SWB",
       "insurers": [
         "康健人壽",
         "富邦人壽"
       ],
       "versions": 3
+    },
+    {
+      "code": "SYJR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 4
     },
     {
       "code": "TADDL",
@@ -3316,6 +3861,22 @@
       "versions": 3
     },
     {
+      "code": "TJB",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "TKCR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "TLA",
       "insurers": [
         "保德信國際人壽",
@@ -3345,6 +3906,14 @@
       "insurers": [
         "三商美邦人壽",
         "臺銀人壽"
+      ],
+      "versions": 3
+    },
+    {
+      "code": "ULI",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
       ],
       "versions": 3
     },
@@ -3400,9 +3969,10 @@
       "code": "WADD",
       "insurers": [
         "台灣人壽",
-        "三商美邦人壽"
+        "三商美邦人壽",
+        "玉山人壽"
       ],
-      "versions": 4
+      "versions": 5
     },
     {
       "code": "WDA",
@@ -3654,6 +4224,30 @@
       "versions": 2
     },
     {
+      "code": "XRTL",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "XSAX",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "XSPA",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
       "code": "XSR",
       "insurers": [
         "富邦人壽",
@@ -3662,13 +4256,22 @@
       "versions": 9
     },
     {
+      "code": "XSSI",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 6
+    },
+    {
       "code": "XTL",
       "insurers": [
         "安泰人壽",
         "富邦人壽",
-        "三商美邦人壽"
+        "三商美邦人壽",
+        "玉山人壽"
       ],
-      "versions": 3
+      "versions": 4
     },
     {
       "code": "XTS",
@@ -3693,6 +4296,14 @@
         "郵政簡易人壽"
       ],
       "versions": 10
+    },
+    {
+      "code": "YAC",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 3
     },
     {
       "code": "YC",
@@ -3736,6 +4347,14 @@
       "versions": 2
     },
     {
+      "code": "YHIW",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 10
+    },
+    {
       "code": "YHR",
       "insurers": [
         "第一金人壽",
@@ -3776,121 +4395,964 @@
         "新光人壽"
       ],
       "versions": 7
+    },
+    {
+      "code": "ZAC",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 2
+    },
+    {
+      "code": "ZDDBR",
+      "insurers": [
+        "三商美邦人壽",
+        "玉山人壽"
+      ],
+      "versions": 10
     }
   ],
   "changes": {
-    "addedCount": 12,
-    "updatedCount": 5,
+    "addedCount": 32,
+    "updatedCount": 106,
     "removedFromSitemapCount": 0,
     "addedProducts": [
       {
-        "code": "9YA",
-        "insurer": "新光人壽",
-        "name": "MTL多型態定期壽險標準定義",
-        "effectiveDate": "2025-01-01"
+        "code": "5IB",
+        "insurer": "台灣人壽",
+        "name": "真愛護豁免保險費保險附約B型",
+        "effectiveDate": "2010-09-01"
       },
       {
-        "code": "AHV",
-        "insurer": "富邦人壽",
-        "name": "金康福保本終身保險",
-        "effectiveDate": "2012-07-01"
-      },
-      {
-        "code": "APAES",
+        "code": "7P",
         "insurer": "中國人壽",
-        "name": "特定意外傷害保險附加條款",
+        "name": "鍾愛一生保險甲型",
+        "effectiveDate": "1997-03-27"
+      },
+      {
+        "code": "7Q",
+        "insurer": "中國人壽",
+        "name": "鍾愛一生保險乙型",
+        "effectiveDate": "1997-03-27"
+      },
+      {
+        "code": "AITPL",
+        "insurer": "南山人壽",
+        "name": "增享福終身壽險定期給付型",
+        "effectiveDate": "2024-07-27"
+      },
+      {
+        "code": "AMI",
+        "insurer": "第一金人壽",
+        "name": "一年期傷害醫療住院日額保險附約",
+        "effectiveDate": "2024-10-01"
+      },
+      {
+        "code": "BIWL3",
+        "insurer": "南山人壽",
+        "name": "增集利增額終身壽險",
         "effectiveDate": "2015-08-04"
       },
       {
-        "code": "AWED",
-        "insurer": "三商美邦人壽",
-        "name": "安穩人生還本保險",
-        "effectiveDate": "2014-05-01"
-      },
-      {
-        "code": "BD",
-        "insurer": "臺銀人壽",
-        "name": "安心貸減額定期壽險",
-        "effectiveDate": "2010-09-15"
-      },
-      {
-        "code": "DDC",
-        "insurer": "幸福人壽",
-        "name": "幸福一百特定傷病終身健康保險附約",
-        "effectiveDate": "2011-05-20"
-      },
-      {
-        "code": "ESLH",
-        "insurer": "三商美邦人壽",
-        "name": "溢享樂活長期照顧終身健康保險A型",
-        "effectiveDate": "2026-09-18"
-      },
-      {
-        "code": "GI",
+        "code": "CFW",
         "insurer": "國泰人壽",
-        "name": "樂平安傷害保險",
-        "effectiveDate": "2023-02-08"
-      },
-      {
-        "code": "HPSI",
-        "insurer": "南山人壽",
-        "name": "溢同安心手術醫療終身保險",
-        "effectiveDate": "2022-03-19"
-      },
-      {
-        "code": "JHB",
-        "insurer": "國泰人壽",
-        "name": "宅心安一年定期住院日額暨在宅急症照護醫療健康保險",
+        "name": "自由配一年定期長期照顧健康保險外溢型",
         "effectiveDate": "2026-10-27"
       },
       {
-        "code": "MGB",
-        "insurer": "富邦人壽",
-        "name": "薪富人生傷害暨健康一年定期壽險",
-        "effectiveDate": "2013-03-01"
+        "code": "CHA",
+        "insurer": "新光人壽",
+        "name": "鑫富添喜利率變動型終身壽險",
+        "effectiveDate": "2018-06-15"
       },
       {
-        "code": "NTCI1301",
+        "code": "DCCDCD",
+        "insurer": "國泰人壽",
+        "name": "樂心安住院醫療定期保險外溢型",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "DP1",
+        "insurer": "遠雄人壽",
+        "name": "美滿富利利率變動型增額終身壽險106",
+        "effectiveDate": "2018-09-14"
+      },
+      {
+        "code": "DQB",
+        "insurer": "國泰人壽",
+        "name": "樂康愛防癌定期健康保險",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "DR2",
+        "insurer": "國泰人壽",
+        "name": "精準康愛防癌定期健康保險外溢型",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "DS6",
+        "insurer": "國泰人壽",
+        "name": "康泰無憂PLUS住院醫療終身健康保險外溢型",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "EDL",
+        "insurer": "友邦人壽",
+        "name": "好友利養老保險",
+        "effectiveDate": "2019-01-08"
+      },
+      {
+        "code": "FG3",
+        "insurer": "國泰人壽",
+        "name": "倍愛醫靠住院醫療定期保險外溢型A型",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "FG4",
+        "insurer": "國泰人壽",
+        "name": "倍愛醫靠住院醫療定期保險外溢型B型",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "FV7",
+        "insurer": "國泰人壽",
+        "name": "真心安住院醫療終身保險外溢型",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "JW4",
+        "insurer": "國泰人壽",
+        "name": "真安安醫療終身保險外溢型",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "LCCLCD",
+        "insurer": "國泰人壽",
+        "name": "樂齡守護長期照顧定期健康保險外溢型實物給付型保險商品",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "LE3",
+        "insurer": "中國信託人壽",
+        "name": "鑫加值保險",
+        "effectiveDate": "2013-02-22"
+      },
+      {
+        "code": "LPB",
+        "insurer": "中國信託人壽",
+        "name": "鴻運保本終身壽險乙型",
+        "effectiveDate": "1961-01-01"
+      },
+      {
+        "code": "MEDDAB",
+        "insurer": "凱基人壽",
+        "name": "E同幸福一年期重大疾病健康保險甲型",
+        "effectiveDate": "2024-01-01"
+      },
+      {
+        "code": "N4",
+        "insurer": "國泰人壽",
+        "name": "新守護平安終身保險",
+        "effectiveDate": "2012-07-01"
+      },
+      {
+        "code": "NCPF0501",
         "insurer": "台灣人壽",
-        "name": "月月心安99重大傷病終身健康保險",
-        "effectiveDate": "2026-07-31"
+        "name": "保費融資四批註條款",
+        "effectiveDate": "2026-10-20"
+      },
+      {
+        "code": "RSE",
+        "insurer": "南山人壽",
+        "name": "海外急難救助暨疾病住院費用附約",
+        "effectiveDate": "2007-01-01"
+      },
+      {
+        "code": "SC2",
+        "insurer": "國泰人壽",
+        "name": "樂鍾心特定傷病定期健康保險外溢型",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "TLT",
+        "insurer": "第一金人壽",
+        "name": "E定好定期壽險",
+        "effectiveDate": "2025-01-01"
+      },
+      {
+        "code": "VSC",
+        "insurer": "國泰人壽",
+        "name": "安心守護A型長期照顧終身保險外溢型",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "VSD",
+        "insurer": "國泰人壽",
+        "name": "安心守護B型長期照顧終身健康保險外溢型",
+        "effectiveDate": "2026-10-27"
+      },
+      {
+        "code": "X",
+        "insurer": "國泰人壽",
+        "name": "新關懷保險費豁免附約",
+        "effectiveDate": "2012-07-01"
+      },
+      {
+        "code": "XEA",
+        "insurer": "新光人壽",
+        "name": "安心在宅一年期住院日額暨在宅急症照護健康保險",
+        "effectiveDate": "2026-11-25"
+      },
+      {
+        "code": "ZH8",
+        "insurer": "國泰人壽",
+        "name": "倍心守護公教長期照顧終身健康保險外溢型實物給付型保險商品",
+        "effectiveDate": "2026-10-27"
       }
     ],
     "updatedProducts": [
       {
-        "code": "LDA",
-        "previousEffectiveDate": "2018-09-10",
+        "code": "1N",
+        "previousEffectiveDate": "2003-12-18",
+        "effectiveDate": "2020-01-02",
+        "insurer": "臺銀人壽",
+        "name": "不分紅定期壽險附約101"
+      },
+      {
+        "code": "ADD",
+        "previousEffectiveDate": "2026-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "個人傷害保險"
+      },
+      {
+        "code": "ADDR",
+        "previousEffectiveDate": "2024-10-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "個人傷害保險附約"
+      },
+      {
+        "code": "AFRR",
+        "previousEffectiveDate": "2021-12-30",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "骨折及脫臼手術傷害保險金附加條款"
+      },
+      {
+        "code": "AHIA",
+        "previousEffectiveDate": "2025-05-14",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "安心醫靠住院醫療定期健康保險A型"
+      },
+      {
+        "code": "ALTC",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "安心樂活長期照顧終身保險109"
+      },
+      {
+        "code": "AWPR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "好心安豁免保險費健康保險附約"
+      },
+      {
+        "code": "CAC",
+        "previousEffectiveDate": "2025-01-21",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "守安康防癌終身健康保險"
+      },
+      {
+        "code": "CFP",
+        "previousEffectiveDate": "2025-04-24",
         "effectiveDate": "2026-10-27",
         "insurer": "國泰人壽",
-        "name": "睛智守護特定疾病定期保險外溢型"
+        "name": "自由配一年定期住院日額醫療健康保險外溢型"
       },
       {
-        "code": "NCH",
-        "previousEffectiveDate": "2012-07-01",
-        "effectiveDate": "2013-03-01",
-        "insurer": "中國人壽",
-        "name": "新康泰綜合住院醫療保險附約"
+        "code": "CFQ",
+        "previousEffectiveDate": "2025-04-24",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "自由配一年定期手術醫療健康保險外溢型"
       },
       {
-        "code": "NCPF0101",
-        "previousEffectiveDate": "2026-10-20",
-        "effectiveDate": "2026-07-06",
-        "insurer": "台灣人壽",
+        "code": "CFR",
+        "previousEffectiveDate": "2025-04-24",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "自由配一年定期初次罹患重大傷病健康保險外溢型"
+      },
+      {
+        "code": "CFT",
+        "previousEffectiveDate": "2025-04-24",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "自由配一年定期特定處置醫療健康保險附約外溢型"
+      },
+      {
+        "code": "CFU",
+        "previousEffectiveDate": "2025-04-24",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "自由配一年定期初次罹患癌症健康保險附約外溢型"
+      },
+      {
+        "code": "CFV",
+        "previousEffectiveDate": "2025-04-24",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "自由配一年定期健康保險附約外溢型"
+      },
+      {
+        "code": "CHHIR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "心好健康終身醫療健康保險附約"
+      },
+      {
+        "code": "CQ4",
+        "previousEffectiveDate": "2025-04-24",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "真永健PLUS住院日額健康保險附約外溢型"
+      },
+      {
+        "code": "CV4",
+        "previousEffectiveDate": "2025-04-24",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "新實全心意PLUS住院醫療健康保險附約外溢型"
+      },
+      {
+        "code": "CWPR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "安心豁免保險費附約107"
+      },
+      {
+        "code": "DBHSR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "增保健康自負額住院醫療健康保險附約"
+      },
+      {
+        "code": "DHSR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "增新住院自負額住院醫療健康保險附約"
+      },
+      {
+        "code": "DPC",
+        "previousEffectiveDate": "2026-07-01",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "醫護康愛防癌定期健康保險外溢型"
+      },
+      {
+        "code": "DQ",
+        "previousEffectiveDate": "2024-10-01",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "IN康愛防癌定期健康保險外溢型"
+      },
+      {
+        "code": "DZHSR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "增正健康自負額住院醫療健康保險附約"
+      },
+      {
+        "code": "EASD",
+        "previousEffectiveDate": "2025-09-22",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "溢安享特定傷病定期健康保險"
+      },
+      {
+        "code": "EAWD",
+        "previousEffectiveDate": "2025-09-22",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "溢安穩特定傷病定期健康保險"
+      },
+      {
+        "code": "EAXD",
+        "previousEffectiveDate": "2025-09-22",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "溢安心特定傷病定期健康保險"
+      },
+      {
+        "code": "ELTC",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "溢起樂活長期照顧終身保險"
+      },
+      {
+        "code": "ESLH",
+        "previousEffectiveDate": "2026-09-18",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "溢享樂活長期照顧終身健康保險A型"
+      },
+      {
+        "code": "FMC",
+        "previousEffectiveDate": "2026-07-01",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "好康愛防癌定期保險外溢型"
+      },
+      {
+        "code": "GOACR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "GO安康防癌定期健康保險附約"
+      },
+      {
+        "code": "GODR",
+        "previousEffectiveDate": "2022-09-16",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "GO罩一年期傷害失能附加條款"
+      },
+      {
+        "code": "GOFCR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "GO福康一年定期防癌健康保險附約"
+      },
+      {
+        "code": "GOLHR",
+        "previousEffectiveDate": "2024-07-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "GO樂活一年定期長期照顧健康保險附約"
+      },
+      {
+        "code": "GOMACR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "GO健康一年定期防癌健康保險附約"
+      },
+      {
+        "code": "GOSTR",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "GO祥順一年定期壽險附約"
+      },
+      {
+        "code": "GWL",
+        "previousEffectiveDate": "2026-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "金享福小額終身壽險"
+      },
+      {
+        "code": "GWPR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "金愛護豁免保險費附約新"
+      },
+      {
+        "code": "HADDR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "好寶貝傷害保險附約"
+      },
+      {
+        "code": "HJB",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "好加倍終身保險定期給付型"
+      },
+      {
+        "code": "HPA",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "好平安終身保險"
+      },
+      {
+        "code": "HPDR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "好寶護傷害失能保險附約"
+      },
+      {
+        "code": "HSCR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "常青住院醫療健康保險附約"
+      },
+      {
+        "code": "HT6",
+        "previousEffectiveDate": "2025-04-24",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "心安PLUS手術醫療定期健康保險附約外溢型"
+      },
+      {
+        "code": "HTB",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "輕漾心安住院醫療終身健康保險外溢型"
+      },
+      {
+        "code": "HYSI",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "好漾手術醫療終身健康保險"
+      },
+      {
+        "code": "IEC",
+        "previousEffectiveDate": "2025-01-21",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "愛依靠重大傷病終身健康保險"
+      },
+      {
+        "code": "IHIA",
+        "previousEffectiveDate": "2025-12-30",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "珍愛醫靠住院醫療健康保險A型"
+      },
+      {
+        "code": "IHIB",
+        "previousEffectiveDate": "2025-12-30",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "珍愛醫靠住院醫療健康保險B型"
+      },
+      {
+        "code": "IJSA",
+        "previousEffectiveDate": "2025-07-03",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "愛真心重大傷病終身健康保險A型"
+      },
+      {
+        "code": "IJSB",
+        "previousEffectiveDate": "2025-07-03",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "愛真心重大傷病終身健康保險B型"
+      },
+      {
+        "code": "IKC",
+        "previousEffectiveDate": "2025-01-21",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "愛關心重大傷病終身健康保險"
+      },
+      {
+        "code": "ISAL",
+        "previousEffectiveDate": "2026-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享安心小額終身壽險"
+      },
+      {
+        "code": "ISPR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享安心小額傷害保險附約"
+      },
+      {
+        "code": "IYC",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "愛勇健重大傷病終身健康保險"
+      },
+      {
+        "code": "JADDRT",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "真好運傷害保險附約"
+      },
+      {
+        "code": "JHIRT",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "珍愛一年期健康保險附約"
+      },
+      {
+        "code": "JLTC",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "珍愛樂活長期照顧終身保險"
+      },
+      {
+        "code": "JSDR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "增安心特定傷病終身健康保險附約"
+      },
+      {
+        "code": "KWPR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "真慈愛豁免保險費附約新"
+      },
+      {
+        "code": "MAC",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "超安康防癌定期健康保險"
+      },
+      {
+        "code": "MFB",
+        "previousEffectiveDate": "2026-07-01",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "豪康愛防癌定期保險外溢型"
+      },
+      {
+        "code": "MJHI",
+        "previousEffectiveDate": "2025-01-03",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "滿健康終身醫療健康保險"
+      },
+      {
+        "code": "NA",
+        "previousEffectiveDate": "2003-09-29",
+        "effectiveDate": "2024-10-01",
+        "insurer": "第一金人壽",
+        "name": "E日安一年定期住院醫療健康保險"
+      },
+      {
+        "code": "NBHSR",
+        "previousEffectiveDate": "2024-09-12",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "新保健康住院醫療健康保險附約"
+      },
+      {
+        "code": "NDDBR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "新重大疾病終身健康保險附約甲型"
+      },
+      {
+        "code": "NFHIR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "新護健康終身醫療健康保險附約"
+      },
+      {
+        "code": "NGODCR",
+        "previousEffectiveDate": "2025-01-21",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "新GO大心一年定期重大傷病健康保險附約"
+      },
+      {
+        "code": "NLHIR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "新樂健康終身醫療健康保險附約"
+      },
+      {
+        "code": "NSEHI",
+        "previousEffectiveDate": "2025-05-14",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "新33醫靠醫療定期健康保險"
+      },
+      {
+        "code": "NSTR",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "新祥順定期壽險附約"
+      },
+      {
+        "code": "NXWL",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "祥安心終身壽險定期給付型"
+      },
+      {
+        "code": "POFE",
+        "previousEffectiveDate": "2026-09-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "保單融資批註條款"
+      },
+      {
+        "code": "PP2",
+        "previousEffectiveDate": "2025-04-24",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "睛彩人生PLUS手術醫療健康保險附約外溢型"
+      },
+      {
+        "code": "PRFE",
+        "previousEffectiveDate": "2026-09-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
         "name": "保費融資批註條款"
       },
       {
-        "code": "R8",
-        "previousEffectiveDate": "2004-01-01",
-        "effectiveDate": "2026-11-25",
-        "insurer": "新光人壽",
-        "name": "實分滿溢醫療定期健康保險"
+        "code": "PWL",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "祥平安終身保險"
       },
       {
-        "code": "YHR",
+        "code": "PWPR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "真平安豁免保險費附約"
+      },
+      {
+        "code": "PX5",
+        "previousEffectiveDate": "2025-04-24",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "鍾溢祝福重大疾病健康保險附約乙型外溢型"
+      },
+      {
+        "code": "SAMR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享順心傷害醫療保險附約有社保"
+      },
+      {
+        "code": "SDDB",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享安心定期重大疾病健康保險甲型"
+      },
+      {
+        "code": "SDHIR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享放心傷害醫療住院日額保險附約"
+      },
+      {
+        "code": "SER",
+        "previousEffectiveDate": "2026-02-12",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "溢步附加條款"
+      },
+      {
+        "code": "SFDR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享扶持定期傷害失能保險附約"
+      },
+      {
+        "code": "SFR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享骨力骨折及脫臼手術傷害保險附約"
+      },
+      {
+        "code": "SJHI",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "鑫真健康終身醫療健康保險104"
+      },
+      {
+        "code": "SLTC",
+        "previousEffectiveDate": "2024-04-29",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "心享樂活長期照顧定期健康保險"
+      },
+      {
+        "code": "SPA",
+        "previousEffectiveDate": "2024-09-14",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享平安定期傷害保險"
+      },
+      {
+        "code": "SRDDB",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享安心一年期重大疾病健康保險甲型"
+      },
+      {
+        "code": "SSA",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "心享安防癌定期健康保險"
+      },
+      {
+        "code": "SYJR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享優值終身健康保險附約"
+      },
+      {
+        "code": "TJB",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "增加倍終身保險定期給付型"
+      },
+      {
+        "code": "TKCR",
+        "previousEffectiveDate": "2026-02-12",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "增康泰防癌終身健康保險附約"
+      },
+      {
+        "code": "ULI",
+        "previousEffectiveDate": "2023-02-08",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "智由人生認知功能障礙定期健康保險"
+      },
+      {
+        "code": "WADD",
         "previousEffectiveDate": "2024-10-01",
-        "effectiveDate": "2026-10-30",
-        "insurer": "第一金人壽",
-        "name": "一年期住院醫療日額保險附約"
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "微型傷害保險"
+      },
+      {
+        "code": "WV4",
+        "previousEffectiveDate": "2025-04-17",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "超實在自負額住院醫療健康保險附約外溢型"
+      },
+      {
+        "code": "X93",
+        "previousEffectiveDate": "2024-10-01",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "安護一年期保險費豁免附約"
+      },
+      {
+        "code": "X94",
+        "previousEffectiveDate": "2024-10-01",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "安家一年期保險費豁免附約"
+      },
+      {
+        "code": "XRTL",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享安心五年定期壽險"
+      },
+      {
+        "code": "XSAX",
+        "previousEffectiveDate": "2026-04-10",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "心享安心定期傷害保險"
+      },
+      {
+        "code": "XSPA",
+        "previousEffectiveDate": "2025-10-31",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "心享平安定期傷害保險"
+      },
+      {
+        "code": "XSSI",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "心守健康手術醫療終身健康保險"
+      },
+      {
+        "code": "XTL",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "享安心定期壽險"
+      },
+      {
+        "code": "YAC",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "祥安康防癌定期健康保險"
+      },
+      {
+        "code": "YHIW",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "漾健康終身醫療健康保險"
+      },
+      {
+        "code": "ZAC",
+        "previousEffectiveDate": "2025-12-04",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "增安康防癌終身健康保險"
+      },
+      {
+        "code": "ZCO",
+        "previousEffectiveDate": "2025-01-01",
+        "effectiveDate": "2026-10-27",
+        "insurer": "國泰人壽",
+        "name": "新鍾心滿福重大傷病定期保險外溢型"
+      },
+      {
+        "code": "ZDDBR",
+        "previousEffectiveDate": "2024-08-23",
+        "effectiveDate": "2026-12-01",
+        "insurer": "玉山人壽",
+        "name": "重大疾病終身健康保險附約乙型107"
       }
     ],
     "removedProducts": []

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T23:55:16.498Z",
+  "generatedAt": "2026-12-14T07:25:58.282Z",
   "source": "finfo-index",
   "sourceNote": "由 Finfo robots.txt 指定之公開 sitemap 自動建立；商品詳細保障與費率仍以保險公司正式文件為準。",
   "sitemapUrl": "https://finfo.tw/sitemap.xml.gz",
@@ -648,18 +648,25 @@
     },
     {
       "code": "1N",
-      "name": "新定期壽險",
-      "insurer": "新光人壽",
+      "name": "不分紅定期壽險附約101",
+      "insurer": "臺銀人壽",
       "category": "life",
       "endAgeKnown": false,
-      "premiumMode": "level",
+      "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/1N-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2003-12-18",
-      "effectiveDate": "2003-12-18",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/1N-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E4%B8%8D%E5%88%86%E7%B4%85%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84101-2020-01-02",
+      "effectiveDate": "2020-01-02",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "新光人壽",
+          "name": "新定期壽險",
+          "effectiveDate": "2003-12-18",
+          "sourceUrl": "https://finfo.tw/products/1N-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2003-12-18"
+        }
+      ]
     },
     {
       "code": "1NHI",
@@ -703,7 +710,7 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/1P-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E5%81%A5%E5%BA%B7%E4%BA%BA%E7%94%9F%E7%B6%9C%E5%90%88%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E7%B5%A6%E4%BB%98%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01",
       "effectiveDate": "2024-10-01",
-      "versionCount": 5,
+      "versionCount": 6,
       "alternateProducts": [
         {
           "insurer": "中國人壽",
@@ -725,7 +732,7 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/1Q-%E8%87%BA%E9%8A%80%E4%BA%BA%E5%A3%BD%E9%87%91%E5%AE%89%E5%BF%83%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2023-02-09",
       "effectiveDate": "2023-02-09",
-      "versionCount": 3,
+      "versionCount": 4,
       "alternateProducts": [
         {
           "insurer": "中國人壽",
@@ -2870,6 +2877,21 @@
       "alternateProducts": []
     },
     {
+      "code": "5IB",
+      "name": "真愛護豁免保險費保險附約B型",
+      "insurer": "台灣人壽",
+      "category": "life",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/5IB-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E7%9C%9F%E6%84%9B%E8%AD%B7%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84B%E5%9E%8B-2010-09-01",
+      "effectiveDate": "2010-09-01",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "5JA",
       "name": "真關懷豁免保險費保險附約A型",
       "insurer": "台灣人壽",
@@ -4021,6 +4043,36 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/7M-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E6%96%B0%E7%B4%80%E5%85%83%E5%A2%9E%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-1995-11-24",
       "effectiveDate": "1995-11-24",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "7P",
+      "name": "鍾愛一生保險甲型",
+      "insurer": "中國人壽",
+      "category": "life",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/7P-%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%A3%BD%E9%8D%BE%E6%84%9B%E4%B8%80%E7%94%9F%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-1997-03-27",
+      "effectiveDate": "1997-03-27",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "7Q",
+      "name": "鍾愛一生保險乙型",
+      "insurer": "中國人壽",
+      "category": "life",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/7Q-%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%A3%BD%E9%8D%BE%E6%84%9B%E4%B8%80%E7%94%9F%E4%BF%9D%E9%9A%AA%E4%B9%99%E5%9E%8B-1997-03-27",
+      "effectiveDate": "1997-03-27",
       "versionCount": 1,
       "alternateProducts": []
     },
@@ -5553,18 +5605,24 @@
     },
     {
       "code": "ADD",
-      "name": "傷害保險附約",
-      "insurer": "新光人壽",
+      "name": "個人傷害保險",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
-      "premiumMode": "ageBand",
+      "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ADD-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-01-01",
-      "effectiveDate": "2026-01-01",
-      "versionCount": 33,
+      "sourceUrl": "https://finfo.tw/products/ADD-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%80%8B%E4%BA%BA%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 34,
       "alternateProducts": [
+        {
+          "insurer": "新光人壽",
+          "name": "傷害保險附約",
+          "effectiveDate": "2026-01-01",
+          "sourceUrl": "https://finfo.tw/products/ADD-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-01-01"
+        },
         {
           "insurer": "台新人壽",
           "name": "傷害保險附約",
@@ -5704,18 +5762,24 @@
     },
     {
       "code": "ADDR",
-      "name": "保平安一年期多倍型意外傷害保險附約",
-      "insurer": "安達人壽",
+      "name": "個人傷害保險附約",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ADDR-%E5%AE%89%E9%81%94%E4%BA%BA%E5%A3%BD%E4%BF%9D%E5%B9%B3%E5%AE%89%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%A4%9A%E5%80%8D%E5%9E%8B%E6%84%8F%E5%A4%96%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01",
-      "effectiveDate": "2024-10-01",
-      "versionCount": 14,
+      "sourceUrl": "https://finfo.tw/products/ADDR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%80%8B%E4%BA%BA%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 15,
       "alternateProducts": [
+        {
+          "insurer": "安達人壽",
+          "name": "保平安一年期多倍型意外傷害保險附約",
+          "effectiveDate": "2024-10-01",
+          "sourceUrl": "https://finfo.tw/products/ADDR-%E5%AE%89%E9%81%94%E4%BA%BA%E5%A3%BD%E4%BF%9D%E5%B9%B3%E5%AE%89%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%A4%9A%E5%80%8D%E5%9E%8B%E6%84%8F%E5%A4%96%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01"
+        },
         {
           "insurer": "三商美邦人壽",
           "name": "個人傷害保險附約",
@@ -6116,17 +6180,24 @@
     {
       "code": "AFRR",
       "name": "骨折及脫臼手術傷害保險金附加條款",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/AFRR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%AA%A8%E6%8A%98%E5%8F%8A%E8%84%AB%E8%87%BC%E6%89%8B%E8%A1%93%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%87%91%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2021-12-30",
-      "effectiveDate": "2021-12-30",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/AFRR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E9%AA%A8%E6%8A%98%E5%8F%8A%E8%84%AB%E8%87%BC%E6%89%8B%E8%A1%93%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%87%91%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "骨折及脫臼手術傷害保險金附加條款",
+          "effectiveDate": "2021-12-30",
+          "sourceUrl": "https://finfo.tw/products/AFRR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%AA%A8%E6%8A%98%E5%8F%8A%E8%84%AB%E8%87%BC%E6%89%8B%E8%A1%93%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%87%91%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2021-12-30"
+        }
+      ]
     },
     {
       "code": "AG",
@@ -6290,7 +6361,7 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/AH-%E5%9C%8B%E8%8F%AF%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%AE%B6%E4%BF%9D%E6%9C%AC%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-1998-12-21",
       "effectiveDate": "1998-12-21",
-      "versionCount": 1,
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -6391,17 +6462,24 @@
     {
       "code": "AHIA",
       "name": "安心醫靠住院醫療定期健康保險A型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/AHIA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2025-05-14",
-      "effectiveDate": "2025-05-14",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/AHIA-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "安心醫靠住院醫療定期健康保險A型",
+          "effectiveDate": "2025-05-14",
+          "sourceUrl": "https://finfo.tw/products/AHIA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2025-05-14"
+        }
+      ]
     },
     {
       "code": "AHIE",
@@ -6956,6 +7034,21 @@
       ]
     },
     {
+      "code": "AITPL",
+      "name": "增享福終身壽險定期給付型",
+      "insurer": "南山人壽",
+      "category": "life",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/AITPL-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A2%9E%E4%BA%AB%E7%A6%8F%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2024-07-27",
+      "effectiveDate": "2024-07-27",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "AIU",
       "name": "金萬利終身保險",
       "insurer": "富邦人壽",
@@ -7295,17 +7388,24 @@
     {
       "code": "ALTC",
       "name": "安心樂活長期照顧終身保險109",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "longcare",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ALTC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA109-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 3,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/ALTC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA109-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 4,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "安心樂活長期照顧終身保險109",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/ALTC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA109-2025-01-01"
+        }
+      ]
     },
     {
       "code": "ALTRLB1",
@@ -7365,6 +7465,21 @@
       "sourceUrl": "https://finfo.tw/products/AMDIPL-%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%A3%BD%E5%A4%9A%E5%A4%9A%E5%88%A9%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2015-08-04",
       "effectiveDate": "2015-08-04",
       "versionCount": 2,
+      "alternateProducts": []
+    },
+    {
+      "code": "AMI",
+      "name": "一年期傷害醫療住院日額保險附約",
+      "insurer": "第一金人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "ageBand",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/AMI-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BD%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01",
+      "effectiveDate": "2024-10-01",
+      "versionCount": 1,
       "alternateProducts": []
     },
     {
@@ -9512,17 +9627,24 @@
     {
       "code": "AWPR",
       "name": "好心安豁免保險費健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/AWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%BF%83%E5%AE%89%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/AWPR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%BF%83%E5%AE%89%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "好心安豁免保險費健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/AWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%BF%83%E5%AE%89%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "AWTPL2",
@@ -10582,6 +10704,21 @@
       "sourceUrl": "https://finfo.tw/products/BIWL2-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%A2%9E%E5%A4%9A%E5%88%A9%E5%A2%9E%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2015-08-04",
       "effectiveDate": "2015-08-04",
       "versionCount": 4,
+      "alternateProducts": []
+    },
+    {
+      "code": "BIWL3",
+      "name": "增集利增額終身壽險",
+      "insurer": "南山人壽",
+      "category": "savings",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/BIWL3-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A2%9E%E9%9B%86%E5%88%A9%E5%A2%9E%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2015-08-04",
+      "effectiveDate": "2015-08-04",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -11800,8 +11937,15 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/CA-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%86%B1%E7%81%AB%E9%9D%92%E6%98%A5%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2011-04-28",
       "effectiveDate": "2011-04-28",
-      "versionCount": 1,
-      "alternateProducts": []
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "紐約人壽",
+          "name": "癌症終身保險",
+          "effectiveDate": "1994-04-27",
+          "sourceUrl": "https://finfo.tw/products/CA-%E7%B4%90%E7%B4%84%E4%BA%BA%E5%A3%BD%E7%99%8C%E7%97%87%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-1994-04-27"
+        }
+      ]
     },
     {
       "code": "CA1",
@@ -11851,17 +11995,24 @@
     {
       "code": "CAC",
       "name": "守安康防癌終身健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CAC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AE%88%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-21",
-      "effectiveDate": "2025-01-21",
-      "versionCount": 4,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/CAC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%AE%88%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 5,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "守安康防癌終身健康保險",
+          "effectiveDate": "2025-01-21",
+          "sourceUrl": "https://finfo.tw/products/CAC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AE%88%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-21"
+        }
+      ]
     },
     {
       "code": "CAR",
@@ -12515,9 +12666,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CFP-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/CFP-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -12530,9 +12681,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CFQ-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/CFQ-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -12545,9 +12696,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CFR-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%88%9D%E6%AC%A1%E7%BD%B9%E6%82%A3%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/CFR-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%88%9D%E6%AC%A1%E7%BD%B9%E6%82%A3%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -12575,9 +12726,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CFT-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E7%89%B9%E5%AE%9A%E8%99%95%E7%BD%AE%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/CFT-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E7%89%B9%E5%AE%9A%E8%99%95%E7%BD%AE%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -12590,9 +12741,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CFU-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%88%9D%E6%AC%A1%E7%BD%B9%E6%82%A3%E7%99%8C%E7%97%87%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/CFU-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%88%9D%E6%AC%A1%E7%BD%B9%E6%82%A3%E7%99%8C%E7%97%87%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -12605,8 +12756,23 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CFV-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
+      "sourceUrl": "https://finfo.tw/products/CFV-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
+      "alternateProducts": []
+    },
+    {
+      "code": "CFW",
+      "name": "自由配一年定期長期照顧健康保險外溢型",
+      "insurer": "國泰人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "ageBand",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/CFW-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%87%AA%E7%94%B1%E9%85%8D%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
       "versionCount": 1,
       "alternateProducts": []
     },
@@ -12701,6 +12867,21 @@
       "alternateProducts": []
     },
     {
+      "code": "CHA",
+      "name": "鑫富添喜利率變動型終身壽險",
+      "insurer": "新光人壽",
+      "category": "savings",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/CHA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E9%91%AB%E5%AF%8C%E6%B7%BB%E5%96%9C%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2018-06-15",
+      "effectiveDate": "2018-06-15",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "CHBA1A",
       "name": "長青定期防癌保險",
       "insurer": "元大人壽",
@@ -12718,17 +12899,24 @@
     {
       "code": "CHHIR",
       "name": "心好健康終身醫療健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CHHIR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E5%A5%BD%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 4,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/CHHIR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%BF%83%E5%A5%BD%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 5,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "心好健康終身醫療健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/CHHIR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E5%A5%BD%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "CHJIPL",
@@ -13851,9 +14039,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CQ4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9C%9F%E6%B0%B8%E5%81%A5PLUS%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/CQ4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9C%9F%E6%B0%B8%E5%81%A5PLUS%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -14233,9 +14421,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CV4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%AF%A6%E5%85%A8%E5%BF%83%E6%84%8FPLUS%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/CV4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%AF%A6%E5%85%A8%E5%BF%83%E6%84%8FPLUS%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -14375,17 +14563,24 @@
     {
       "code": "CWPR",
       "name": "安心豁免保險費附約107",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/CWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84107-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 9,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/CWPR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84107-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 10,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "安心豁免保險費附約107",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/CWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84107-2024-08-23"
+        }
+      ]
     },
     {
       "code": "CWR",
@@ -14839,17 +15034,24 @@
     {
       "code": "DBHSR",
       "name": "增保健康自負額住院醫療健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/DBHSR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E4%BF%9D%E5%81%A5%E5%BA%B7%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 3,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/DBHSR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A2%9E%E4%BF%9D%E5%81%A5%E5%BA%B7%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 4,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "增保健康自負額住院醫療健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/DBHSR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E4%BF%9D%E5%81%A5%E5%BA%B7%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "DBLR",
@@ -14983,6 +15185,21 @@
       "sourceUrl": "https://finfo.tw/products/DCC-%E5%AE%8F%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%A5%9D%E6%89%B6180%E5%A4%B1%E8%83%BD%E7%85%A7%E8%AD%B7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2020-07-01",
       "effectiveDate": "2020-07-01",
       "versionCount": 3,
+      "alternateProducts": []
+    },
+    {
+      "code": "DCCDCD",
+      "name": "樂心安住院醫療定期保險外溢型",
+      "insurer": "國泰人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/DCCDCD-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%A8%82%E5%BF%83%E5%AE%89%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 1,
       "alternateProducts": []
     },
     {
@@ -15420,13 +15637,13 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/DDB-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E4%B9%99%E5%9E%8B-2023-02-09",
       "effectiveDate": "2023-02-09",
-      "versionCount": 10,
+      "versionCount": 15,
       "alternateProducts": [
         {
           "insurer": "南山人壽",
           "name": "福氣康祥終身保險",
-          "effectiveDate": "2014-05-01",
-          "sourceUrl": "https://finfo.tw/products/DDB-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%A6%8F%E6%B0%A3%E5%BA%B7%E7%A5%A5%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2014-05-01"
+          "effectiveDate": "2015-08-04",
+          "sourceUrl": "https://finfo.tw/products/DDB-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%A6%8F%E6%B0%A3%E5%BA%B7%E7%A5%A5%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2015-08-04"
         },
         {
           "insurer": "安泰人壽",
@@ -15935,17 +16152,24 @@
     {
       "code": "DHSR",
       "name": "增新住院自負額住院醫療健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/DHSR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E6%96%B0%E4%BD%8F%E9%99%A2%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 5,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/DHSR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A2%9E%E6%96%B0%E4%BD%8F%E9%99%A2%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "增新住院自負額住院醫療健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/DHSR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E6%96%B0%E4%BD%8F%E9%99%A2%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "DI",
@@ -16313,6 +16537,21 @@
       ]
     },
     {
+      "code": "DP1",
+      "name": "美滿富利利率變動型增額終身壽險106",
+      "insurer": "遠雄人壽",
+      "category": "savings",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/DP1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E7%BE%8E%E6%BB%BF%E5%AF%8C%E5%88%A9%E5%88%A9%E7%8E%87%E8%AE%8A%E5%8B%95%E5%9E%8B%E5%A2%9E%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA106-2018-09-14",
+      "effectiveDate": "2018-09-14",
+      "versionCount": 3,
+      "alternateProducts": []
+    },
+    {
       "code": "DP3",
       "name": "鑫溢滿滿防癌定期保險外溢型",
       "insurer": "國泰人壽",
@@ -16396,9 +16635,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/DPC-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E9%86%AB%E8%AD%B7%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-07-01",
-      "effectiveDate": "2026-07-01",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/DPC-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E9%86%AB%E8%AD%B7%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -16426,9 +16665,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/DQ-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BDIN%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2024-10-01",
-      "effectiveDate": "2024-10-01",
-      "versionCount": 3,
+      "sourceUrl": "https://finfo.tw/products/DQ-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BDIN%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 4,
       "alternateProducts": []
     },
     {
@@ -16474,6 +16713,21 @@
       "sourceUrl": "https://finfo.tw/products/DQA-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%A8%82%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-10-01",
       "effectiveDate": "2024-10-01",
       "versionCount": 3,
+      "alternateProducts": []
+    },
+    {
+      "code": "DQB",
+      "name": "樂康愛防癌定期健康保險",
+      "insurer": "國泰人壽",
+      "category": "critical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/DQB-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%A8%82%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 1,
       "alternateProducts": []
     },
     {
@@ -16523,6 +16777,21 @@
       "sourceUrl": "https://finfo.tw/products/DR1-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%B2%BE%E6%BA%96%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2024-10-01",
       "effectiveDate": "2024-10-01",
       "versionCount": 2,
+      "alternateProducts": []
+    },
+    {
+      "code": "DR2",
+      "name": "精準康愛防癌定期健康保險外溢型",
+      "insurer": "國泰人壽",
+      "category": "critical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/DR2-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%B2%BE%E6%BA%96%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 1,
       "alternateProducts": []
     },
     {
@@ -16642,6 +16911,21 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/DS5-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%BA%B7%E6%B3%B0%E7%84%A1%E6%86%82PLUS%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-07-01",
       "effectiveDate": "2025-07-01",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "DS6",
+      "name": "康泰無憂PLUS住院醫療終身健康保險外溢型",
+      "insurer": "國泰人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/DS6-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%BA%B7%E6%B3%B0%E7%84%A1%E6%86%82PLUS%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
       "versionCount": 1,
       "alternateProducts": []
     },
@@ -17069,17 +17353,24 @@
     {
       "code": "DZHSR",
       "name": "增正健康自負額住院醫療健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/DZHSR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E6%AD%A3%E5%81%A5%E5%BA%B7%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/DZHSR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A2%9E%E6%AD%A3%E5%81%A5%E5%BA%B7%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "增正健康自負額住院醫療健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/DZHSR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E6%AD%A3%E5%81%A5%E5%BA%B7%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "DZHSR0",
@@ -17307,47 +17598,68 @@
     {
       "code": "EASD",
       "name": "溢安享特定傷病定期健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/EASD-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%AE%89%E4%BA%AB%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-09-22",
-      "effectiveDate": "2025-09-22",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/EASD-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%AE%89%E4%BA%AB%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "溢安享特定傷病定期健康保險",
+          "effectiveDate": "2025-09-22",
+          "sourceUrl": "https://finfo.tw/products/EASD-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%AE%89%E4%BA%AB%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-09-22"
+        }
+      ]
     },
     {
       "code": "EAWD",
       "name": "溢安穩特定傷病定期健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/EAWD-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%AE%89%E7%A9%A9%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-09-22",
-      "effectiveDate": "2025-09-22",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/EAWD-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%AE%89%E7%A9%A9%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "溢安穩特定傷病定期健康保險",
+          "effectiveDate": "2025-09-22",
+          "sourceUrl": "https://finfo.tw/products/EAWD-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%AE%89%E7%A9%A9%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-09-22"
+        }
+      ]
     },
     {
       "code": "EAXD",
       "name": "溢安心特定傷病定期健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/EAXD-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%AE%89%E5%BF%83%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-09-22",
-      "effectiveDate": "2025-09-22",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/EAXD-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%AE%89%E5%BF%83%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "溢安心特定傷病定期健康保險",
+          "effectiveDate": "2025-09-22",
+          "sourceUrl": "https://finfo.tw/products/EAXD-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E5%AE%89%E5%BF%83%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-09-22"
+        }
+      ]
     },
     {
       "code": "EC",
@@ -17562,6 +17874,21 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/EDHL-%E4%BF%9D%E8%AA%A0%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%BA%B7%E5%AF%A7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA96-2007-08-31",
       "effectiveDate": "2007-08-31",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "EDL",
+      "name": "好友利養老保險",
+      "insurer": "友邦人壽",
+      "category": "savings",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/EDL-%E5%8F%8B%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%8F%8B%E5%88%A9%E9%A4%8A%E8%80%81%E4%BF%9D%E9%9A%AA-2019-01-08",
+      "effectiveDate": "2019-01-08",
       "versionCount": 1,
       "alternateProducts": []
     },
@@ -17941,17 +18268,23 @@
     {
       "code": "ELTC",
       "name": "溢起樂活長期照顧終身保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "longcare",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ELTC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E8%B5%B7%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 4,
+      "sourceUrl": "https://finfo.tw/products/ELTC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%BA%A2%E8%B5%B7%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 5,
       "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "溢起樂活長期照顧終身保險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/ELTC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E8%B5%B7%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01"
+        },
         {
           "insurer": "南山人壽",
           "name": "網路投保ILIKE相守長期照顧健康保險",
@@ -18559,17 +18892,24 @@
     {
       "code": "ESLH",
       "name": "溢享樂活長期照顧終身健康保險A型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ESLH-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E4%BA%AB%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2026-09-18",
-      "effectiveDate": "2026-09-18",
-      "versionCount": 4,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/ESLH-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%BA%A2%E4%BA%AB%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 8,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "溢享樂活長期照顧終身健康保險A型",
+          "effectiveDate": "2026-09-18",
+          "sourceUrl": "https://finfo.tw/products/ESLH-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E4%BA%AB%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2026-09-18"
+        }
+      ]
     },
     {
       "code": "ET",
@@ -19505,6 +19845,36 @@
       "alternateProducts": []
     },
     {
+      "code": "FG3",
+      "name": "倍愛醫靠住院醫療定期保險外溢型A型",
+      "insurer": "國泰人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/FG3-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%80%8D%E6%84%9B%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8BA%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "FG4",
+      "name": "倍愛醫靠住院醫療定期保險外溢型B型",
+      "insurer": "國泰人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/FG4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%80%8D%E6%84%9B%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8BB%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "FH",
       "name": "幸福人生失能照護終身保險",
       "insurer": "臺銀人壽",
@@ -19953,9 +20323,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/FMC-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-07-01",
-      "effectiveDate": "2026-07-01",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/FMC-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -20400,6 +20770,21 @@
       "alternateProducts": []
     },
     {
+      "code": "FV7",
+      "name": "真心安住院醫療終身保險外溢型",
+      "insurer": "國泰人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/FV7-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%BF%83%E5%AE%89%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "FW",
       "name": "安順人生重大疾病終身保險109",
       "insurer": "臺銀人壽",
@@ -20538,7 +20923,7 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/FX-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%AE%88%E8%AD%B7%E5%B9%B3%E5%AE%89%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2015-08-04",
       "effectiveDate": "2015-08-04",
-      "versionCount": 1,
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -21573,17 +21958,24 @@
     {
       "code": "GOACR",
       "name": "GO安康防癌定期健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/GOACR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/GOACR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BDGO%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "GO安康防癌定期健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/GOACR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "GODCR",
@@ -21603,32 +21995,46 @@
     {
       "code": "GODR",
       "name": "GO罩一年期傷害失能附加條款",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/GODR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E7%BD%A9%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2022-09-16",
-      "effectiveDate": "2022-09-16",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/GODR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BDGO%E7%BD%A9%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "GO罩一年期傷害失能附加條款",
+          "effectiveDate": "2022-09-16",
+          "sourceUrl": "https://finfo.tw/products/GODR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E7%BD%A9%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2022-09-16"
+        }
+      ]
     },
     {
       "code": "GOFCR",
       "name": "GO福康一年定期防癌健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/GOFCR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E7%A6%8F%E5%BA%B7%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%98%B2%E7%99%8C%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 3,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/GOFCR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BDGO%E7%A6%8F%E5%BA%B7%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%98%B2%E7%99%8C%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 4,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "GO福康一年定期防癌健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/GOFCR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E7%A6%8F%E5%BA%B7%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%98%B2%E7%99%8C%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "GOFCR0",
@@ -21648,47 +22054,68 @@
     {
       "code": "GOLHR",
       "name": "GO樂活一年定期長期照顧健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/GOLHR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E6%A8%82%E6%B4%BB%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-07-01",
-      "effectiveDate": "2024-07-01",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/GOLHR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BDGO%E6%A8%82%E6%B4%BB%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "GO樂活一年定期長期照顧健康保險附約",
+          "effectiveDate": "2024-07-01",
+          "sourceUrl": "https://finfo.tw/products/GOLHR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E6%A8%82%E6%B4%BB%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-07-01"
+        }
+      ]
     },
     {
       "code": "GOMACR",
       "name": "GO健康一年定期防癌健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/GOMACR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E5%81%A5%E5%BA%B7%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%98%B2%E7%99%8C%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/GOMACR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BDGO%E5%81%A5%E5%BA%B7%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%98%B2%E7%99%8C%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "GO健康一年定期防癌健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/GOMACR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E5%81%A5%E5%BA%B7%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%98%B2%E7%99%8C%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "GOSTR",
       "name": "GO祥順一年定期壽險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/GOSTR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E7%A5%A5%E9%A0%86%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 4,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/GOSTR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BDGO%E7%A5%A5%E9%A0%86%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 5,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "GO祥順一年定期壽險附約",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/GOSTR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BDGO%E7%A5%A5%E9%A0%86%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84-2025-01-01"
+        }
+      ]
     },
     {
       "code": "GP",
@@ -21880,32 +22307,45 @@
     {
       "code": "GWL",
       "name": "金享福小額終身壽險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/GWL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%91%E4%BA%AB%E7%A6%8F%E5%B0%8F%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2026-01-01",
-      "effectiveDate": "2026-01-01",
-      "versionCount": 5,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/GWL-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E9%87%91%E4%BA%AB%E7%A6%8F%E5%B0%8F%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "金享福小額終身壽險",
+          "effectiveDate": "2026-01-01",
+          "sourceUrl": "https://finfo.tw/products/GWL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%91%E4%BA%AB%E7%A6%8F%E5%B0%8F%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2026-01-01"
+        }
+      ]
     },
     {
       "code": "GWPR",
       "name": "金愛護豁免保險費附約新",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/GWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%91%E6%84%9B%E8%AD%B7%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84%E6%96%B0-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 9,
+      "sourceUrl": "https://finfo.tw/products/GWPR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E9%87%91%E6%84%9B%E8%AD%B7%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84%E6%96%B0-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 10,
       "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "金愛護豁免保險費附約新",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/GWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%91%E6%84%9B%E8%AD%B7%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84%E6%96%B0-2024-08-23"
+        },
         {
           "insurer": "中國人壽",
           "name": "新豁免保險費附約96",
@@ -22188,17 +22628,24 @@
     {
       "code": "HADDR",
       "name": "好寶貝傷害保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/HADDR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%AF%B6%E8%B2%9D%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/HADDR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%AF%B6%E8%B2%9D%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "好寶貝傷害保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/HADDR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%AF%B6%E8%B2%9D%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "HB",
@@ -23339,7 +23786,7 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/HIR-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BD%8F%E9%99%A2%E8%B2%BB%E7%94%A8%E7%B5%A6%E4%BB%98%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2020-01-01",
       "effectiveDate": "2020-01-01",
-      "versionCount": 8,
+      "versionCount": 18,
       "alternateProducts": [
         {
           "insurer": "全球人壽",
@@ -23724,17 +24171,30 @@
     {
       "code": "HJB",
       "name": "好加倍終身保險定期給付型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/HJB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%8A%A0%E5%80%8D%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/HJB-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%8A%A0%E5%80%8D%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "好加倍終身保險定期給付型",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/HJB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%8A%A0%E5%80%8D%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2025-01-01"
+        },
+        {
+          "insurer": "富邦人壽",
+          "name": "吉安終身健康保險",
+          "effectiveDate": "2020-01-01",
+          "sourceUrl": "https://finfo.tw/products/HJB-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%90%89%E5%AE%89%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2020-01-01"
+        }
+      ]
     },
     {
       "code": "HJB1",
@@ -23748,7 +24208,7 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/HJB1-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%90%89%E5%AE%89%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2020-09-01",
       "effectiveDate": "2020-09-01",
-      "versionCount": 1,
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -24759,17 +25219,24 @@
     {
       "code": "HPA",
       "name": "好平安終身保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/HPA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%B9%B3%E5%AE%89%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 5,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/HPA-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%B9%B3%E5%AE%89%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "好平安終身保險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/HPA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%B9%B3%E5%AE%89%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01"
+        }
+      ]
     },
     {
       "code": "HPCHI",
@@ -24819,17 +25286,24 @@
     {
       "code": "HPDR",
       "name": "好寶護傷害失能保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/HPDR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%AF%B6%E8%AD%B7%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/HPDR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%AF%B6%E8%AD%B7%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "好寶護傷害失能保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/HPDR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E5%AF%B6%E8%AD%B7%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "HPHI",
@@ -25182,7 +25656,7 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/HS-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E4%B9%99%E5%9E%8B-2026-01-01",
       "effectiveDate": "2026-01-01",
-      "versionCount": 48,
+      "versionCount": 51,
       "alternateProducts": [
         {
           "insurer": "臺銀人壽",
@@ -25378,17 +25852,24 @@
     {
       "code": "HSCR",
       "name": "常青住院醫療健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/HSCR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%B8%B8%E9%9D%92%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 6,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/HSCR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%B8%B8%E9%9D%92%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 7,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "常青住院醫療健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/HSCR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%B8%B8%E9%9D%92%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "HSD",
@@ -25799,9 +26280,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/HT6-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%BF%83%E5%AE%89PLUS%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/HT6-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%BF%83%E5%AE%89PLUS%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -25828,18 +26309,25 @@
     },
     {
       "code": "HTB",
-      "name": "換然醫新定期健康保險",
-      "insurer": "富邦人壽",
+      "name": "輕漾心安住院醫療終身健康保險外溢型",
+      "insurer": "國泰人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/HTB-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%8F%9B%E7%84%B6%E9%86%AB%E6%96%B0%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/HTB-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%BC%95%E6%BC%BE%E5%BF%83%E5%AE%89%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "富邦人壽",
+          "name": "換然醫新定期健康保險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/HTB-%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%8F%9B%E7%84%B6%E9%86%AB%E6%96%B0%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
+        }
+      ]
     },
     {
       "code": "HTBR",
@@ -26364,17 +26852,24 @@
     {
       "code": "HYSI",
       "name": "好漾手術醫療終身健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/HYSI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E6%BC%BE%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 5,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/HYSI-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A5%BD%E6%BC%BE%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "好漾手術醫療終身健康保險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/HYSI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A5%BD%E6%BC%BE%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
+        }
+      ]
     },
     {
       "code": "HZ",
@@ -27104,17 +27599,24 @@
     {
       "code": "IEC",
       "name": "愛依靠重大傷病終身健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/IEC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%84%9B%E4%BE%9D%E9%9D%A0%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-21",
-      "effectiveDate": "2025-01-21",
-      "versionCount": 3,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/IEC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%84%9B%E4%BE%9D%E9%9D%A0%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 4,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "愛依靠重大傷病終身健康保險",
+          "effectiveDate": "2025-01-21",
+          "sourceUrl": "https://finfo.tw/products/IEC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%84%9B%E4%BE%9D%E9%9D%A0%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-21"
+        }
+      ]
     },
     {
       "code": "IF",
@@ -27261,32 +27763,46 @@
     {
       "code": "IHIA",
       "name": "珍愛醫靠住院醫療健康保險A型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/IHIA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2025-12-30",
-      "effectiveDate": "2025-12-30",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/IHIA-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "珍愛醫靠住院醫療健康保險A型",
+          "effectiveDate": "2025-12-30",
+          "sourceUrl": "https://finfo.tw/products/IHIA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2025-12-30"
+        }
+      ]
     },
     {
       "code": "IHIB",
       "name": "珍愛醫靠住院醫療健康保險B型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/IHIB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAB%E5%9E%8B-2025-12-30",
-      "effectiveDate": "2025-12-30",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/IHIB-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAB%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "珍愛醫靠住院醫療健康保險B型",
+          "effectiveDate": "2025-12-30",
+          "sourceUrl": "https://finfo.tw/products/IHIB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E9%86%AB%E9%9D%A0%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAB%E5%9E%8B-2025-12-30"
+        }
+      ]
     },
     {
       "code": "IHLR",
@@ -27373,32 +27889,46 @@
     {
       "code": "IJSA",
       "name": "愛真心重大傷病終身健康保險A型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/IJSA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%84%9B%E7%9C%9F%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2025-07-03",
-      "effectiveDate": "2025-07-03",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/IJSA-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%84%9B%E7%9C%9F%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "愛真心重大傷病終身健康保險A型",
+          "effectiveDate": "2025-07-03",
+          "sourceUrl": "https://finfo.tw/products/IJSA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%84%9B%E7%9C%9F%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAA%E5%9E%8B-2025-07-03"
+        }
+      ]
     },
     {
       "code": "IJSB",
       "name": "愛真心重大傷病終身健康保險B型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/IJSB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%84%9B%E7%9C%9F%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAB%E5%9E%8B-2025-07-03",
-      "effectiveDate": "2025-07-03",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/IJSB-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%84%9B%E7%9C%9F%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAB%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "愛真心重大傷病終身健康保險B型",
+          "effectiveDate": "2025-07-03",
+          "sourceUrl": "https://finfo.tw/products/IJSB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%84%9B%E7%9C%9F%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AAB%E5%9E%8B-2025-07-03"
+        }
+      ]
     },
     {
       "code": "IK",
@@ -27418,17 +27948,24 @@
     {
       "code": "IKC",
       "name": "愛關心重大傷病終身健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/IKC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%84%9B%E9%97%9C%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-21",
-      "effectiveDate": "2025-01-21",
-      "versionCount": 6,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/IKC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%84%9B%E9%97%9C%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 7,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "愛關心重大傷病終身健康保險",
+          "effectiveDate": "2025-01-21",
+          "sourceUrl": "https://finfo.tw/products/IKC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%84%9B%E9%97%9C%E5%BF%83%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-21"
+        }
+      ]
     },
     {
       "code": "IL",
@@ -27944,17 +28481,24 @@
     {
       "code": "ISAL",
       "name": "享安心小額終身壽險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ISAL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%B0%8F%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2026-01-01",
-      "effectiveDate": "2026-01-01",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/ISAL-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%B0%8F%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享安心小額終身壽險",
+          "effectiveDate": "2026-01-01",
+          "sourceUrl": "https://finfo.tw/products/ISAL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%B0%8F%E9%A1%8D%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA-2026-01-01"
+        }
+      ]
     },
     {
       "code": "ISCN",
@@ -28048,17 +28592,24 @@
     {
       "code": "ISPR",
       "name": "享安心小額傷害保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ISPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%B0%8F%E9%A1%8D%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/ISPR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%B0%8F%E9%A1%8D%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享安心小額傷害保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/ISPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%B0%8F%E9%A1%8D%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "ISRI",
@@ -28700,17 +29251,24 @@
     {
       "code": "IYC",
       "name": "愛勇健重大傷病終身健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/IYC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%84%9B%E5%8B%87%E5%81%A5%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/IYC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%84%9B%E5%8B%87%E5%81%A5%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "愛勇健重大傷病終身健康保險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/IYC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%84%9B%E5%8B%87%E5%81%A5%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
+        }
+      ]
     },
     {
       "code": "J04",
@@ -28878,17 +29436,24 @@
     {
       "code": "JADDRT",
       "name": "真好運傷害保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/JADDRT-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%A5%BD%E9%81%8B%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 5,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/JADDRT-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%A5%BD%E9%81%8B%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "真好運傷害保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/JADDRT-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%A5%BD%E9%81%8B%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "JB",
@@ -29202,17 +29767,24 @@
     {
       "code": "JHIRT",
       "name": "珍愛一年期健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/JHIRT-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/JHIRT-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "珍愛一年期健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/JHIRT-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E4%B8%80%E5%B9%B4%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "JHLR",
@@ -29322,17 +29894,24 @@
     {
       "code": "JLTC",
       "name": "珍愛樂活長期照顧終身保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "longcare",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/JLTC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 5,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/JLTC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "珍愛樂活長期照顧終身保險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/JLTC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%8F%8D%E6%84%9B%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01"
+        }
+      ]
     },
     {
       "code": "JM",
@@ -29737,17 +30316,24 @@
     {
       "code": "JSDR",
       "name": "增安心特定傷病終身健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/JSDR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%AE%89%E5%BF%83%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 5,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/JSDR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%AE%89%E5%BF%83%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "增安心特定傷病終身健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/JSDR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%AE%89%E5%BF%83%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "JT",
@@ -29902,6 +30488,21 @@
       "sourceUrl": "https://finfo.tw/products/JW3-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%AE%89%E5%AE%89%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2024-12-31",
       "effectiveDate": "2024-12-31",
       "versionCount": 4,
+      "alternateProducts": []
+    },
+    {
+      "code": "JW4",
+      "name": "真安安醫療終身保險外溢型",
+      "insurer": "國泰人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/JW4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%AE%89%E5%AE%89%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 1,
       "alternateProducts": []
     },
     {
@@ -30889,17 +31490,24 @@
     {
       "code": "KWPR",
       "name": "真慈愛豁免保險費附約新",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/KWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%9C%9F%E6%85%88%E6%84%9B%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84%E6%96%B0-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 9,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/KWPR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%9C%9F%E6%85%88%E6%84%9B%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84%E6%96%B0-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 10,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "真慈愛豁免保險費附約新",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/KWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%9C%9F%E6%85%88%E6%84%9B%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84%E6%96%B0-2024-08-23"
+        }
+      ]
     },
     {
       "code": "KX",
@@ -31404,6 +32012,21 @@
       "alternateProducts": []
     },
     {
+      "code": "LCCLCD",
+      "name": "樂齡守護長期照顧定期健康保險外溢型實物給付型保險商品",
+      "insurer": "國泰人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/LCCLCD-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%A8%82%E9%BD%A1%E5%AE%88%E8%AD%B7%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B%E5%AF%A6%E7%89%A9%E7%B5%A6%E4%BB%98%E5%9E%8B%E4%BF%9D%E9%9A%AA%E5%95%86%E5%93%81-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "LCD",
       "name": "好照85定期健康保險",
       "insurer": "全球人壽",
@@ -31609,6 +32232,21 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/LE2-%E4%B8%AD%E5%9C%8B%E4%BF%A1%E8%A8%97%E4%BA%BA%E5%A3%BD%E5%AF%8C%E5%8A%A0%E5%AF%B6%E4%BF%9D%E9%9A%AA-2012-07-01",
       "effectiveDate": "2012-07-01",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "LE3",
+      "name": "鑫加值保險",
+      "insurer": "中國信託人壽",
+      "category": "life",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/LE3-%E4%B8%AD%E5%9C%8B%E4%BF%A1%E8%A8%97%E4%BA%BA%E5%A3%BD%E9%91%AB%E5%8A%A0%E5%80%BC%E4%BF%9D%E9%9A%AA-2013-02-22",
+      "effectiveDate": "2013-02-22",
       "versionCount": 1,
       "alternateProducts": []
     },
@@ -32942,6 +33580,21 @@
       ]
     },
     {
+      "code": "LPB",
+      "name": "鴻運保本終身壽險乙型",
+      "insurer": "中國信託人壽",
+      "category": "life",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/LPB-%E4%B8%AD%E5%9C%8B%E4%BF%A1%E8%A8%97%E4%BA%BA%E5%A3%BD%E9%B4%BB%E9%81%8B%E4%BF%9D%E6%9C%AC%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E4%B9%99%E5%9E%8B-1961-01-01",
+      "effectiveDate": "1961-01-01",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "LPL",
       "name": "分紅終身壽險",
       "insurer": "安泰人壽",
@@ -33946,17 +34599,24 @@
     {
       "code": "MAC",
       "name": "超安康防癌定期健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/MAC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E8%B6%85%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/MAC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E8%B6%85%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "超安康防癌定期健康保險",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/MAC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E8%B6%85%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-08-23"
+        }
+      ]
     },
     {
       "code": "MADD",
@@ -34901,6 +35561,21 @@
       "alternateProducts": []
     },
     {
+      "code": "MEDDAB",
+      "name": "E同幸福一年期重大疾病健康保險甲型",
+      "insurer": "凱基人壽",
+      "category": "critical",
+      "endAgeKnown": false,
+      "premiumMode": "ageBand",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/MEDDAB-%E5%87%B1%E5%9F%BA%E4%BA%BA%E5%A3%BDE%E5%90%8C%E5%B9%B8%E7%A6%8F%E4%B8%80%E5%B9%B4%E6%9C%9F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2024-01-01",
+      "effectiveDate": "2024-01-01",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "MEDDBA",
       "name": "E同幸福定期重大疾病健康保險甲型",
       "insurer": "中國人壽",
@@ -35007,9 +35682,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/MFB-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%B1%AA%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-07-01",
-      "effectiveDate": "2026-07-01",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/MFB-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%B1%AA%E5%BA%B7%E6%84%9B%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -35372,17 +36047,24 @@
     {
       "code": "MJHI",
       "name": "滿健康終身醫療健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/MJHI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BB%BF%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-03",
-      "effectiveDate": "2025-01-03",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/MJHI-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%BB%BF%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "滿健康終身醫療健康保險",
+          "effectiveDate": "2025-01-03",
+          "sourceUrl": "https://finfo.tw/products/MJHI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BB%BF%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-03"
+        }
+      ]
     },
     {
       "code": "MK1",
@@ -36288,6 +36970,21 @@
       "alternateProducts": []
     },
     {
+      "code": "N4",
+      "name": "新守護平安終身保險",
+      "insurer": "國泰人壽",
+      "category": "life",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/N4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%96%B0%E5%AE%88%E8%AD%B7%E5%B9%B3%E5%AE%89%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2012-07-01",
+      "effectiveDate": "2012-07-01",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "N5",
       "name": "新晶鑽人生終身保險",
       "insurer": "國泰人壽",
@@ -36439,18 +37136,24 @@
     },
     {
       "code": "NA",
-      "name": "真心日額醫療保險附約甲型",
-      "insurer": "國華人壽",
+      "name": "E日安一年定期住院醫療健康保險",
+      "insurer": "第一金人壽",
       "category": "medical",
       "endAgeKnown": false,
-      "premiumMode": "level",
+      "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/NA-%E5%9C%8B%E8%8F%AF%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%BF%83%E6%97%A5%E9%A1%8D%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E7%94%B2%E5%9E%8B-2003-09-29",
-      "effectiveDate": "2003-09-29",
-      "versionCount": 3,
+      "sourceUrl": "https://finfo.tw/products/NA-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BDE%E6%97%A5%E5%AE%89%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-10-01",
+      "effectiveDate": "2024-10-01",
+      "versionCount": 4,
       "alternateProducts": [
+        {
+          "insurer": "國華人壽",
+          "name": "真心日額醫療保險附約甲型",
+          "effectiveDate": "2003-09-29",
+          "sourceUrl": "https://finfo.tw/products/NA-%E5%9C%8B%E8%8F%AF%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%BF%83%E6%97%A5%E9%A1%8D%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E7%94%B2%E5%9E%8B-2003-09-29"
+        },
         {
           "insurer": "新光人壽",
           "name": "新富貴增額終身壽險",
@@ -36797,17 +37500,24 @@
     {
       "code": "NBHSR",
       "name": "新保健康住院醫療健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/NBHSR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E4%BF%9D%E5%81%A5%E5%BA%B7%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-09-12",
-      "effectiveDate": "2024-09-12",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/NBHSR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%96%B0%E4%BF%9D%E5%81%A5%E5%BA%B7%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "新保健康住院醫療健康保險附約",
+          "effectiveDate": "2024-09-12",
+          "sourceUrl": "https://finfo.tw/products/NBHSR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E4%BF%9D%E5%81%A5%E5%BA%B7%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-09-12"
+        }
+      ]
     },
     {
       "code": "NC",
@@ -37070,6 +37780,21 @@
       "alternateProducts": []
     },
     {
+      "code": "NCPF0501",
+      "name": "保費融資四批註條款",
+      "insurer": "台灣人壽",
+      "category": "life",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/NCPF0501-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E4%BF%9D%E8%B2%BB%E8%9E%8D%E8%B3%87%E5%9B%9B%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2026-10-20",
+      "effectiveDate": "2026-10-20",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "NCR",
       "name": "新癌症終身健康保險附約",
       "insurer": "保德信國際人壽",
@@ -37272,17 +37997,24 @@
     {
       "code": "NDDBR",
       "name": "新重大疾病終身健康保險附約甲型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/NDDBR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E7%94%B2%E5%9E%8B-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 17,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/NDDBR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E7%94%B2%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 18,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "新重大疾病終身健康保險附約甲型",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/NDDBR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E7%94%B2%E5%9E%8B-2024-08-23"
+        }
+      ]
     },
     {
       "code": "NDDD",
@@ -37296,7 +38028,7 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/NDDD-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%96%B0%E7%A6%8F%E6%B0%A3%E5%BA%B7%E7%A5%A5%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2016-01-01",
       "effectiveDate": "2016-01-01",
-      "versionCount": 2,
+      "versionCount": 1,
       "alternateProducts": []
     },
     {
@@ -37674,32 +38406,46 @@
     {
       "code": "NFHIR",
       "name": "新護健康終身醫療健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/NFHIR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E8%AD%B7%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/NFHIR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%96%B0%E8%AD%B7%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "新護健康終身醫療健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/NFHIR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E8%AD%B7%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "NGODCR",
       "name": "新GO大心一年定期重大傷病健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/NGODCR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0GO%E5%A4%A7%E5%BF%83%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2025-01-21",
-      "effectiveDate": "2025-01-21",
-      "versionCount": 5,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/NGODCR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%96%B0GO%E5%A4%A7%E5%BF%83%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "新GO大心一年定期重大傷病健康保險附約",
+          "effectiveDate": "2025-01-21",
+          "sourceUrl": "https://finfo.tw/products/NGODCR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0GO%E5%A4%A7%E5%BF%83%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2025-01-21"
+        }
+      ]
     },
     {
       "code": "NH10",
@@ -38358,17 +39104,24 @@
     {
       "code": "NLHIR",
       "name": "新樂健康終身醫療健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/NLHIR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E6%A8%82%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/NLHIR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%96%B0%E6%A8%82%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "新樂健康終身醫療健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/NLHIR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E6%A8%82%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "NLPL",
@@ -39071,17 +39824,24 @@
     {
       "code": "NSEHI",
       "name": "新33醫靠醫療定期健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/NSEHI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B033%E9%86%AB%E9%9D%A0%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-05-14",
-      "effectiveDate": "2025-05-14",
-      "versionCount": 7,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/NSEHI-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%96%B033%E9%86%AB%E9%9D%A0%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 8,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "新33醫靠醫療定期健康保險",
+          "effectiveDate": "2025-05-14",
+          "sourceUrl": "https://finfo.tw/products/NSEHI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B033%E9%86%AB%E9%9D%A0%E9%86%AB%E7%99%82%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-05-14"
+        }
+      ]
     },
     {
       "code": "NSF",
@@ -39146,17 +39906,24 @@
     {
       "code": "NSTR",
       "name": "新祥順定期壽險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/NSTR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E7%A5%A5%E9%A0%86%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 4,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/NSTR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%96%B0%E7%A5%A5%E9%A0%86%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 5,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "新祥順定期壽險附約",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/NSTR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%96%B0%E7%A5%A5%E9%A0%86%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84-2025-01-01"
+        }
+      ]
     },
     {
       "code": "NSWL0",
@@ -41083,17 +41850,24 @@
     {
       "code": "NXWL",
       "name": "祥安心終身壽險定期給付型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/NXWL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%A5%A5%E5%AE%89%E5%BF%83%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 3,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/NXWL-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%A5%A5%E5%AE%89%E5%BF%83%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 4,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "祥安心終身壽險定期給付型",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/NXWL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%A5%A5%E5%AE%89%E5%BF%83%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2025-01-01"
+        }
+      ]
     },
     {
       "code": "NY",
@@ -44185,17 +44959,24 @@
     {
       "code": "POFE",
       "name": "保單融資批註條款",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/POFE-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BF%9D%E5%96%AE%E8%9E%8D%E8%B3%87%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2026-09-01",
-      "effectiveDate": "2026-09-01",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/POFE-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BF%9D%E5%96%AE%E8%9E%8D%E8%B3%87%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "保單融資批註條款",
+          "effectiveDate": "2026-09-01",
+          "sourceUrl": "https://finfo.tw/products/POFE-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BF%9D%E5%96%AE%E8%9E%8D%E8%B3%87%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2026-09-01"
+        }
+      ]
     },
     {
       "code": "PP1",
@@ -44222,9 +45003,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/PP2-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9D%9B%E5%BD%A9%E4%BA%BA%E7%94%9FPLUS%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/PP2-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E7%9D%9B%E5%BD%A9%E4%BA%BA%E7%94%9FPLUS%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -44400,17 +45181,24 @@
     {
       "code": "PRFE",
       "name": "保費融資批註條款",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/PRFE-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BF%9D%E8%B2%BB%E8%9E%8D%E8%B3%87%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2026-09-01",
-      "effectiveDate": "2026-09-01",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/PRFE-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BF%9D%E8%B2%BB%E8%9E%8D%E8%B3%87%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "保費融資批註條款",
+          "effectiveDate": "2026-09-01",
+          "sourceUrl": "https://finfo.tw/products/PRFE-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BF%9D%E8%B2%BB%E8%9E%8D%E8%B3%87%E6%89%B9%E8%A8%BB%E6%A2%9D%E6%AC%BE-2026-09-01"
+        }
+      ]
     },
     {
       "code": "PRT01A01",
@@ -44557,17 +45345,23 @@
     {
       "code": "PWL",
       "name": "祥平安終身保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/PWL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%A5%A5%E5%B9%B3%E5%AE%89%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 19,
+      "sourceUrl": "https://finfo.tw/products/PWL-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%A5%A5%E5%B9%B3%E5%AE%89%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 20,
       "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "祥平安終身保險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/PWL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%A5%A5%E5%B9%B3%E5%AE%89%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA-2025-01-01"
+        },
         {
           "insurer": "台新人壽",
           "name": "終身壽險107",
@@ -44619,17 +45413,24 @@
     {
       "code": "PWPR",
       "name": "真平安豁免保險費附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/PWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%B9%B3%E5%AE%89%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/PWPR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%B9%B3%E5%AE%89%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "真平安豁免保險費附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/PWPR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%9C%9F%E5%B9%B3%E5%AE%89%E8%B1%81%E5%85%8D%E4%BF%9D%E9%9A%AA%E8%B2%BB%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "PX",
@@ -44671,9 +45472,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/PX5-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E9%8D%BE%E6%BA%A2%E7%A5%9D%E7%A6%8F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E4%B9%99%E5%9E%8B%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-24",
-      "effectiveDate": "2025-04-24",
-      "versionCount": 3,
+      "sourceUrl": "https://finfo.tw/products/PX5-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E9%8D%BE%E6%BA%A2%E7%A5%9D%E7%A6%8F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E4%B9%99%E5%9E%8B%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 4,
       "alternateProducts": []
     },
     {
@@ -47761,6 +48562,21 @@
       "alternateProducts": []
     },
     {
+      "code": "RSE",
+      "name": "海外急難救助暨疾病住院費用附約",
+      "insurer": "南山人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/RSE-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%B5%B7%E5%A4%96%E6%80%A5%E9%9B%A3%E6%95%91%E5%8A%A9%E6%9A%A8%E7%96%BE%E7%97%85%E4%BD%8F%E9%99%A2%E8%B2%BB%E7%94%A8%E9%99%84%E7%B4%84-2007-01-01",
+      "effectiveDate": "2007-01-01",
+      "versionCount": 4,
+      "alternateProducts": []
+    },
+    {
       "code": "RSH",
       "name": "樂高手術醫療定期健康保險附約",
       "insurer": "康健人壽",
@@ -48172,17 +48988,24 @@
     {
       "code": "SAMR",
       "name": "享順心傷害醫療保險附約有社保",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SAMR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E9%A0%86%E5%BF%83%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E6%9C%89%E7%A4%BE%E4%BF%9D-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/SAMR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E9%A0%86%E5%BF%83%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E6%9C%89%E7%A4%BE%E4%BF%9D-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享順心傷害醫療保險附約有社保",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/SAMR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E9%A0%86%E5%BF%83%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E6%9C%89%E7%A4%BE%E4%BF%9D-2024-08-23"
+        }
+      ]
     },
     {
       "code": "SAP",
@@ -48316,6 +49139,21 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/SC1-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%A8%82%E9%8D%BE%E5%BF%83%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2024-08-29",
       "effectiveDate": "2024-08-29",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "SC2",
+      "name": "樂鍾心特定傷病定期健康保險外溢型",
+      "insurer": "國泰人壽",
+      "category": "critical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/SC2-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%A8%82%E9%8D%BE%E5%BF%83%E7%89%B9%E5%AE%9A%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
       "versionCount": 1,
       "alternateProducts": []
     },
@@ -48456,17 +49294,24 @@
     {
       "code": "SDDB",
       "name": "享安心定期重大疾病健康保險甲型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SDDB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%AE%9A%E6%9C%9F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/SDDB-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%AE%9A%E6%9C%9F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享安心定期重大疾病健康保險甲型",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/SDDB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%AE%9A%E6%9C%9F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2024-08-23"
+        }
+      ]
     },
     {
       "code": "SDDR",
@@ -48546,17 +49391,24 @@
     {
       "code": "SDHIR",
       "name": "享放心傷害醫療住院日額保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SDHIR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E6%94%BE%E5%BF%83%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/SDHIR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E6%94%BE%E5%BF%83%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享放心傷害醫療住院日額保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/SDHIR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E6%94%BE%E5%BF%83%E5%82%B7%E5%AE%B3%E9%86%AB%E7%99%82%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "SDJ",
@@ -48799,17 +49651,24 @@
     {
       "code": "SER",
       "name": "溢步附加條款",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SER-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E6%AD%A5%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2026-02-12",
-      "effectiveDate": "2026-02-12",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/SER-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%BA%A2%E6%AD%A5%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "溢步附加條款",
+          "effectiveDate": "2026-02-12",
+          "sourceUrl": "https://finfo.tw/products/SER-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BA%A2%E6%AD%A5%E9%99%84%E5%8A%A0%E6%A2%9D%E6%AC%BE-2026-02-12"
+        }
+      ]
     },
     {
       "code": "SEW",
@@ -48857,32 +49716,46 @@
     {
       "code": "SFDR",
       "name": "享扶持定期傷害失能保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SFDR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E6%89%B6%E6%8C%81%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 5,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/SFDR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E6%89%B6%E6%8C%81%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享扶持定期傷害失能保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/SFDR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E6%89%B6%E6%8C%81%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E5%A4%B1%E8%83%BD%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "SFR",
       "name": "享骨力骨折及脫臼手術傷害保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SFR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E9%AA%A8%E5%8A%9B%E9%AA%A8%E6%8A%98%E5%8F%8A%E8%84%AB%E8%87%BC%E6%89%8B%E8%A1%93%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 4,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/SFR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E9%AA%A8%E5%8A%9B%E9%AA%A8%E6%8A%98%E5%8F%8A%E8%84%AB%E8%87%BC%E6%89%8B%E8%A1%93%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 5,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享骨力骨折及脫臼手術傷害保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/SFR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E9%AA%A8%E5%8A%9B%E9%AA%A8%E6%8A%98%E5%8F%8A%E8%84%AB%E8%87%BC%E6%89%8B%E8%A1%93%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "SGNLB1",
@@ -49257,17 +50130,24 @@
     {
       "code": "SJHI",
       "name": "鑫真健康終身醫療健康保險104",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SJHI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%91%AB%E7%9C%9F%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA104-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 7,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/SJHI-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E9%91%AB%E7%9C%9F%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA104-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 8,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "鑫真健康終身醫療健康保險104",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/SJHI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%91%AB%E7%9C%9F%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA104-2025-01-01"
+        }
+      ]
     },
     {
       "code": "SJR",
@@ -49339,17 +50219,23 @@
     {
       "code": "SLTC",
       "name": "心享樂活長期照顧定期健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SLTC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-04-29",
-      "effectiveDate": "2024-04-29",
-      "versionCount": 3,
+      "sourceUrl": "https://finfo.tw/products/SLTC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 4,
       "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "心享樂活長期照顧定期健康保險",
+          "effectiveDate": "2024-04-29",
+          "sourceUrl": "https://finfo.tw/products/SLTC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E6%A8%82%E6%B4%BB%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-04-29"
+        },
         {
           "insurer": "南山人壽",
           "name": "全方位長期照顧終身保險",
@@ -49538,18 +50424,24 @@
     },
     {
       "code": "SPA",
-      "name": "青春動起來保險",
-      "insurer": "南山人壽",
-      "category": "life",
+      "name": "享平安定期傷害保險",
+      "insurer": "玉山人壽",
+      "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SPA-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E9%9D%92%E6%98%A5%E5%8B%95%E8%B5%B7%E4%BE%86%E4%BF%9D%E9%9A%AA-2024-09-14",
-      "effectiveDate": "2024-09-14",
-      "versionCount": 5,
+      "sourceUrl": "https://finfo.tw/products/SPA-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%B9%B3%E5%AE%89%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
       "alternateProducts": [
+        {
+          "insurer": "南山人壽",
+          "name": "青春動起來保險",
+          "effectiveDate": "2024-09-14",
+          "sourceUrl": "https://finfo.tw/products/SPA-%E5%8D%97%E5%B1%B1%E4%BA%BA%E5%A3%BD%E9%9D%92%E6%98%A5%E5%8B%95%E8%B5%B7%E4%BE%86%E4%BF%9D%E9%9A%AA-2024-09-14"
+        },
         {
           "insurer": "三商美邦人壽",
           "name": "享平安定期傷害保險",
@@ -49673,32 +50565,46 @@
     {
       "code": "SRDDB",
       "name": "享安心一年期重大疾病健康保險甲型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "ageBand",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SRDDB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E4%B8%80%E5%B9%B4%E6%9C%9F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/SRDDB-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E4%B8%80%E5%B9%B4%E6%9C%9F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享安心一年期重大疾病健康保險甲型",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/SRDDB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E4%B8%80%E5%B9%B4%E6%9C%9F%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E7%94%B2%E5%9E%8B-2024-08-23"
+        }
+      ]
     },
     {
       "code": "SSA",
       "name": "心享安防癌定期健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SSA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E5%AE%89%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/SSA-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E5%AE%89%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "心享安防癌定期健康保險",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/SSA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E5%AE%89%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-08-23"
+        }
+      ]
     },
     {
       "code": "SSI",
@@ -50460,17 +51366,24 @@
     {
       "code": "SYJR",
       "name": "享優值終身健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/SYJR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%84%AA%E5%80%BC%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 3,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/SYJR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%84%AA%E5%80%BC%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 4,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享優值終身健康保險附約",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/SYJR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%84%AA%E5%80%BC%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-08-23"
+        }
+      ]
     },
     {
       "code": "T01N4",
@@ -52443,32 +53356,46 @@
     {
       "code": "TJB",
       "name": "增加倍終身保險定期給付型",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/TJB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%8A%A0%E5%80%8D%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/TJB-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%8A%A0%E5%80%8D%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "增加倍終身保險定期給付型",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/TJB-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%8A%A0%E5%80%8D%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%AE%9A%E6%9C%9F%E7%B5%A6%E4%BB%98%E5%9E%8B-2025-01-01"
+        }
+      ]
     },
     {
       "code": "TKCR",
       "name": "增康泰防癌終身健康保險附約",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/TKCR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%BA%B7%E6%B3%B0%E9%98%B2%E7%99%8C%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-02-12",
-      "effectiveDate": "2026-02-12",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/TKCR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%BA%B7%E6%B3%B0%E9%98%B2%E7%99%8C%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "增康泰防癌終身健康保險附約",
+          "effectiveDate": "2026-02-12",
+          "sourceUrl": "https://finfo.tw/products/TKCR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%BA%B7%E6%B3%B0%E9%98%B2%E7%99%8C%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2026-02-12"
+        }
+      ]
     },
     {
       "code": "TKI",
@@ -52691,6 +53618,21 @@
       "sourceUrl": "https://finfo.tw/products/TLR-%E5%AE%89%E8%81%AF%E4%BA%BA%E5%A3%BD%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA%E9%99%84%E7%B4%84-2025-01-01",
       "effectiveDate": "2025-01-01",
       "versionCount": 4,
+      "alternateProducts": []
+    },
+    {
+      "code": "TLT",
+      "name": "E定好定期壽險",
+      "insurer": "第一金人壽",
+      "category": "life",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/TLT-%E7%AC%AC%E4%B8%80%E9%87%91%E4%BA%BA%E5%A3%BDE%E5%AE%9A%E5%A5%BD%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2025-01-01",
+      "effectiveDate": "2025-01-01",
+      "versionCount": 1,
       "alternateProducts": []
     },
     {
@@ -53722,17 +54664,24 @@
     {
       "code": "ULI",
       "name": "智由人生認知功能障礙定期健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ULI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%99%BA%E7%94%B1%E4%BA%BA%E7%94%9F%E8%AA%8D%E7%9F%A5%E5%8A%9F%E8%83%BD%E9%9A%9C%E7%A4%99%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-02-08",
-      "effectiveDate": "2023-02-08",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/ULI-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%99%BA%E7%94%B1%E4%BA%BA%E7%94%9F%E8%AA%8D%E7%9F%A5%E5%8A%9F%E8%83%BD%E9%9A%9C%E7%A4%99%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "智由人生認知功能障礙定期健康保險",
+          "effectiveDate": "2023-02-08",
+          "sourceUrl": "https://finfo.tw/products/ULI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%99%BA%E7%94%B1%E4%BA%BA%E7%94%9F%E8%AA%8D%E7%9F%A5%E5%8A%9F%E8%83%BD%E9%9A%9C%E7%A4%99%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-02-08"
+        }
+      ]
     },
     {
       "code": "ULN",
@@ -54101,6 +55050,36 @@
       "alternateProducts": []
     },
     {
+      "code": "VSC",
+      "name": "安心守護A型長期照顧終身保險外溢型",
+      "insurer": "國泰人壽",
+      "category": "longcare",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/VSC-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E5%AE%88%E8%AD%B7A%E5%9E%8B%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "VSD",
+      "name": "安心守護B型長期照顧終身健康保險外溢型",
+      "insurer": "國泰人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/VSD-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E5%AE%88%E8%AD%B7B%E5%9E%8B%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
       "code": "VU20",
       "name": "全委標的現金提解金額之再投入批註條款",
       "insurer": "富邦人壽",
@@ -54378,18 +55357,24 @@
     },
     {
       "code": "WADD",
-      "name": "唯E守護傷害保險",
-      "insurer": "台灣人壽",
+      "name": "微型傷害保險",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/WADD-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%94%AFE%E5%AE%88%E8%AD%B7%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2024-10-01",
-      "effectiveDate": "2024-10-01",
-      "versionCount": 4,
+      "sourceUrl": "https://finfo.tw/products/WADD-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%BE%AE%E5%9E%8B%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 5,
       "alternateProducts": [
+        {
+          "insurer": "台灣人壽",
+          "name": "唯E守護傷害保險",
+          "effectiveDate": "2024-10-01",
+          "sourceUrl": "https://finfo.tw/products/WADD-%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A3%BD%E5%94%AFE%E5%AE%88%E8%AD%B7%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2024-10-01"
+        },
         {
           "insurer": "三商美邦人壽",
           "name": "微型傷害保險",
@@ -56255,9 +57240,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/WV4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%B6%85%E5%AF%A6%E5%9C%A8%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-04-17",
-      "effectiveDate": "2025-04-17",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/WV4-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E8%B6%85%E5%AF%A6%E5%9C%A8%E8%87%AA%E8%B2%A0%E9%A1%8D%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -56309,6 +57294,21 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/WY2-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%96%B0%E6%A8%82%E5%AE%89%E5%BF%83%E4%BD%8F%E9%99%A2%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2023-02-08",
       "effectiveDate": "2023-02-08",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "X",
+      "name": "新關懷保險費豁免附約",
+      "insurer": "國泰人壽",
+      "category": "life",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/X-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%97%9C%E6%87%B7%E4%BF%9D%E9%9A%AA%E8%B2%BB%E8%B1%81%E5%85%8D%E9%99%84%E7%B4%84-2012-07-01",
+      "effectiveDate": "2012-07-01",
       "versionCount": 1,
       "alternateProducts": []
     },
@@ -56517,9 +57517,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/X93-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%AE%89%E8%AD%B7%E4%B8%80%E5%B9%B4%E6%9C%9F%E4%BF%9D%E9%9A%AA%E8%B2%BB%E8%B1%81%E5%85%8D%E9%99%84%E7%B4%84-2024-10-01",
-      "effectiveDate": "2024-10-01",
-      "versionCount": 2,
+      "sourceUrl": "https://finfo.tw/products/X93-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%AE%89%E8%AD%B7%E4%B8%80%E5%B9%B4%E6%9C%9F%E4%BF%9D%E9%9A%AA%E8%B2%BB%E8%B1%81%E5%85%8D%E9%99%84%E7%B4%84-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 3,
       "alternateProducts": []
     },
     {
@@ -56532,9 +57532,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/X94-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%AE%B6%E4%B8%80%E5%B9%B4%E6%9C%9F%E4%BF%9D%E9%9A%AA%E8%B2%BB%E8%B1%81%E5%85%8D%E9%99%84%E7%B4%84-2024-10-01",
-      "effectiveDate": "2024-10-01",
-      "versionCount": 2,
+      "sourceUrl": "https://finfo.tw/products/X94-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%AE%B6%E4%B8%80%E5%B9%B4%E6%9C%9F%E4%BF%9D%E9%9A%AA%E8%B2%BB%E8%B1%81%E5%85%8D%E9%99%84%E7%B4%84-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 3,
       "alternateProducts": []
     },
     {
@@ -56937,7 +57937,7 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/XCD-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E4%B8%80%E5%B9%B4%E5%AE%9A%E6%9C%9F%E7%99%8C%E7%97%87%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84-2024-10-01",
       "effectiveDate": "2024-10-01",
-      "versionCount": 6,
+      "versionCount": 7,
       "alternateProducts": []
     },
     {
@@ -57400,6 +58400,21 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/XE1-%E9%81%A0%E9%9B%84%E4%BA%BA%E5%A3%BD%E6%84%8F%E5%A4%A7%E5%8A%9B%E7%B5%82%E8%BA%AB%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2021-12-16",
       "effectiveDate": "2021-12-16",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "XEA",
+      "name": "安心在宅一年期住院日額暨在宅急症照護健康保險",
+      "insurer": "新光人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "ageBand",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/XEA-%E6%96%B0%E5%85%89%E4%BA%BA%E5%A3%BD%E5%AE%89%E5%BF%83%E5%9C%A8%E5%AE%85%E4%B8%80%E5%B9%B4%E6%9C%9F%E4%BD%8F%E9%99%A2%E6%97%A5%E9%A1%8D%E6%9A%A8%E5%9C%A8%E5%AE%85%E6%80%A5%E7%97%87%E7%85%A7%E8%AD%B7%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-11-25",
+      "effectiveDate": "2026-11-25",
       "versionCount": 1,
       "alternateProducts": []
     },
@@ -58790,17 +59805,24 @@
     {
       "code": "XRTL",
       "name": "享安心五年定期壽險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/XRTL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E4%BA%94%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/XRTL-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E4%BA%94%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享安心五年定期壽險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/XRTL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E4%BA%94%E5%B9%B4%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2025-01-01"
+        }
+      ]
     },
     {
       "code": "XSA",
@@ -58820,17 +59842,24 @@
     {
       "code": "XSAX",
       "name": "心享安心定期傷害保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/XSAX-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E5%AE%89%E5%BF%83%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2026-04-10",
-      "effectiveDate": "2026-04-10",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/XSAX-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E5%AE%89%E5%BF%83%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "心享安心定期傷害保險",
+          "effectiveDate": "2026-04-10",
+          "sourceUrl": "https://finfo.tw/products/XSAX-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E5%AE%89%E5%BF%83%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2026-04-10"
+        }
+      ]
     },
     {
       "code": "XSB",
@@ -58850,17 +59879,24 @@
     {
       "code": "XSPA",
       "name": "心享平安定期傷害保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "accident",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/XSPA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E5%B9%B3%E5%AE%89%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2025-10-31",
-      "effectiveDate": "2025-10-31",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/XSPA-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E5%B9%B3%E5%AE%89%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "心享平安定期傷害保險",
+          "effectiveDate": "2025-10-31",
+          "sourceUrl": "https://finfo.tw/products/XSPA-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E4%BA%AB%E5%B9%B3%E5%AE%89%E5%AE%9A%E6%9C%9F%E5%82%B7%E5%AE%B3%E4%BF%9D%E9%9A%AA-2025-10-31"
+        }
+      ]
     },
     {
       "code": "XSR",
@@ -58887,17 +59923,24 @@
     {
       "code": "XSSI",
       "name": "心守健康手術醫療終身健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/XSSI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E5%AE%88%E5%81%A5%E5%BA%B7%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 5,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/XSSI-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%BF%83%E5%AE%88%E5%81%A5%E5%BA%B7%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 6,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "心守健康手術醫療終身健康保險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/XSSI-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%BF%83%E5%AE%88%E5%81%A5%E5%BA%B7%E6%89%8B%E8%A1%93%E9%86%AB%E7%99%82%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
+        }
+      ]
     },
     {
       "code": "XTC",
@@ -58962,17 +60005,23 @@
     {
       "code": "XTL",
       "name": "享安心定期壽險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "life",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/XTL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 3,
+      "sourceUrl": "https://finfo.tw/products/XTL-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 4,
       "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "享安心定期壽險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/XTL-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E4%BA%AB%E5%AE%89%E5%BF%83%E5%AE%9A%E6%9C%9F%E5%A3%BD%E9%9A%AA-2025-01-01"
+        },
         {
           "insurer": "富邦人壽",
           "name": "新定期壽險附約",
@@ -59551,17 +60600,24 @@
     {
       "code": "YAC",
       "name": "祥安康防癌定期健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/YAC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%A5%A5%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 2,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/YAC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E7%A5%A5%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 3,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "祥安康防癌定期健康保險",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/YAC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%A5%A5%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E5%AE%9A%E6%9C%9F%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2024-08-23"
+        }
+      ]
     },
     {
       "code": "YADDMNTYA0701",
@@ -60117,17 +61173,24 @@
     {
       "code": "YHIW",
       "name": "漾健康終身醫療健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "medical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/YHIW-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BC%BE%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 9,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/YHIW-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E6%BC%BE%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 10,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "漾健康終身醫療健康保險",
+          "effectiveDate": "2025-01-01",
+          "sourceUrl": "https://finfo.tw/products/YHIW-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%BC%BE%E5%81%A5%E5%BA%B7%E7%B5%82%E8%BA%AB%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-01-01"
+        }
+      ]
     },
     {
       "code": "YHNR",
@@ -60884,17 +61947,24 @@
     {
       "code": "ZAC",
       "name": "增安康防癌終身健康保險",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ZAC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-12-04",
-      "effectiveDate": "2025-12-04",
-      "versionCount": 1,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/ZAC-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 2,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "增安康防癌終身健康保險",
+          "effectiveDate": "2025-12-04",
+          "sourceUrl": "https://finfo.tw/products/ZAC-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E5%A2%9E%E5%AE%89%E5%BA%B7%E9%98%B2%E7%99%8C%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA-2025-12-04"
+        }
+      ]
     },
     {
       "code": "ZB",
@@ -61161,9 +62231,9 @@
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ZCO-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%8D%BE%E5%BF%83%E6%BB%BF%E7%A6%8F%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2025-01-01",
-      "effectiveDate": "2025-01-01",
-      "versionCount": 1,
+      "sourceUrl": "https://finfo.tw/products/ZCO-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E6%96%B0%E9%8D%BE%E5%BF%83%E6%BB%BF%E7%A6%8F%E9%87%8D%E5%A4%A7%E5%82%B7%E7%97%85%E5%AE%9A%E6%9C%9F%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B-2026-10-27",
+      "effectiveDate": "2026-10-27",
+      "versionCount": 2,
       "alternateProducts": []
     },
     {
@@ -61199,17 +62269,24 @@
     {
       "code": "ZDDBR",
       "name": "重大疾病終身健康保險附約乙型107",
-      "insurer": "三商美邦人壽",
+      "insurer": "玉山人壽",
       "category": "critical",
       "endAgeKnown": false,
       "premiumMode": "level",
       "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
       "rateStatus": "index-only",
       "source": "finfo-index",
-      "sourceUrl": "https://finfo.tw/products/ZDDBR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E4%B9%99%E5%9E%8B107-2024-08-23",
-      "effectiveDate": "2024-08-23",
-      "versionCount": 9,
-      "alternateProducts": []
+      "sourceUrl": "https://finfo.tw/products/ZDDBR-%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E4%B9%99%E5%9E%8B107-2026-12-01",
+      "effectiveDate": "2026-12-01",
+      "versionCount": 10,
+      "alternateProducts": [
+        {
+          "insurer": "三商美邦人壽",
+          "name": "重大疾病終身健康保險附約乙型107",
+          "effectiveDate": "2024-08-23",
+          "sourceUrl": "https://finfo.tw/products/ZDDBR-%E4%B8%89%E5%95%86%E7%BE%8E%E9%82%A6%E4%BA%BA%E5%A3%BD%E9%87%8D%E5%A4%A7%E7%96%BE%E7%97%85%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E9%99%84%E7%B4%84%E4%B9%99%E5%9E%8B107-2024-08-23"
+        }
+      ]
     },
     {
       "code": "ZDDR",
@@ -61358,6 +62435,21 @@
       "source": "finfo-index",
       "sourceUrl": "https://finfo.tw/products/ZH7-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%80%8D%E5%BF%83%E5%AE%88%E8%AD%B7%E5%85%AC%E6%95%99%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B%E5%AF%A6%E7%89%A9%E7%B5%A6%E4%BB%98%E5%9E%8B%E4%BF%9D%E9%9A%AA%E5%95%86%E5%93%81-2025-02-22",
       "effectiveDate": "2025-02-22",
+      "versionCount": 1,
+      "alternateProducts": []
+    },
+    {
+      "code": "ZH8",
+      "name": "倍心守護公教長期照顧終身健康保險外溢型實物給付型保險商品",
+      "insurer": "國泰人壽",
+      "category": "medical",
+      "endAgeKnown": false,
+      "premiumMode": "level",
+      "premiumChange": "已收錄商品代號與最新版；選取後會自動查詢保障年齡及公開費率。",
+      "rateStatus": "index-only",
+      "source": "finfo-index",
+      "sourceUrl": "https://finfo.tw/products/ZH8-%E5%9C%8B%E6%B3%B0%E4%BA%BA%E5%A3%BD%E5%80%8D%E5%BF%83%E5%AE%88%E8%AD%B7%E5%85%AC%E6%95%99%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E7%B5%82%E8%BA%AB%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%9A%AA%E5%A4%96%E6%BA%A2%E5%9E%8B%E5%AF%A6%E7%89%A9%E7%B5%A6%E4%BB%98%E5%9E%8B%E4%BF%9D%E9%9A%AA%E5%95%86%E5%93%81-2026-10-27",
+      "effectiveDate": "2026-10-27",
       "versionCount": 1,
       "alternateProducts": []
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T23:57:41.423Z",
+  "updatedAt": "2026-12-14T07:28:46.319Z",
   "detailLimit": 120,
   "statusRefreshLimit": 18,
   "attempts": {
@@ -61,42 +61,42 @@
       "error": ""
     },
     "XHB": {
-      "attemptedAt": "2026-12-06T23:57:41.423Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "discontinued",
       "error": ""
     },
     "MRE": {
-      "attemptedAt": "2026-12-06T23:57:41.423Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "missing",
       "saleStatus": "active",
       "error": ""
     },
     "XAN": {
-      "attemptedAt": "2026-12-06T23:57:41.423Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "missing",
       "saleStatus": "active",
       "error": ""
     },
     "CJ2": {
-      "attemptedAt": "2026-12-06T23:57:41.423Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
       "error": ""
     },
     "XCD": {
-      "attemptedAt": "2026-12-06T23:57:41.423Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
       "error": ""
     },
     "DCE": {
-      "attemptedAt": "2026-12-06T23:57:41.423Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "missing",
       "saleStatus": "active",
@@ -131,7 +131,7 @@
       "error": ""
     },
     "XDD": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
@@ -306,9 +306,9 @@
       "error": ""
     },
     "XM1": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
-      "rateStatus": "ready",
+      "rateStatus": "missing",
       "saleStatus": "active",
       "error": ""
     },
@@ -348,14 +348,14 @@
       "error": ""
     },
     "L6D": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
       "error": ""
     },
     "R5D": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
@@ -558,7 +558,7 @@
       "error": ""
     },
     "ADM": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "missing",
       "saleStatus": "active",
@@ -600,7 +600,7 @@
       "error": ""
     },
     "XHD": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
@@ -894,9 +894,9 @@
       "error": ""
     },
     "XWS5": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
-      "rateStatus": "ready",
+      "rateStatus": "missing",
       "saleStatus": "active",
       "error": ""
     },
@@ -1622,7 +1622,7 @@
       "error": ""
     },
     "DCF": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "missing",
       "saleStatus": "active",
@@ -1748,7 +1748,7 @@
       "error": ""
     },
     "XAB": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
@@ -2945,7 +2945,7 @@
       "error": ""
     },
     "ADG": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
@@ -3393,9 +3393,9 @@
       "error": ""
     },
     "FCA": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
-      "rateStatus": "ready",
+      "rateStatus": "missing",
       "saleStatus": "active",
       "error": ""
     },
@@ -3407,9 +3407,9 @@
       "error": ""
     },
     "FI5": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
-      "rateStatus": "ready",
+      "rateStatus": "missing",
       "saleStatus": "active",
       "error": ""
     },
@@ -3904,7 +3904,7 @@
       "error": ""
     },
     "M4D": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
@@ -4023,7 +4023,7 @@
       "error": ""
     },
     "MYA": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "missing",
       "saleStatus": "active",
@@ -7740,14 +7740,14 @@
       "error": ""
     },
     "MIR": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
       "error": ""
     },
     "NIR": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
@@ -7782,7 +7782,7 @@
       "error": ""
     },
     "XCG": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
@@ -7796,7 +7796,7 @@
       "error": ""
     },
     "XHO": {
-      "attemptedAt": "2026-11-08T21:46:55.282Z",
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
       "found": true,
       "rateStatus": "ready",
       "saleStatus": "active",
@@ -10411,6 +10411,720 @@
       "found": true,
       "rateStatus": "missing",
       "saleStatus": "discontinued",
+      "error": ""
+    },
+    "AFRR": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": false,
+      "rateStatus": "missing",
+      "saleStatus": "unknown",
+      "error": "unable to parse product slug"
+    },
+    "GODR": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": false,
+      "rateStatus": "missing",
+      "saleStatus": "unknown",
+      "error": "unable to parse product slug"
+    },
+    "ULI": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": false,
+      "rateStatus": "missing",
+      "saleStatus": "unknown",
+      "error": "unable to parse product slug"
+    },
+    "XEA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "CFW": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "DCCDCD": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "DQB": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "DR2": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "DS6": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "FG3": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "FG4": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "FV7": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "JW4": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "LCCLCD": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "SC2": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "VSC": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "VSD": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "ZH8": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "NCPF0501": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "TLT": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "AMI": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "NA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "AITPL": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "MEDDAB": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "NWLA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "OADDMNTPA3902": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "PCE": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "PCH": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "QFW": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "QPS": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "QQS": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "QTL": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "QWX": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "SGT": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "SPARNTPA1405": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "T01N4NTCI0205": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T02H3NTWL0406": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "T02J1NTTL0105": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T03K4NTWL0107": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T04Q3NHPH0205": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T04R3NTPS0105": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "T05A0NLPR0105": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "T05B0NLPR0105": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "T05C0NTPH0906": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T05G0NTPH0706": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T05K2NTCC0505": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T05N0NTSS0105": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "T06V2NTCC0805": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T07I1NTWA0205": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T08N0NTLC0303": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T08P0NTLC0403": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T08S0NTIW0902": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T08X2NTPH1804": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "T08Y0NTIC0402": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "T09P0NTIC0502": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "TADRNAAD0204": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "WPR": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "WPTD": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "XCB": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "XCC": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "XCE": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "XCH": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "XPS": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "XTC": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "XWA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "XWB": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "YCANYCC0302": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "YCDNYCC0502": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "YDBNYCI0202": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "YDLNYLC0202": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "YMDLNYLC0102": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "YSCMRNYCC0802": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "YSDDRNYCI0502": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "YSHIRNTYH1602": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "B91": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "C51": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "CFG": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "CQ2": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "D1A": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "ENA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "EQA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "FHHIR": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "GI": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "GJ2": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "HSRS": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "IK": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "IRA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "IUA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "IXA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "JEA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "JFA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "JJA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "JSA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "LHHIR": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "M24": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "MNB": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "N65": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "WAT": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "WCA": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "WY2": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "discontinued",
+      "error": ""
+    },
+    "XB4": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "ready",
+      "saleStatus": "active",
+      "error": ""
+    },
+    "ZH6": {
+      "attemptedAt": "2026-12-14T07:28:46.319Z",
+      "found": true,
+      "rateStatus": "missing",
+      "saleStatus": "active",
       "error": ""
     }
   }
